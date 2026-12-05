@@ -1,0 +1,493 @@
+{
+  "id": "pep-primary-g2-s2-starting-g1",
+  "name": "二下 · 新起点",
+  "stage": "primary",
+  "grade": 2,
+  "term": 2,
+  "edition": "人教版英语（一年级起点）· 新起点",
+  "editionFamily": "Playtime",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "starting-g1-glossary-v1",
+  "source": "人教版英语（一年级起点）附录二《单元词汇表》第 58–59 页",
+  "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Playtime",
+      "words": [
+        {
+          "en": "play football",
+          "zh": "踢足球",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fly a kite",
+          "zh": "放风筝",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ride a bike",
+          "zh": "骑自行车",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "make a model plane",
+          "zh": "做飞机模型",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "swim",
+          "zh": "游泳",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "make a snowman",
+          "zh": "堆雪人",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "can't",
+          "zh": "不能，不会",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Weather",
+      "words": [
+        {
+          "en": "rainy",
+          "zh": "下雨的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cloudy",
+          "zh": "多云的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "snowy",
+          "zh": "下雪的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "windy",
+          "zh": "刮风的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sunny",
+          "zh": "晴朗的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "umbrella",
+          "zh": "雨伞",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "weather",
+          "zh": "天气",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "wow",
+          "zh": "哇",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "let's",
+          "zh": "让我们……",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Seasons",
+      "words": [
+        {
+          "en": "spring",
+          "zh": "春天",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "summer",
+          "zh": "夏天",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "autumn",
+          "zh": "秋天",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "winter",
+          "zh": "冬天",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hot",
+          "zh": "炎热的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "warm",
+          "zh": "温暖的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cool",
+          "zh": "凉爽的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cold",
+          "zh": "寒冷的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "favourite",
+          "zh": "最喜欢的",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "season",
+          "zh": "季节",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Time",
+      "words": [
+        {
+          "en": "eleven",
+          "zh": "十一",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "twelve",
+          "zh": "十二",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "twenty",
+          "zh": "二十",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "thirty",
+          "zh": "三十",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "forty",
+          "zh": "四十",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fifty",
+          "zh": "五十",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "thirteen",
+          "zh": "十三",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fourteen",
+          "zh": "十四",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fifteen",
+          "zh": "十五",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "time",
+          "zh": "时间",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "playtime",
+          "zh": "游戏时间，课间休息时间",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 My Day",
+      "words": [
+        {
+          "en": "get up",
+          "zh": "起床",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eat breakfast",
+          "zh": "吃早饭",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go to school",
+          "zh": "上学",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eat lunch",
+          "zh": "吃午饭",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go home",
+          "zh": "回家",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eat dinner",
+          "zh": "吃晚饭",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go to bed",
+          "zh": "上床，睡觉",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "when",
+          "zh": "什么时候，何时",
+          "phonetic": "",
+          "sourcePage": 39,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "every day",
+          "zh": "每天",
+          "phonetic": "",
+          "sourcePage": 39,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "at",
+          "zh": "在……点钟",
+          "phonetic": "",
+          "sourcePage": 39,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 My Week",
+      "words": [
+        {
+          "en": "Sunday",
+          "zh": "星期天",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Monday",
+          "zh": "星期一",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Tuesday",
+          "zh": "星期二",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Wednesday",
+          "zh": "星期三",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Thursday",
+          "zh": "星期四",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Friday",
+          "zh": "星期五",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Saturday",
+          "zh": "星期六",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "today",
+          "zh": "今天",
+          "phonetic": "",
+          "sourcePage": 47,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

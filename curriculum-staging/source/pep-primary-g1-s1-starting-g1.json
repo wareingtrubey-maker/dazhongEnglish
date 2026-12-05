@@ -1,0 +1,469 @@
+{
+  "id": "pep-primary-g1-s1-starting-g1",
+  "name": "一上 · 新起点",
+  "stage": "primary",
+  "grade": 1,
+  "term": 1,
+  "edition": "人教版英语（一年级起点）· 新起点",
+  "editionFamily": "School",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "starting-g1-glossary-v1",
+  "source": "人教版英语（一年级起点）附录二《单元词汇表》第 58–59 页",
+  "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 School",
+      "words": [
+        {
+          "en": "book",
+          "zh": "书，书本",
+          "phonetic": "",
+          "sourcePage": 6,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ruler",
+          "zh": "尺子",
+          "phonetic": "",
+          "sourcePage": 6,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pencil",
+          "zh": "铅笔",
+          "phonetic": "",
+          "sourcePage": 6,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "schoolbag",
+          "zh": "书包",
+          "phonetic": "",
+          "sourcePage": 6,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "teacher",
+          "zh": "教师",
+          "phonetic": "",
+          "sourcePage": 6,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "I",
+          "zh": "我",
+          "phonetic": "",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "have",
+          "zh": "有",
+          "phonetic": "",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "a/an",
+          "zh": "一（个）",
+          "phonetic": "",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Face",
+      "words": [
+        {
+          "en": "face",
+          "zh": "脸",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ear",
+          "zh": "耳朵",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eye",
+          "zh": "眼睛",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴巴",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "this",
+          "zh": "这（个）",
+          "phonetic": "",
+          "sourcePage": 15,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "is",
+          "zh": "是",
+          "phonetic": "",
+          "sourcePage": 15,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "my",
+          "zh": "我的",
+          "phonetic": "",
+          "sourcePage": 15,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Animals",
+      "words": [
+        {
+          "en": "dog",
+          "zh": "狗",
+          "phonetic": "",
+          "sourcePage": 22,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bird",
+          "zh": "鸟",
+          "phonetic": "",
+          "sourcePage": 22,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tiger",
+          "zh": "老虎",
+          "phonetic": "",
+          "sourcePage": 22,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "monkey",
+          "zh": "猴子",
+          "phonetic": "",
+          "sourcePage": 22,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cat",
+          "zh": "猫",
+          "phonetic": "",
+          "sourcePage": 22,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "what",
+          "zh": "什么",
+          "phonetic": "",
+          "sourcePage": 23,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "it",
+          "zh": "它",
+          "phonetic": "",
+          "sourcePage": 23,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Numbers",
+      "words": [
+        {
+          "en": "one",
+          "zh": "一",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "how",
+          "zh": "多少",
+          "phonetic": "",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "many",
+          "zh": "多的，许多的",
+          "phonetic": "",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "are",
+          "zh": "是",
+          "phonetic": "",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "there",
+          "zh": "（代替主语）",
+          "phonetic": "",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Colours",
+      "words": [
+        {
+          "en": "black",
+          "zh": "黑色；黑色的",
+          "phonetic": "",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色；黄色的",
+          "phonetic": "",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色；蓝色的",
+          "phonetic": "",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "red",
+          "zh": "红色；红色的",
+          "phonetic": "",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "green",
+          "zh": "绿色；绿色的",
+          "phonetic": "",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "colour",
+          "zh": "颜色",
+          "phonetic": "",
+          "sourcePage": 41,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Fruit",
+      "words": [
+        {
+          "en": "apple",
+          "zh": "苹果",
+          "phonetic": "",
+          "sourcePage": 48,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pear",
+          "zh": "梨",
+          "phonetic": "",
+          "sourcePage": 48,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉",
+          "phonetic": "",
+          "sourcePage": 48,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "柑橘；橙",
+          "phonetic": "",
+          "sourcePage": 48,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "do",
+          "zh": "（助动词）",
+          "phonetic": "",
+          "sourcePage": 49,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "you",
+          "zh": "你；你们",
+          "phonetic": "",
+          "sourcePage": 49,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "like",
+          "zh": "喜欢，喜爱",
+          "phonetic": "",
+          "sourcePage": 49,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "yes",
+          "zh": "是，是的",
+          "phonetic": "",
+          "sourcePage": 49,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "no",
+          "zh": "不，不是",
+          "phonetic": "",
+          "sourcePage": 49,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

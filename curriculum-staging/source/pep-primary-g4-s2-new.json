@@ -1,0 +1,1171 @@
+{
+  "id": "pep-primary-g4-s2-new",
+  "name": "四下 · 新版",
+  "grade": 4,
+  "term": 2,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 新版",
+  "editionFamily": "Class rules",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "class-rules-glossary-v1",
+  "source": "课本目录及 Appendix 2 《单元词汇表》pp.80–82",
+  "notice": "单元与释义依据课本词表整理；具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Class rules",
+      "words": [
+        {
+          "en": "sorry",
+          "zh": "对不起",
+          "phonetic": "/ˈsɒri/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "hurry up",
+          "zh": "快点；赶快",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "late",
+          "zh": "迟到；迟发生",
+          "phonetic": "/leɪt/",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "class",
+          "zh": "课；课程；班；班级",
+          "phonetic": "/klɑːs/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "ready",
+          "zh": "准备好",
+          "phonetic": "/ˈredi/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "rule",
+          "zh": "规则；规章",
+          "phonetic": "/ruːl/",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "classroom",
+          "zh": "教室",
+          "phonetic": "/ˈklɑːsruːm/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "turn off",
+          "zh": "关掉",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "light",
+          "zh": "灯；光",
+          "phonetic": "/laɪt/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "blackboard",
+          "zh": "黑板",
+          "phonetic": "/ˈblækbɔːd/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "desk",
+          "zh": "书桌；办公桌",
+          "phonetic": "/desk/",
+          "sourcePage": 7,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "chair",
+          "zh": "椅子",
+          "phonetic": "/tʃeə(r)/",
+          "sourcePage": 7,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tidy",
+          "zh": "整洁的；整齐的；使整洁；整理",
+          "phonetic": "/ˈtaɪdi/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "music",
+          "zh": "音乐",
+          "phonetic": "/ˈmjuːzɪk/",
+          "sourcePage": 8,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "door",
+          "zh": "门",
+          "phonetic": "/dɔː(r)/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "window",
+          "zh": "窗",
+          "phonetic": "/ˈwɪndəʊ/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fan",
+          "zh": "风扇",
+          "phonetic": "/fæn/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "when",
+          "zh": "当……时；什么时候",
+          "phonetic": "/wen/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "understand",
+          "zh": "懂；理解",
+          "phonetic": "/ˌʌndəˈstænd/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "wall",
+          "zh": "墙；壁",
+          "phonetic": "/wɔːl/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "newspaper",
+          "zh": "报纸",
+          "phonetic": "/ˈnjuːzpeɪpə(r)/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "hand out",
+          "zh": "分发",
+          "phonetic": "",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "workbook",
+          "zh": "练习册；作业本",
+          "phonetic": "/ˈwɜːkbʊk/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Family rules",
+      "words": [
+        {
+          "en": "watch",
+          "zh": "看",
+          "phonetic": "/wɒtʃ/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "TV",
+          "zh": "电视",
+          "phonetic": "/ˌtiː ˈviː/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "homework",
+          "zh": "家庭作业",
+          "phonetic": "/ˈhəʊmwɜːk/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "first",
+          "zh": "首先；首次；第一",
+          "phonetic": "/fɜːst/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "wet",
+          "zh": "湿的；未干的",
+          "phonetic": "/wet/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "run",
+          "zh": "跑；奔跑",
+          "phonetic": "/rʌn/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "living room",
+          "zh": "客厅；起居室",
+          "phonetic": "",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "safe",
+          "zh": "安全的",
+          "phonetic": "/seɪf/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "word",
+          "zh": "言语；单词；字",
+          "phonetic": "/wɜːd/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "wash",
+          "zh": "洗",
+          "phonetic": "/wɒʃ/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "helpful",
+          "zh": "有帮助的；有用的",
+          "phonetic": "/ˈhelpfl/",
+          "sourcePage": 17,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "loud",
+          "zh": "说话太大声的；吵闹的",
+          "phonetic": "/laʊd/",
+          "sourcePage": 19,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sleep",
+          "zh": "睡觉",
+          "phonetic": "/sliːp/",
+          "sourcePage": 19,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "bedroom",
+          "zh": "卧室",
+          "phonetic": "/ˈbedruːm/",
+          "sourcePage": 19,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "kitchen",
+          "zh": "厨房",
+          "phonetic": "/ˈkɪtʃɪn/",
+          "sourcePage": 19,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "study",
+          "zh": "书房",
+          "phonetic": "/ˈstʌdi/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bathroom",
+          "zh": "浴室；洗手间",
+          "phonetic": "/ˈbɑːθruːm/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "think",
+          "zh": "想；思考",
+          "phonetic": "/θɪŋk/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "work",
+          "zh": "（花费时间和精力）做（某事）；工作",
+          "phonetic": "/wɜːk/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "hard",
+          "zh": "努力地；费力地",
+          "phonetic": "/hɑːd/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "follow",
+          "zh": "遵循，听从（忠告、指示等）",
+          "phonetic": "/ˈfɒləʊ/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "feel",
+          "zh": "觉得；感到",
+          "phonetic": "/fiːl/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Time for school",
+      "words": [
+        {
+          "en": "over",
+          "zh": "结束（的）",
+          "phonetic": "/ˈəʊvə(r)/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "kid",
+          "zh": "小孩",
+          "phonetic": "/kɪd/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "dinner",
+          "zh": "（中午或晚上吃的）正餐",
+          "phonetic": "/ˈdɪnə(r)/",
+          "sourcePage": 28,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "art",
+          "zh": "美术；艺术",
+          "phonetic": "/ɑːt/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "lunch",
+          "zh": "午餐",
+          "phonetic": "/lʌntʃ/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "maths",
+          "zh": "数学",
+          "phonetic": "/mæθs/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "get up",
+          "zh": "起床",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go to school",
+          "zh": "上学",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go home",
+          "zh": "回家",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go to bed",
+          "zh": "上床睡觉",
+          "phonetic": "",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "want",
+          "zh": "想要",
+          "phonetic": "/wɒnt/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "clock",
+          "zh": "时钟",
+          "phonetic": "/klɒk/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "just",
+          "zh": "只是；仅仅；正要",
+          "phonetic": "/dʒʌst/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "minute",
+          "zh": "分钟",
+          "phonetic": "/ˈmɪnɪt/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Going shopping",
+      "words": [
+        {
+          "en": "trousers",
+          "zh": "裤子",
+          "phonetic": "/ˈtraʊzəz/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pair",
+          "zh": "（由连在一起的相似两部分构成的）一条，一副",
+          "phonetic": "/peə(r)/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "clothes",
+          "zh": "衣服；服装",
+          "phonetic": "/kləʊðz/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "those",
+          "zh": "（指较远的人或事物）那些",
+          "phonetic": "/ðəʊz/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "shorts",
+          "zh": "短裤",
+          "phonetic": "/ʃɔːts/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "jacket",
+          "zh": "夹克衫；短上衣",
+          "phonetic": "/ˈdʒækɪt/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子",
+          "phonetic": "/skɜːt/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "dear",
+          "zh": "亲爱的",
+          "phonetic": "/dɪə(r)/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "expensive",
+          "zh": "昂贵的；价格高的",
+          "phonetic": "/ɪkˈspensɪv/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "take",
+          "zh": "买下",
+          "phonetic": "/teɪk/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cheap",
+          "zh": "便宜的",
+          "phonetic": "/tʃiːp/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "shoe",
+          "zh": "鞋",
+          "phonetic": "/ʃuː/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "beautiful",
+          "zh": "美丽的",
+          "phonetic": "/ˈbjuːtɪfl/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hat",
+          "zh": "帽子",
+          "phonetic": "/hæt/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sunglasses",
+          "zh": "太阳镜；墨镜",
+          "phonetic": "/ˈsʌnɡlɑːsɪz/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "free",
+          "zh": "免费的",
+          "phonetic": "/friː/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "large",
+          "zh": "（服装、食物、日用品等）大型号的",
+          "phonetic": "/lɑːdʒ/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "size",
+          "zh": "尺码；号",
+          "phonetic": "/saɪz/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "list",
+          "zh": "清单；目录",
+          "phonetic": "/lɪst/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "try on",
+          "zh": "试穿",
+          "phonetic": "",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "any",
+          "zh": "任何的；任一的",
+          "phonetic": "/ˈeni/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Farms and us",
+      "words": [
+        {
+          "en": "cow",
+          "zh": "奶牛",
+          "phonetic": "/kaʊ/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "horse",
+          "zh": "马",
+          "phonetic": "/hɔːs/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sheep",
+          "zh": "羊；绵羊",
+          "phonetic": "/ʃiːp/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pig",
+          "zh": "猪",
+          "phonetic": "/pɪɡ/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "chicken",
+          "zh": "鸡；鸡肉",
+          "phonetic": "/ˈtʃɪkɪn/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tomato",
+          "zh": "西红柿",
+          "phonetic": "/təˈmɑːtəʊ/",
+          "sourcePage": 55,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bee",
+          "zh": "蜜蜂",
+          "phonetic": "/biː/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "mouse",
+          "zh": "（复数mice/maɪs/）老鼠",
+          "phonetic": "/maʊs/",
+          "sourcePage": 56,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "carrot",
+          "zh": "胡萝卜",
+          "phonetic": "/ˈkærət/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "potato",
+          "zh": "土豆",
+          "phonetic": "/pəˈteɪtəʊ/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "green bean",
+          "zh": "青刀豆；四季豆",
+          "phonetic": "",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "can",
+          "zh": "（盛食品或饮料的）金属罐",
+          "phonetic": "/kæn/",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "a box of",
+          "zh": "一盒，一箱（东西）",
+          "phonetic": "",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 From farm to table",
+      "words": [
+        {
+          "en": "feed",
+          "zh": "给（人或动物）食物；饲养",
+          "phonetic": "/fiːd/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pass",
+          "zh": "给；递",
+          "phonetic": "/pɑːs/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "pick",
+          "zh": "采；摘",
+          "phonetic": "/pɪk/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "milk",
+          "zh": "挤奶",
+          "phonetic": "/mɪlk/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "knife",
+          "zh": "刀",
+          "phonetic": "/naɪf/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fork",
+          "zh": "餐叉",
+          "phonetic": "/fɔːk/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "chopstick",
+          "zh": "（常用复数）筷子",
+          "phonetic": "/ˈtʃɒpstɪk/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "waste",
+          "zh": "浪费；废品",
+          "phonetic": "/weɪst/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "food",
+          "zh": "菜肴；食物",
+          "phonetic": "/fuːd/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "delicious",
+          "zh": "美味的；可口的",
+          "phonetic": "/dɪˈlɪʃəs/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "clear the table",
+          "zh": "收拾餐桌",
+          "phonetic": "",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "set the table",
+          "zh": "摆放餐具",
+          "phonetic": "",
+          "sourcePage": 68,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "bowl",
+          "zh": "碗",
+          "phonetic": "/bəʊl/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "spoon",
+          "zh": "勺；匙；调羹",
+          "phonetic": "/spuːn/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "supermarket",
+          "zh": "超市",
+          "phonetic": "/ˈsuːpəmɑːkɪt/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "herself",
+          "zh": "（用作女性的反身代词）她自己，自己",
+          "phonetic": "/hɜːˈself/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "week",
+          "zh": "周；星期",
+          "phonetic": "/wiːk/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "salad",
+          "zh": "蔬菜沙拉",
+          "phonetic": "/ˈsæləd/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "附录 · Numbers",
+      "words": [
+        {
+          "en": "one",
+          "zh": "一",
+          "phonetic": "/wʌn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "phonetic": "/tuː/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "phonetic": "/θriː/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "phonetic": "/fɔː(r)/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "phonetic": "/faɪv/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "phonetic": "/sɪks/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "phonetic": "/ˈsevn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "phonetic": "/eɪt/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "phonetic": "/naɪn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "phonetic": "/ten/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "eleven",
+          "zh": "十一",
+          "phonetic": "/ɪˈlevn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "twelve",
+          "zh": "十二",
+          "phonetic": "/twelv/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "thirteen",
+          "zh": "十三",
+          "phonetic": "/ˌθɜːˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fourteen",
+          "zh": "十四",
+          "phonetic": "/ˌfɔːˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fifteen",
+          "zh": "十五",
+          "phonetic": "/ˌfɪfˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sixteen",
+          "zh": "十六",
+          "phonetic": "/ˌsɪksˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "seventeen",
+          "zh": "十七",
+          "phonetic": "/ˌsevnˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "eighteen",
+          "zh": "十八",
+          "phonetic": "/ˌeɪˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "nineteen",
+          "zh": "十九",
+          "phonetic": "/ˌnaɪnˈtiːn/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "twenty",
+          "zh": "二十",
+          "phonetic": "/ˈtwenti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "thirty",
+          "zh": "三十",
+          "phonetic": "/ˈθɜːti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "forty",
+          "zh": "四十",
+          "phonetic": "/ˈfɔːti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fifty",
+          "zh": "五十",
+          "phonetic": "/ˈfɪfti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sixty",
+          "zh": "六十",
+          "phonetic": "/ˈsɪksti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "seventy",
+          "zh": "七十",
+          "phonetic": "/ˈsevnti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "eighty",
+          "zh": "八十",
+          "phonetic": "/ˈeɪti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "ninety",
+          "zh": "九十",
+          "phonetic": "/ˈnaɪnti/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "hundred",
+          "zh": "百",
+          "phonetic": "/ˈhʌndrəd/",
+          "sourcePage": 82,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

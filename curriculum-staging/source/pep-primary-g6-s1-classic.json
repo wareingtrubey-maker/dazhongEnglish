@@ -1,0 +1,1082 @@
+{
+  "id": "pep-primary-g6-s1-classic",
+  "name": "六上 · 经典版",
+  "grade": 6,
+  "term": 1,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "How can I get there?",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "how-can-i-get-there-glossary-v1",
+  "source": "课本 Appendix 2 pp.72–74",
+  "notice": "按课本单元词汇表收录。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 How can I get there?",
+      "words": [
+        {
+          "en": "science",
+          "zh": "科学",
+          "phonetic": "/ˈsaɪəns/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "museum",
+          "zh": "博物馆",
+          "phonetic": "/mjuˈziːəm/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "post office",
+          "zh": "邮局",
+          "phonetic": "/ˈpəʊst ˌɒfɪs/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "bookstore",
+          "zh": "书店",
+          "phonetic": "/ˈbʊkstɔː(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "cinema",
+          "zh": "电影院",
+          "phonetic": "/ˈsɪnəmə/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "hospital",
+          "zh": "医院",
+          "phonetic": "/ˈhɒspɪtl/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "crossing",
+          "zh": "十字路口",
+          "phonetic": "/ˈkrɒsɪŋ/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "turn",
+          "zh": "转弯",
+          "phonetic": "/tɜːn/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "left",
+          "zh": "左",
+          "phonetic": "/left/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "straight",
+          "zh": "笔直地",
+          "phonetic": "/streɪt/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "right",
+          "zh": "右",
+          "phonetic": "/raɪt/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "ask",
+          "zh": "问",
+          "phonetic": "/ɑːsk/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "sir",
+          "zh": "（对男子的礼貌称呼）先生",
+          "phonetic": "/sɜː(r)/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "interesting",
+          "zh": "有趣的",
+          "phonetic": "/ˈɪntrəstɪŋ/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "Italian",
+          "zh": "意大利的",
+          "phonetic": "/ɪˈtæliən/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "restaurant",
+          "zh": "餐馆",
+          "phonetic": "/ˈrestrɒnt/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "pizza",
+          "zh": "比萨饼",
+          "phonetic": "/ˈpiːtsə/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "street",
+          "zh": "大街；街道",
+          "phonetic": "/striːt/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "get",
+          "zh": "到达",
+          "phonetic": "/get/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "BDS",
+          "zh": "北斗卫星导航系统",
+          "phonetic": "",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "gave",
+          "zh": "（give 的过去式）提供；交给",
+          "phonetic": "/geɪv/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "feature",
+          "zh": "特点",
+          "phonetic": "/ˈfiːtʃə(r)/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "follow",
+          "zh": "跟着",
+          "phonetic": "/ˈfɒləʊ/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "far",
+          "zh": "远的",
+          "phonetic": "/fɑː(r)/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "tell",
+          "zh": "告诉",
+          "phonetic": "/tel/",
+          "sourcePage": 8,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Ways to go to school",
+      "words": [
+        {
+          "en": "on foot",
+          "zh": "步行",
+          "phonetic": "",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "by",
+          "zh": "（表示方式）乘",
+          "phonetic": "/baɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "bus",
+          "zh": "公共汽车",
+          "phonetic": "/bʌs/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "plane",
+          "zh": "飞机",
+          "phonetic": "/pleɪn/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "taxi",
+          "zh": "出租汽车",
+          "phonetic": "/ˈtæksi/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "ship",
+          "zh": "（大）船",
+          "phonetic": "/ʃɪp/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "subway",
+          "zh": "地铁",
+          "phonetic": "/ˈsʌbweɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "train",
+          "zh": "火车",
+          "phonetic": "/treɪn/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "slow",
+          "zh": "（使）放慢速度；慢的",
+          "phonetic": "/sləʊ/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "down",
+          "zh": "减少；降低",
+          "phonetic": "/daʊn/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "slow down",
+          "zh": "慢下来",
+          "phonetic": "",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "stop",
+          "zh": "停下",
+          "phonetic": "/stɒp/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "Mrs",
+          "zh": "夫人",
+          "phonetic": "/ˈmɪsɪz/",
+          "sourcePage": 14,
+          "trainable": true
+        },
+        {
+          "en": "early",
+          "zh": "早到的",
+          "phonetic": "/ˈɜːli/",
+          "sourcePage": 14,
+          "trainable": true
+        },
+        {
+          "en": "helmet",
+          "zh": "头盔",
+          "phonetic": "/ˈhelmɪt/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "must",
+          "zh": "必须",
+          "phonetic": "/məst; mʌst/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "wear",
+          "zh": "戴",
+          "phonetic": "/weə(r)/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "attention",
+          "zh": "注意",
+          "phonetic": "/əˈtenʃn/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "pay attention to",
+          "zh": "注意",
+          "phonetic": "",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "traffic",
+          "zh": "交通",
+          "phonetic": "/ˈtræfɪk/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "traffic lights",
+          "zh": "交通信号灯",
+          "phonetic": "",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "Munich",
+          "zh": "慕尼黑（德国城市）",
+          "phonetic": "/ˈmjuːnɪk/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "Germany",
+          "zh": "德国",
+          "phonetic": "/ˈdʒɜːməni/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "Alaska",
+          "zh": "阿拉斯加州（美国州名）",
+          "phonetic": "/əˈlæskə/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "sled",
+          "zh": "雪橇",
+          "phonetic": "/sled/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "fast",
+          "zh": "快",
+          "phonetic": "/fɑːst/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "ferry",
+          "zh": "轮渡",
+          "phonetic": "/ˈferi/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "Papa Westray",
+          "zh": "帕帕韦斯特雷岛",
+          "phonetic": "/ˌpɑːpə ˈwestreɪ/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "Scotland",
+          "zh": "苏格兰",
+          "phonetic": "/ˈskɒtlənd/",
+          "sourcePage": 18,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 My weekend plan",
+      "words": [
+        {
+          "en": "visit",
+          "zh": "拜访",
+          "phonetic": "/ˈvɪzɪt/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "film",
+          "zh": "电影",
+          "phonetic": "/fɪlm/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "see a film",
+          "zh": "看电影",
+          "phonetic": "",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "trip",
+          "zh": "旅行",
+          "phonetic": "/trɪp/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "take a trip",
+          "zh": "去旅行",
+          "phonetic": "",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "supermarket",
+          "zh": "超市",
+          "phonetic": "/ˈsjuːpəmɑːkɪt/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "evening",
+          "zh": "晚上；傍晚",
+          "phonetic": "/ˈiːvnɪŋ/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "tonight",
+          "zh": "在今晚",
+          "phonetic": "/təˈnaɪt/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "tomorrow",
+          "zh": "明天",
+          "phonetic": "/təˈmɒrəʊ/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "next week",
+          "zh": "下周",
+          "phonetic": "",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "dictionary",
+          "zh": "词典",
+          "phonetic": "/ˈdɪkʃənri/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "comic",
+          "zh": "滑稽的",
+          "phonetic": "/ˈkɒmɪk/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "comic book",
+          "zh": "（儿童的）连环画册",
+          "phonetic": "",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "word",
+          "zh": "单词",
+          "phonetic": "/wɜːd/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "word book",
+          "zh": "单词书",
+          "phonetic": "",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "postcard",
+          "zh": "明信片",
+          "phonetic": "/ˈpəʊstkɑːd/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "lesson",
+          "zh": "课",
+          "phonetic": "/ˈlesn/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "space",
+          "zh": "太空",
+          "phonetic": "/speɪs/",
+          "sourcePage": 26,
+          "trainable": true
+        },
+        {
+          "en": "travel",
+          "zh": "（尤指长途）旅行",
+          "phonetic": "/ˈtrævl/",
+          "sourcePage": 26,
+          "trainable": true
+        },
+        {
+          "en": "half",
+          "zh": "一半",
+          "phonetic": "/hɑːf/",
+          "sourcePage": 26,
+          "trainable": true
+        },
+        {
+          "en": "price",
+          "zh": "价格",
+          "phonetic": "/praɪs/",
+          "sourcePage": 26,
+          "trainable": true
+        },
+        {
+          "en": "Mid-Autumn Festival",
+          "zh": "中秋节",
+          "phonetic": "/ˈmɪd ˈɔːtəm ˈfestɪvl/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "together",
+          "zh": "一起",
+          "phonetic": "/təˈgeðə(r)/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "get together",
+          "zh": "聚会",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "mooncake",
+          "zh": "月饼",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "poem",
+          "zh": "诗",
+          "phonetic": "/ˈpəʊɪm/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "moon",
+          "zh": "月亮",
+          "phonetic": "/muːn/",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 I have a pen pal",
+      "words": [
+        {
+          "en": "studies",
+          "zh": "（study 的第三人称单数形式）学习",
+          "phonetic": "/ˈstʌdiz/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "puzzle",
+          "zh": "谜",
+          "phonetic": "/ˈpʌzl/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "hiking",
+          "zh": "远足",
+          "phonetic": "/ˈhaɪkɪŋ/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "pen pal",
+          "zh": "笔友",
+          "phonetic": "/ˈpen pæl/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "hobby",
+          "zh": "业余爱好",
+          "phonetic": "/ˈhɒbi/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "jasmine",
+          "zh": "茉莉",
+          "phonetic": "/ˈdʒæzmɪn/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "idea",
+          "zh": "想法；主意",
+          "phonetic": "/aɪˈdɪə/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "Canberra",
+          "zh": "堪培拉（澳大利亚首都）",
+          "phonetic": "/ˈkænbərə/",
+          "sourcePage": 40,
+          "trainable": true
+        },
+        {
+          "en": "amazing",
+          "zh": "令人惊奇的",
+          "phonetic": "/əˈmeɪzɪŋ/",
+          "sourcePage": 40,
+          "trainable": true
+        },
+        {
+          "en": "shall",
+          "zh": "表示征求意见",
+          "phonetic": "/ʃəl; ʃæl/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "goal",
+          "zh": "射门",
+          "phonetic": "/gəʊl/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "join",
+          "zh": "加入",
+          "phonetic": "/dʒɔɪn/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "club",
+          "zh": "俱乐部",
+          "phonetic": "/klʌb/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "share",
+          "zh": "分享",
+          "phonetic": "/ʃeə(r)/",
+          "sourcePage": 42,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 What does he do?",
+      "words": [
+        {
+          "en": "factory",
+          "zh": "工厂",
+          "phonetic": "/ˈfæktri/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "worker",
+          "zh": "工人",
+          "phonetic": "/ˈwɜːkə(r)/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "postman",
+          "zh": "邮递员",
+          "phonetic": "/ˈpəʊstmən/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "businessman",
+          "zh": "商人；企业家",
+          "phonetic": "/ˈbɪznəsmæn/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "police officer",
+          "zh": "警察",
+          "phonetic": "/pəˈliːs ˈɒfɪsə(r)/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "fisherman",
+          "zh": "渔民",
+          "phonetic": "/ˈfɪʃəmən/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "scientist",
+          "zh": "科学家",
+          "phonetic": "/ˈsaɪəntɪst/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "pilot",
+          "zh": "飞行员",
+          "phonetic": "/ˈpaɪlət/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "coach",
+          "zh": "教练",
+          "phonetic": "/kəʊtʃ/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "country",
+          "zh": "国家",
+          "phonetic": "/ˈkʌntri/",
+          "sourcePage": 48,
+          "trainable": true
+        },
+        {
+          "en": "head teacher",
+          "zh": "校长",
+          "phonetic": "",
+          "sourcePage": 48,
+          "trainable": true
+        },
+        {
+          "en": "sea",
+          "zh": "大海",
+          "phonetic": "/siː/",
+          "sourcePage": 50,
+          "trainable": true
+        },
+        {
+          "en": "stay",
+          "zh": "保持",
+          "phonetic": "/steɪ/",
+          "sourcePage": 50,
+          "trainable": true
+        },
+        {
+          "en": "university",
+          "zh": "大学",
+          "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "gym",
+          "zh": "体育馆",
+          "phonetic": "/dʒɪm/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "if",
+          "zh": "如果",
+          "phonetic": "/ɪf/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "reporter",
+          "zh": "记者",
+          "phonetic": "/rɪˈpɔːtə(r)/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "use",
+          "zh": "使用",
+          "phonetic": "/juːz/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "type",
+          "zh": "打字",
+          "phonetic": "/taɪp/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "quickly",
+          "zh": "迅速地",
+          "phonetic": "/ˈkwɪkli/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "secretary",
+          "zh": "秘书",
+          "phonetic": "/ˈsekrətri/",
+          "sourcePage": 52,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 How do you feel?",
+      "words": [
+        {
+          "en": "angry",
+          "zh": "生气的",
+          "phonetic": "/ˈæŋgri/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "afraid",
+          "zh": "害怕",
+          "phonetic": "/əˈfreɪd/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "sad",
+          "zh": "难过的",
+          "phonetic": "/sæd/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "worried",
+          "zh": "担心的；发愁的",
+          "phonetic": "/ˈwʌrid/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "happy",
+          "zh": "高兴的",
+          "phonetic": "/ˈhæpi/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "see a doctor",
+          "zh": "看病",
+          "phonetic": "",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "wear",
+          "zh": "穿",
+          "phonetic": "/weə(r)/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "more",
+          "zh": "更多的",
+          "phonetic": "/mɔː(r)/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "deep",
+          "zh": "深的",
+          "phonetic": "/diːp/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "breath",
+          "zh": "呼吸",
+          "phonetic": "/breθ/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "take a deep breath",
+          "zh": "深深吸一口气",
+          "phonetic": "",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "count",
+          "zh": "数数",
+          "phonetic": "/kaʊnt/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "count to ten",
+          "zh": "数到十",
+          "phonetic": "",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "chase",
+          "zh": "追赶",
+          "phonetic": "/tʃeɪs/",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "mice",
+          "zh": "（mouse 的复数）老鼠",
+          "phonetic": "/maɪs/",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "bad",
+          "zh": "邪恶的；坏的",
+          "phonetic": "/bæd/",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "hurt",
+          "zh": "（使）受伤",
+          "phonetic": "/hɜːt/",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "ill",
+          "zh": "有病；不舒服",
+          "phonetic": "/ɪl/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "wrong",
+          "zh": "有毛病",
+          "phonetic": "/rɒŋ/",
+          "sourcePage": 60,
+          "trainable": true
+        },
+        {
+          "en": "should",
+          "zh": "应该",
+          "phonetic": "/ʃəd; ʃʊd/",
+          "sourcePage": 60,
+          "trainable": true
+        },
+        {
+          "en": "feel",
+          "zh": "觉得；感到",
+          "phonetic": "/fiːl/",
+          "sourcePage": 60,
+          "trainable": true
+        },
+        {
+          "en": "well",
+          "zh": "健康；身体好",
+          "phonetic": "/wel/",
+          "sourcePage": 60,
+          "trainable": true
+        },
+        {
+          "en": "sit",
+          "zh": "坐",
+          "phonetic": "/sɪt/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "grass",
+          "zh": "草坪",
+          "phonetic": "/grɑːs/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "hear",
+          "zh": "听见",
+          "phonetic": "/hɪə(r)/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "ant",
+          "zh": "蚂蚁",
+          "phonetic": "/ænt/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "worry",
+          "zh": "担心；担忧",
+          "phonetic": "/ˈwʌri/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "stuck",
+          "zh": "陷住；无法移动",
+          "phonetic": "/stʌk/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "mud",
+          "zh": "泥",
+          "phonetic": "/mʌd/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "pull",
+          "zh": "拉；拽",
+          "phonetic": "/pʊl/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "everyone",
+          "zh": "每人",
+          "phonetic": "/ˈevriwʌn/",
+          "sourcePage": 62,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

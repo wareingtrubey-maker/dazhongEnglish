@@ -1,0 +1,725 @@
+{
+  "id": "pep-primary-g4-s1",
+  "name": "四上 · 经典版",
+  "stage": "primary",
+  "grade": 4,
+  "term": 1,
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "My classroom",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "classic-glossary-v1",
+  "source": "人教PEP经典版课本 Appendix 1（第70–71页）",
+  "notice": "依据课本单元词汇表整理，收录全部词条。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 My classroom",
+      "words": [
+        {
+          "en": "classroom",
+          "zh": "教室",
+          "phonetic": "/ˈklɑːsruːm/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "window",
+          "zh": "窗户",
+          "phonetic": "/ˈwɪndəʊ/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "blackboard",
+          "zh": "黑板",
+          "phonetic": "/ˈblækbɔːd/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "light",
+          "zh": "电灯",
+          "phonetic": "/laɪt/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "picture",
+          "zh": "图画",
+          "phonetic": "/ˈpɪktʃə(r)/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "door",
+          "zh": "门",
+          "phonetic": "/dɔː(r)/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "teacher's desk",
+          "zh": "讲台",
+          "phonetic": "",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "computer",
+          "zh": "计算机",
+          "phonetic": "/kəmˈpjuːtə(r)/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "fan",
+          "zh": "风扇",
+          "phonetic": "/fæn/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "wall",
+          "zh": "墙壁",
+          "phonetic": "/wɔːl/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "floor",
+          "zh": "地板",
+          "phonetic": "/flɔː(r)/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "really",
+          "zh": "（表示兴趣或惊讶）真的",
+          "phonetic": "/ˈrɪəli/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "near",
+          "zh": "距离近",
+          "phonetic": "/nɪə(r)/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "TV",
+          "zh": "电视",
+          "phonetic": "/ˌtiː ˈviː/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "clean",
+          "zh": "打扫",
+          "phonetic": "/kliːn/",
+          "sourcePage": 7,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "help",
+          "zh": "帮助",
+          "phonetic": "/help/",
+          "sourcePage": 7,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My schoolbag",
+      "words": [
+        {
+          "en": "schoolbag",
+          "zh": "书包",
+          "phonetic": "/ˈskuːlbæg/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "maths book",
+          "zh": "数学书",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "English book",
+          "zh": "英语书",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "Chinese book",
+          "zh": "语文书",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "storybook",
+          "zh": "故事书",
+          "phonetic": "/ˈstɔːribʊk/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "candy",
+          "zh": "糖果",
+          "phonetic": "/ˈkændi/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "notebook",
+          "zh": "笔记本",
+          "phonetic": "/ˈnəʊtbʊk/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "toy",
+          "zh": "玩具",
+          "phonetic": "/tɔɪ/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "key",
+          "zh": "钥匙",
+          "phonetic": "/kiː/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "wow",
+          "zh": "哇；呀",
+          "phonetic": "/waʊ/",
+          "sourcePage": 14,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "lost",
+          "zh": "丢失（lose的过去式形式）",
+          "phonetic": "/lɒst/",
+          "sourcePage": 17,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "so much",
+          "zh": "非常地",
+          "phonetic": "",
+          "sourcePage": 17,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "cute",
+          "zh": "可爱的",
+          "phonetic": "/kjuːt/",
+          "sourcePage": 19,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 My friends",
+      "words": [
+        {
+          "en": "strong",
+          "zh": "强壮的",
+          "phonetic": "/strɒŋ/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "friendly",
+          "zh": "友好的",
+          "phonetic": "/ˈfrendli/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "quiet",
+          "zh": "安静的",
+          "phonetic": "/ˈkwaɪət/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "hair",
+          "zh": "头发",
+          "phonetic": "/heə(r)/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "shoe",
+          "zh": "鞋",
+          "phonetic": "/ʃuː/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "glasses",
+          "zh": "眼镜",
+          "phonetic": "/ˈglɑːsɪz/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "his",
+          "zh": "他的",
+          "phonetic": "/hɪz/",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "or",
+          "zh": "或者",
+          "phonetic": "/ɔː(r)/",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "right",
+          "zh": "正确的；对的",
+          "phonetic": "/raɪt/",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "hat",
+          "zh": "（常指带檐的）帽子",
+          "phonetic": "/hæt/",
+          "sourcePage": 29,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "her",
+          "zh": "她的",
+          "phonetic": "/hə(r)；hɜː(r)/",
+          "sourcePage": 29,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 My home",
+      "words": [
+        {
+          "en": "bedroom",
+          "zh": "卧室",
+          "phonetic": "/ˈbedruːm/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "living room",
+          "zh": "客厅；起居室",
+          "phonetic": "",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "study",
+          "zh": "书房",
+          "phonetic": "/ˈstʌdi/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "kitchen",
+          "zh": "厨房",
+          "phonetic": "/ˈkɪtʃɪn/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "bathroom",
+          "zh": "浴室；洗手间",
+          "phonetic": "/ˈbɑːθruːm/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "bed",
+          "zh": "床",
+          "phonetic": "/bed/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "phone",
+          "zh": "电话",
+          "phonetic": "/fəʊn/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "table",
+          "zh": "桌子",
+          "phonetic": "/ˈteɪbl/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sofa",
+          "zh": "长沙发",
+          "phonetic": "/ˈsəʊfə/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fridge",
+          "zh": "冰箱",
+          "phonetic": "/frɪdʒ/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "find",
+          "zh": "找到",
+          "phonetic": "/faɪnd/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "them",
+          "zh": "他（她、它）们",
+          "phonetic": "/ðəm/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Dinner's ready",
+      "words": [
+        {
+          "en": "beef",
+          "zh": "牛肉",
+          "phonetic": "/biːf/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "chicken",
+          "zh": "鸡肉",
+          "phonetic": "/ˈtʃɪkɪn/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "noodles",
+          "zh": "面条",
+          "phonetic": "/ˈnuːdlz/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "soup",
+          "zh": "汤",
+          "phonetic": "/suːp/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "vegetable",
+          "zh": "蔬菜",
+          "phonetic": "/ˈvedʒtəbl/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "chopsticks",
+          "zh": "筷子",
+          "phonetic": "/ˈtʃɒpstɪks/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "bowl",
+          "zh": "碗",
+          "phonetic": "/bəʊl/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fork",
+          "zh": "餐叉",
+          "phonetic": "/fɔːk/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "knife",
+          "zh": "刀",
+          "phonetic": "/naɪf/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "spoon",
+          "zh": "勺",
+          "phonetic": "/spuːn/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "dinner",
+          "zh": "（中午或晚上吃的）正餐",
+          "phonetic": "/ˈdɪnə(r)/",
+          "sourcePage": 48,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "ready",
+          "zh": "准备好",
+          "phonetic": "/ˈredi/",
+          "sourcePage": 48,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "help yourself",
+          "zh": "为（自己）取用",
+          "phonetic": "",
+          "sourcePage": 51,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "pass",
+          "zh": "给；递",
+          "phonetic": "/pɑːs/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "try",
+          "zh": "试；尝试",
+          "phonetic": "/traɪ/",
+          "sourcePage": 53,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Meet my family!",
+      "words": [
+        {
+          "en": "parents",
+          "zh": "父母",
+          "phonetic": "/ˈpeərənts/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cousin",
+          "zh": "同辈表亲（或堂亲）",
+          "phonetic": "/ˈkʌzn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "uncle",
+          "zh": "舅父；叔父；伯父；姑父；姨夫",
+          "phonetic": "/ˈʌŋkl/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "aunt",
+          "zh": "姑母；姨母",
+          "phonetic": "/ɑːnt/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "baby brother",
+          "zh": "婴儿小弟弟",
+          "phonetic": "",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "doctor",
+          "zh": "医生",
+          "phonetic": "/ˈdɒktə(r)/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cook",
+          "zh": "厨师",
+          "phonetic": "/kʊk/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "driver",
+          "zh": "司机",
+          "phonetic": "/ˈdraɪvə(r)/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "farmer",
+          "zh": "农民",
+          "phonetic": "/ˈfɑːmə(r)/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "nurse",
+          "zh": "护士",
+          "phonetic": "/nɜːs/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "people",
+          "zh": "人们",
+          "phonetic": "/ˈpiːpl/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "but",
+          "zh": "但是",
+          "phonetic": "/bʌt/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "little",
+          "zh": "小的",
+          "phonetic": "/ˈlɪtl/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "puppy",
+          "zh": "小狗",
+          "phonetic": "/ˈpʌpi/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "football player",
+          "zh": "足球运动员",
+          "phonetic": "/ˈfʊtbɔːl ˈpleɪə(r)/",
+          "sourcePage": 61,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "job",
+          "zh": "工作",
+          "phonetic": "/dʒɒb/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "basketball",
+          "zh": "篮球",
+          "phonetic": "/ˈbɑːskɪtbɔːl/",
+          "sourcePage": 63,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

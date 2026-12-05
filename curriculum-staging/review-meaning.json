@@ -1,0 +1,1178 @@
+[
+  {
+    "entryId": "pep-primary-g6-s1/u1/1",
+    "word": "science",
+    "originalMeaning": "n. 科学；技术；学科；理科",
+    "meaning": "n. 科学",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/2",
+    "word": "museum",
+    "originalMeaning": "n. 博物馆",
+    "meaning": "n. 博物馆",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/3",
+    "word": "post office",
+    "originalMeaning": "n. 邮局；邮政部门；邮政系统；邮差敲门游戏（儿童用假托的信件换取亲吻）",
+    "meaning": "邮局",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/4",
+    "word": "bookstore",
+    "originalMeaning": "n. 书店（等于bookshop）",
+    "meaning": "n. 书店（等于bookshop）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/5",
+    "word": "cinema",
+    "originalMeaning": "n. 电影；电影院；电影业，电影制作术",
+    "meaning": "电影院",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/6",
+    "word": "hospital",
+    "originalMeaning": "n. 医院",
+    "meaning": "n. 医院",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/7",
+    "word": "crossing",
+    "originalMeaning": "n. 十字路口；杂交；横渡；横道；v. 横越（cross的现在分词）",
+    "meaning": "n. 十字路口",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/8",
+    "word": "turn",
+    "originalMeaning": "n. 转弯；变化；(损害或有益于别人的)行为，举动，举止；vi. 转向；转变；转动；vt. 转动，使旋转；转弯；翻过来；兑换",
+    "meaning": "n. 转弯",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/9",
+    "word": "left",
+    "originalMeaning": "adj. 左边的；左派的；剩下的；adv. 在左面；n. 左边；左派；激进分子；v. 离开（leave的过去式）",
+    "meaning": "adj. 左边的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/10",
+    "word": "straight",
+    "originalMeaning": "n. 直；直线；直男，直女，异性恋者；adj. 直的；连续的；笔直的；正直的；整齐的；异性恋的；adv. 直接地；不断地；立即；坦率地",
+    "meaning": "笔直的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/11",
+    "word": "right",
+    "originalMeaning": "n. 正确；右边；正义；adj. 正确的；直接的；右方的；vt. 纠正；adv. 正确地；恰当地；彻底地；vi. 复正；恢复平稳",
+    "meaning": "右边",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/12",
+    "word": "ask",
+    "originalMeaning": "vt. 问，询问；要求；需要；邀请；讨价；vi. 问，询问；要求",
+    "meaning": "vt. 问，询问",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/13",
+    "word": "sir",
+    "originalMeaning": "n. 先生；（用于姓名前）爵士；阁下；（中小学生对男教师的称呼）先生；老师",
+    "meaning": "n. 先生",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/14",
+    "word": "interesting",
+    "originalMeaning": "adj. 有趣的；引起兴趣的，令人关注的",
+    "meaning": "adj. 有趣的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/15",
+    "word": "Italian",
+    "originalMeaning": "n. 意大利人；意大利语；adj. 意大利的；意大利文化的；意大利语的",
+    "meaning": "n. 意大利人",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/16",
+    "word": "restaurant",
+    "originalMeaning": "n. 餐馆；[经] 饭店",
+    "meaning": "n. 餐馆",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/17",
+    "word": "pizza",
+    "originalMeaning": "n. 比萨饼（一种涂有乳酪核番茄酱的意大利式有馅烘饼）",
+    "meaning": "n. 比萨饼（一种涂有乳酪核番茄酱的意大利式有馅烘饼）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/18",
+    "word": "street",
+    "originalMeaning": "n. 街道；adj. 街道的",
+    "meaning": "n. 街道",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/19",
+    "word": "get",
+    "originalMeaning": "n. 生殖；幼兽；vi. 成为；变得；到达；vt. 使得；获得；受到；变成",
+    "meaning": "到达",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/20",
+    "word": "GPS",
+    "originalMeaning": "abbr. 全球定位系统（Global Position System）；通用雷达（General Purpose Radar）；炮长主瞄准镜（Gunner's Primary Sight）",
+    "meaning": "全球定位系统",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/21",
+    "word": "gave",
+    "originalMeaning": "v. 给予（give的过去式）",
+    "meaning": "v. 给予（give的过去式）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/22",
+    "word": "feature",
+    "originalMeaning": "n. 特色，特征；容貌；特写或专题节目；vt. 特写；以…为特色；由…主演；vi. 起重要作用",
+    "meaning": "n. 特色，特征",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/23",
+    "word": "follow",
+    "originalMeaning": "n. 跟随；追随；vi. 跟随；接着；vt. 跟随；遵循；追求；密切注意，注视；注意；倾听",
+    "meaning": "跟随",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/24",
+    "word": "far",
+    "originalMeaning": "n. 远方；adj. 远的；久远的；adv. 很；遥远地；久远地；到很远的距离；到很深的程度",
+    "meaning": "远的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u1/25",
+    "word": "tell",
+    "originalMeaning": "vt. 告诉，说；辨别；吩咐；断定；vi. 讲述；告发，泄密；识别",
+    "meaning": "vt. 告诉，说",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/1",
+    "word": "on foot",
+    "originalMeaning": "na. 步行；在进行中；徒步",
+    "meaning": "na. 步行",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/2",
+    "word": "by",
+    "originalMeaning": "prep. 通过；被；依据；经由；在附近；在……之前；adv. 通过；经过；附近；[互联网] 白俄罗斯的国家代码顶级域名",
+    "meaning": "通过",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/3",
+    "word": "bus",
+    "originalMeaning": "n. 公共汽车；乘公共汽车",
+    "meaning": "n. 公共汽车",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/4",
+    "word": "plane",
+    "originalMeaning": "n. 飞机；平面；程度，水平；adj. 平的；平面的；vt. 刨平；用刨子刨；掠过水面；vi. 刨；乘飞机旅行；翱翔",
+    "meaning": "n. 飞机",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/5",
+    "word": "taxi",
+    "originalMeaning": "n. 出租汽车；vt. 使滑行；用出租车送；vi. 乘出租车；滑行",
+    "meaning": "n. 出租汽车",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/6",
+    "word": "ship",
+    "originalMeaning": "n. 船；舰；太空船；vt. 运送，乘船；以船运送；vi. 上船；乘船旅行；当船员",
+    "meaning": "n. 船",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/7",
+    "word": "subway",
+    "originalMeaning": "n. 地铁；地道；vi. 乘地铁",
+    "meaning": "n. 地铁",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/8",
+    "word": "train",
+    "originalMeaning": "n. 火车；行列；长队；裙裾；v. 培养；训练；瞄准",
+    "meaning": "n. 火车",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/9",
+    "word": "slow",
+    "originalMeaning": "adj. 慢的；减速的；迟钝的；vt. 放慢；阻碍；vi. 变慢；变萧条；adv. 慢慢地；迟缓地",
+    "meaning": "adj. 慢的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/10",
+    "word": "down",
+    "originalMeaning": "prep. 沿着，往下；n. 软毛，绒毛；[地质] 开阔的高地；adj. 向下的；vt. 打倒，击败；adv. 向下，下去；在下面；vi. 下降；下去",
+    "meaning": "prep. 沿着，往下",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/11",
+    "word": "slow down",
+    "originalMeaning": "na. 闲下来；减缓；放慢速度；减速",
+    "meaning": "放慢速度",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/12",
+    "word": "stop",
+    "originalMeaning": "n. 停止；车站；障碍；逗留；vi. 停止；中止；逗留；被塞住；vt. 停止；堵塞；断绝",
+    "meaning": "n. 停止",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/13",
+    "word": "Mrs",
+    "originalMeaning": "n. 太太；夫人（用于已婚妇女姓名前的尊称）",
+    "meaning": "n. 太太",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/14",
+    "word": "early",
+    "originalMeaning": "adj. 早期的；早熟的；adv. 提早；在初期",
+    "meaning": "adj. 早期的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/15",
+    "word": "helmet",
+    "originalMeaning": "n. 钢盔，头盔",
+    "meaning": "n. 钢盔，头盔",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/16",
+    "word": "must",
+    "originalMeaning": "aux. 必须，一定；可以，应当；很可能；n. 绝对必要的事物；未发酵葡萄汁",
+    "meaning": "aux. 必须，一定",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/17",
+    "word": "wear",
+    "originalMeaning": "n. 衣物；磨损；耐久性；v. 穿着；用旧；耗损；面露",
+    "meaning": "穿着",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/18",
+    "word": "attention",
+    "originalMeaning": "n. 注意力；关心；立正！（口令）",
+    "meaning": "n. 注意力",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/19",
+    "word": "pay attention to",
+    "originalMeaning": "na. 注意",
+    "meaning": "na. 注意",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/20",
+    "word": "traffic",
+    "originalMeaning": "n. 交通；运输；贸易；[通信] 通信量；vt. 用…作交换；在…通行；vi. 交易，买卖",
+    "meaning": "n. 交通",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/21",
+    "word": "traffic lights",
+    "originalMeaning": "n. 交通信号灯；红绿灯",
+    "meaning": "n. 交通信号灯",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/22",
+    "word": "Munich",
+    "originalMeaning": "n. 慕尼黑（联邦德国城市）",
+    "meaning": "n. 慕尼黑（联邦德国城市）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/23",
+    "word": "Germany",
+    "originalMeaning": "n. 德国",
+    "meaning": "n. 德国",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/24",
+    "word": "Alaska",
+    "originalMeaning": "n. 阿拉斯加州",
+    "meaning": "n. 阿拉斯加州",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u2/25",
+    "word": "sled",
+    "originalMeaning": "n. 雪橇；vt. 用摘棉机摘；用雪橇运；vi. 乘雪橇；用雪橇运",
+    "meaning": "n. 雪橇",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/1",
+    "word": "fast",
+    "originalMeaning": "n. 斋戒；绝食；adj. 快速的，迅速的；紧的，稳固的；adv. 迅速地；紧紧地；彻底地；vi. 禁食，斋戒",
+    "meaning": "快速的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/2",
+    "word": "ferry",
+    "originalMeaning": "n. 渡船；摆渡；渡口；vt. （乘渡船）渡过；用渡船运送；空运；vi. 摆渡；来往行驶",
+    "meaning": "n. 渡船",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/3",
+    "word": "Papa Westray",
+    "originalMeaning": "帕帕威斯垂岛",
+    "meaning": "帕帕威斯垂岛",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/4",
+    "word": "Scotland",
+    "originalMeaning": "n. 苏格兰",
+    "meaning": "n. 苏格兰",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/5",
+    "word": "visit",
+    "originalMeaning": "n. 访问；参观；逗留；vt. 访问；参观；视察；vi. 访问；暂住；闲谈",
+    "meaning": "n. 访问",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/6",
+    "word": "film",
+    "originalMeaning": "n. 电影；薄膜；胶卷；轻烟；vt. 在…上覆以薄膜；",
+    "meaning": "电影",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/7",
+    "word": "see a film",
+    "originalMeaning": "看电影；去看电影；去电影院看电影",
+    "meaning": "看电影",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/8",
+    "word": "trip",
+    "originalMeaning": "n. 旅行；绊倒；差错；vt. 绊倒；使犯错；vi. 绊倒；远足；犯错误；轻快地走",
+    "meaning": "n. 旅行",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/9",
+    "word": "take a trip",
+    "originalMeaning": "na. 旅行",
+    "meaning": "na. 旅行",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/10",
+    "word": "supermarket",
+    "originalMeaning": "n. 超级市场；自助售货商店",
+    "meaning": "n. 超级市场",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/11",
+    "word": "evening",
+    "originalMeaning": "n. 晚上；傍晚；（联欢性的）晚会；后期；adj. 在晚上的；为晚上的；晚上用的；int. 晚上好（等于good evening）",
+    "meaning": "n. 晚上",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/12",
+    "word": "tonight",
+    "originalMeaning": "n. 今晚；adv. 在今晚",
+    "meaning": "n. 今晚",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/13",
+    "word": "tomorrow",
+    "originalMeaning": "n. 明天；未来；adv. 明天；未来地（等于to-morrow）",
+    "meaning": "n. 明天",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/14",
+    "word": "next week",
+    "originalMeaning": "na. 下星期",
+    "meaning": "na. 下星期",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/15",
+    "word": "dictionary",
+    "originalMeaning": "n. 字典；词典",
+    "meaning": "n. 字典",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/16",
+    "word": "comic",
+    "originalMeaning": "n. 连环漫画；喜剧演员；滑稽人物；adj. 喜剧的；滑稽的；有趣的",
+    "meaning": "n. 连环漫画",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/17",
+    "word": "comic book",
+    "originalMeaning": "n. 漫画书",
+    "meaning": "n. 漫画书",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/18",
+    "word": "word",
+    "originalMeaning": "n. [语] 单词；话语；消息；诺言；命令；vt. 用言辞表达",
+    "meaning": "n. [语] 单词",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/19",
+    "word": "word book",
+    "originalMeaning": "n. 词典；字汇表；歌词集",
+    "meaning": "字汇表",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/20",
+    "word": "postcard",
+    "originalMeaning": "n. 明信片",
+    "meaning": "n. 明信片",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/21",
+    "word": "lesson",
+    "originalMeaning": "n. 教训；课；vt. 教训；上课",
+    "meaning": "课",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/22",
+    "word": "space",
+    "originalMeaning": "n. 空间；太空；距离；vt. 隔开；vi. 留间隔",
+    "meaning": "n. 空间",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/23",
+    "word": "travel",
+    "originalMeaning": "n. 旅行；游历；漫游；vt. 经过；在…旅行；vi. 旅行；行进；步行；交往",
+    "meaning": "n. 旅行",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/24",
+    "word": "half",
+    "originalMeaning": "n. 一半；半场；半学年；adj. 一半的；不完全的；半途的；adv. 一半地；部分",
+    "meaning": "n. 一半",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u3/25",
+    "word": "price",
+    "originalMeaning": "n. 价格；价值；代价；vt. 给……定价；问……的价格",
+    "meaning": "n. 价格",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/1",
+    "word": "Mid-Autumn Festival",
+    "originalMeaning": "《英汉医学词典》mid autumn festival；中秋节",
+    "meaning": "中秋节",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/2",
+    "word": "together",
+    "originalMeaning": "adj. 新潮的；情绪稳定的，做事有效率的；adv. 一起；同时；相互；连续地；总共",
+    "meaning": "一起",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/3",
+    "word": "get together",
+    "originalMeaning": "na. 聚集；集合；汇齐；积累",
+    "meaning": "na. 聚集",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/4",
+    "word": "mooncake",
+    "originalMeaning": "n. 月饼",
+    "meaning": "n. 月饼",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/5",
+    "word": "poem",
+    "originalMeaning": "n. 诗",
+    "meaning": "n. 诗",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/6",
+    "word": "moon",
+    "originalMeaning": "n. 月亮；月球；月光；卫星；vi. 闲荡；出神；vt. 虚度",
+    "meaning": "n. 月亮",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/7",
+    "word": "studies",
+    "originalMeaning": "n. 研究；学习；学业（study的复数）；v. 学习（study的第三人称单数形式）",
+    "meaning": "n. 研究",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/8",
+    "word": "puzzle",
+    "originalMeaning": "n. 谜；难题；迷惑；vt. 使…困惑；使…为难；苦思而得出；vi. 迷惑；冥思苦想",
+    "meaning": "n. 谜",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/9",
+    "word": "hiking",
+    "originalMeaning": "n. 徒步旅行",
+    "meaning": "n. 徒步旅行",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/10",
+    "word": "pen pal",
+    "originalMeaning": "abbr. (=pen-friend)；n. 笔友",
+    "meaning": "笔友",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/11",
+    "word": "hobby",
+    "originalMeaning": "n. 嗜好；业余爱好",
+    "meaning": "n. 嗜好",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/12",
+    "word": "jasmine",
+    "originalMeaning": "n. 茉莉；淡黄色",
+    "meaning": "n. 茉莉",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/13",
+    "word": "idea",
+    "originalMeaning": "n. 想法；主意；概念",
+    "meaning": "n. 想法",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/14",
+    "word": "Canberra",
+    "originalMeaning": "n. 堪培拉（澳大利亚的首都）",
+    "meaning": "n. 堪培拉（澳大利亚的首都）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/15",
+    "word": "amazing",
+    "originalMeaning": "adj. 令人惊异的；v. 使吃惊（amaze的ing形式）",
+    "meaning": "adj. 令人惊异的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/16",
+    "word": "shall",
+    "originalMeaning": "aux. 应；会；将；必须",
+    "meaning": "aux. 应",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/17",
+    "word": "goal",
+    "originalMeaning": "n. 目标；球门，得分数；终点；vi. 攻门，射门得分",
+    "meaning": "n. 目标",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/18",
+    "word": "join",
+    "originalMeaning": "vt. 参加；结合；连接；vi. 加入；参加；结合；n. 结合；连接；接合点",
+    "meaning": "vt. 参加",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/19",
+    "word": "club",
+    "originalMeaning": "n. 俱乐部，社团；夜总会；棍棒；（扑克牌中的）梅花；adj. 俱乐部的；vt. 用棍棒打；募集；vi. 集资；组成俱乐部",
+    "meaning": "n. 俱乐部，社团",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/20",
+    "word": "share",
+    "originalMeaning": "n. 份额；股份；vt. 分享，分担；分配；vi. 共享；分担",
+    "meaning": "分享",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/21",
+    "word": "factory",
+    "originalMeaning": "n. 工厂；制造厂；代理店",
+    "meaning": "n. 工厂",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/22",
+    "word": "worker",
+    "originalMeaning": "n. 工人；劳动者；职蚁",
+    "meaning": "n. 工人",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/23",
+    "word": "postman",
+    "originalMeaning": "n. 邮递员；邮差",
+    "meaning": "n. 邮递员",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u4/24",
+    "word": "businessman",
+    "originalMeaning": "n. 商人",
+    "meaning": "n. 商人",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/1",
+    "word": "police officer",
+    "originalMeaning": "n. 警官；警察；警务人员",
+    "meaning": "n. 警官",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/2",
+    "word": "fisherman",
+    "originalMeaning": "n. 渔夫；渔人",
+    "meaning": "n. 渔夫",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/3",
+    "word": "scientist",
+    "originalMeaning": "n. 科学家",
+    "meaning": "n. 科学家",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/4",
+    "word": "pilot",
+    "originalMeaning": "n. 飞行员；领航员；adj. 试点的；v. 驾驶；领航；试用",
+    "meaning": "n. 飞行员",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/5",
+    "word": "coach",
+    "originalMeaning": "n. 教练；旅客车厢；长途公车；四轮大马车；vt. 训练；指导；vi. 作指导；接受辅导；坐马车旅行；n.  蔻驰（皮革品牌）",
+    "meaning": "n. 教练",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/6",
+    "word": "country",
+    "originalMeaning": "n. 国家，国土；国民；乡下，农村；乡村；故乡；adj. 祖国的，故乡的；地方的，乡村的；国家的；粗鲁的；乡村音乐的",
+    "meaning": "n. 国家，国土",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/7",
+    "word": "head teacher",
+    "originalMeaning": "n. 校长",
+    "meaning": "n. 校长",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/8",
+    "word": "sea",
+    "originalMeaning": "n. 海；海洋；许多；大量",
+    "meaning": "n. 海",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/9",
+    "word": "stay",
+    "originalMeaning": "n. 逗留；停止；支柱；vi. 停留；坚持；暂住；停下；vt. 坚持；暂住；抑制",
+    "meaning": "n. 逗留",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/10",
+    "word": "university",
+    "originalMeaning": "n. 大学；综合性大学；大学校舍",
+    "meaning": "n. 大学",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/11",
+    "word": "gym",
+    "originalMeaning": "n. 健身房；体育；体育馆",
+    "meaning": "n. 健身房",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/12",
+    "word": "if",
+    "originalMeaning": "conj. （表条件）如果；即使；是否；（表假设）假如；n. 条件；设想",
+    "meaning": "conj. （表条件）如果",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/13",
+    "word": "reporter",
+    "originalMeaning": "n. 记者",
+    "meaning": "n. 记者",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/14",
+    "word": "use",
+    "originalMeaning": "n. 使用；用途；发挥；vt. 利用；耗费；vi. 使用，运用",
+    "meaning": "使用",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/15",
+    "word": "type",
+    "originalMeaning": "n. 类型，品种；模范；样式；vt. 打字；测定（血等）类型；vi. 打字",
+    "meaning": "打字",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/16",
+    "word": "quickly",
+    "originalMeaning": "adv. 迅速地；很快地",
+    "meaning": "adv. 迅速地",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/17",
+    "word": "secretary",
+    "originalMeaning": "n. 秘书；书记；部长；大臣",
+    "meaning": "n. 秘书",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/18",
+    "word": "angry",
+    "originalMeaning": "adj. 生气的；愤怒的；狂暴的；（伤口等）发炎的",
+    "meaning": "adj. 生气的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/19",
+    "word": "afraid",
+    "originalMeaning": "adj. 害怕的；恐怕；担心的",
+    "meaning": "adj. 害怕的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/20",
+    "word": "sad",
+    "originalMeaning": "adj. 难过的；悲哀的，令人悲痛的；凄惨的，阴郁的（形容颜色）",
+    "meaning": "adj. 难过的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/21",
+    "word": "worried",
+    "originalMeaning": "adj. 担心的",
+    "meaning": "adj. 担心的",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/22",
+    "word": "happy",
+    "originalMeaning": "adj. 幸福的；高兴的；巧妙的",
+    "meaning": "高兴的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/23",
+    "word": "see a doctor",
+    "originalMeaning": "na. 去就医；去看医生",
+    "meaning": "na. 去就医",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u5/24",
+    "word": "wear",
+    "originalMeaning": "n. 衣物；磨损；耐久性；v. 穿着；用旧；耗损；面露",
+    "meaning": "穿着",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/1",
+    "word": "more",
+    "originalMeaning": "adv. 更多；此外；更大程度地；adj. 更多的；附加的；pron. 更多的数量；n. 更多",
+    "meaning": "adv. 更多",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/2",
+    "word": "deep",
+    "originalMeaning": "n. 深处；深渊；adj. 深的；低沉的；深奥的；adv. 深入地；深深地；迟",
+    "meaning": "深的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/3",
+    "word": "breath",
+    "originalMeaning": "n. 呼吸，气息；一口气，（呼吸的）一次；瞬间，瞬息；微风；迹象；无声音，气音",
+    "meaning": "n. 呼吸，气息",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/4",
+    "word": "take a deep breath",
+    "originalMeaning": "na. 行深呼吸",
+    "meaning": "na. 行深呼吸",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/5",
+    "word": "count",
+    "originalMeaning": "n. 计数；计算；伯爵；vt. 计算；认为；vi. 计数；有价值",
+    "meaning": "计数",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/6",
+    "word": "count to ten",
+    "originalMeaning": "数到十；十；沉静下来",
+    "meaning": "数到十",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/7",
+    "word": "chase",
+    "originalMeaning": "n. 追逐；追赶；追击；vt. 追逐；追捕；试图赢得；雕镂；vi. 追逐；追赶；奔跑",
+    "meaning": "n. 追逐",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/8",
+    "word": "mice",
+    "originalMeaning": "n. 老鼠（mouse的复数）",
+    "meaning": "n. 老鼠（mouse的复数）",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/9",
+    "word": "bad",
+    "originalMeaning": "n. 坏事；坏人；adj. 坏的；严重的；劣质的；adv. 很，非常；坏地；邪恶地",
+    "meaning": "坏的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/10",
+    "word": "hurt",
+    "originalMeaning": "n. 痛苦；危害；痛苦的原因；vt. 使受伤；损害；使疼痛；使痛心；adj. 受伤的；痛苦的；受损的；vi. 感到疼痛；有坏处；带来痛苦",
+    "meaning": "使受伤",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/11",
+    "word": "ill",
+    "originalMeaning": "n. 疾病；不幸；adj. 生病的；坏的；邪恶的；不吉利的；adv. 不利地；恶劣地；几乎不",
+    "meaning": "生病的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/12",
+    "word": "wrong",
+    "originalMeaning": "n. 坏事；不公正；adj. 错误的；失常的；不适当的；vt. 委屈；无理地对待；诽谤；adv. 错误地；邪恶地，不正当地",
+    "meaning": "错误的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/13",
+    "word": "should",
+    "originalMeaning": "aux. 应该；就；可能；将要",
+    "meaning": "aux. 应该",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/14",
+    "word": "feel",
+    "originalMeaning": "n. 感觉；触摸；vi. 觉得；摸索；vt. 感觉；认为；触摸；试探",
+    "meaning": "感觉",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/15",
+    "word": "well",
+    "originalMeaning": "n. 井；源泉；adj. 良好的；健康的；适宜的；adv. 很好地；充分地；满意地；适当地；v. 涌出",
+    "meaning": "健康的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/16",
+    "word": "sit",
+    "originalMeaning": "vi. 坐；位于；vt. 使就座",
+    "meaning": "vi. 坐",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/17",
+    "word": "grass",
+    "originalMeaning": "n. 草；草地，草坪；vt. 放牧；使……长满草；使……吃草；vi. 长草",
+    "meaning": "n. 草",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/18",
+    "word": "hear",
+    "originalMeaning": "vi. 听；听见；vt. 听到，听；听说；审理",
+    "meaning": "vi. 听",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/19",
+    "word": "ant",
+    "originalMeaning": "n. 蚂蚁",
+    "meaning": "n. 蚂蚁",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/20",
+    "word": "worry",
+    "originalMeaning": "n. 担心；烦恼；撕咬；vi. 担心；烦恼；撕咬；vt. 担心；发愁；折磨",
+    "meaning": "n. 担心",
+    "trainable": true,
+    "status": "source-unverified"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/21",
+    "word": "stuck",
+    "originalMeaning": "v. 刺（stick的过去式）；adj. 被卡住的；不能动的",
+    "meaning": "不能动的",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/22",
+    "word": "mud",
+    "originalMeaning": "vt. 弄脏；用泥涂；vi. 钻入泥中；n. 泥；诽谤的话；无价值的东西",
+    "meaning": "泥",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/23",
+    "word": "pull",
+    "originalMeaning": "n. 拉，拉绳；拉力，牵引力；拖；vt. 拉；拔；拖；vi. 拉，拖；拔",
+    "meaning": "拉",
+    "trainable": true,
+    "status": "source-sense-selected"
+  },
+  {
+    "entryId": "pep-primary-g6-s1/u6/24",
+    "word": "everyone",
+    "originalMeaning": "n. 每个人；pron. 每个人；人人",
+    "meaning": "n. 每个人",
+    "trainable": true,
+    "status": "source-unverified"
+  }
+]

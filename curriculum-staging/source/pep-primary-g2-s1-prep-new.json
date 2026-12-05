@@ -1,0 +1,271 @@
+{
+  "id": "pep-primary-g2-s1-prep-new",
+  "name": "二上 · 预备级",
+  "stage": "primary",
+  "grade": 2,
+  "term": 1,
+  "edition": "人教PEP · 预备级（新版）",
+  "editionFamily": "Fun numbers and letters",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "pep-prep-glossary-v1",
+  "source": "人教版英语（PEP）预备级附录三《单元词汇表》第 51 页",
+  "notice": "按人教PEP预备级课本单元和词汇表核对。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Fun numbers and letters",
+      "words": [
+        {
+          "en": "one",
+          "zh": "一",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 A great picture",
+      "words": [
+        {
+          "en": "red",
+          "zh": "红色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "green",
+          "zh": "绿色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "橙红色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "white",
+          "zh": "白色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "brown",
+          "zh": "棕色的",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Helpful hands",
+      "words": [
+        {
+          "en": "clean",
+          "zh": "打扫",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "floor",
+          "zh": "地面",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "table",
+          "zh": "桌子",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "feed",
+          "zh": "喂养",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "help",
+          "zh": "帮助",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 I'm happy!",
+      "words": [
+        {
+          "en": "happy",
+          "zh": "高兴的",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "sad",
+          "zh": "难过的",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "angry",
+          "zh": "生气的",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "hungry",
+          "zh": "饿的",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "tired",
+          "zh": "疲劳的",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Work time",
+      "words": [
+        {
+          "en": "toy",
+          "zh": "玩具",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "car",
+          "zh": "小汽车",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "doll",
+          "zh": "玩偶",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "ball",
+          "zh": "球",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "boat",
+          "zh": "小船",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

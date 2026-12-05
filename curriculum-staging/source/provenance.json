@@ -1,0 +1,479 @@
+{
+  "repository": "https://github.com/cyforkk/pep-english-words",
+  "revision": "5eb4e643c7bebe504317ecb133eaa182252d40bd",
+  "files": {
+    "pep-primary-g1-s1-prep-new.json": "6d661b7ef35af6c305ab0b6e95b8b2384a7485499e37f3fad98a25f4c4d0ba98",
+    "pep-primary-g1-s1-starting-g1.json": "507535fc7a1b82d66a4c2ae5d0384a4e4541d7d096a801b226549ecbf37af94f",
+    "pep-primary-g1-s2-prep-new.json": "02712a36f5ef3fd544c756b31542b7d68d9b1776c8d30be0fae31a85cd047bf6",
+    "pep-primary-g1-s2-starting-g1.json": "6fd0f05839934c8ac5123c610358a81df0d0812dd99bd8dc981c81012fa13d9a",
+    "pep-primary-g2-s1-prep-new.json": "676a256e4f964349a9b196e149c9a89ef289af94294395ffba30fbc56d19c964",
+    "pep-primary-g2-s1-starting-g1.json": "79cd5e1823a80e17655ad729ea13f6dac0b9838f8a10ddc240346eee99588520",
+    "pep-primary-g2-s2-prep-new.json": "a742763c585f5d1b047364af14f7026197b82ce2cc87265a5d2c8e7c5593b321",
+    "pep-primary-g2-s2-starting-g1.json": "15eefa3e1f5871ac5c34bef0f0818545cdf5ba3e2c8054feebab5d704b709155",
+    "pep-primary-g3-s1-new.json": "02db5f3f26ad24f64afa507855585e67e62bea8b3bb3e977d5f58f3953eec843",
+    "pep-primary-g3-s1.json": "0959c9b0713ec226323f64e02eefde933b43677ff147d842b4aa92c907e0a1d0",
+    "pep-primary-g3-s2-new.json": "899e1f65338574452eebccb19e15c6ee357361103393f3a5aec056cd6756a59f",
+    "pep-primary-g3-s2.json": "2347d7bbdf6d0f0549c7a118f1b4b3773dc516903acbb2e752b28931a773b884",
+    "pep-primary-g4-s1-new.json": "a2858b6a680c35af5da4e2bad04a9273d4755707f0b3175cd8fd0e93802f25ea",
+    "pep-primary-g4-s1.json": "6b8ad386ea35b34e27c122c3d508e53f485082c754ede2a870f3394761812fce",
+    "pep-primary-g4-s2-new.json": "e662360cf7ca3925a1ec090599201ed228477bd6a5ca5220fac3f27c3c60a44e",
+    "pep-primary-g4-s2.json": "52a8cd2fd49c665fce5285ee4b5b5b94a7a94270053c70e5a1f38025c411dc1c",
+    "pep-primary-g5-s1-new.json": "61b0a97d520b741c7fd439819b9204daa3cd21572ba64d58c8033b25c6287b56",
+    "pep-primary-g5-s1.json": "9b745e7ec52e0f9d07334d6503606a467b44c2a4d8b5a6c33b3ddd8123f2e301",
+    "pep-primary-g5-s2-new.json": "41c0fea7ff9ea846db8f8518936e7c0a66ff66476ec126eccc6cfb16557a8fec",
+    "pep-primary-g5-s2.json": "b45fd4655b680070692608a7e1876236dd11ece039a6a0b8348b11e30f491e63",
+    "pep-primary-g6-s1-new.json": "1f2568e2fe1a8c511f938389110a50264dc50928586898ae6f6cfe4ad46aab7a",
+    "pep-primary-g6-s1-classic.json": "0665ed3cd379f0264518e347087c9a6bdfa02fdabb5116a769a1df8aa286536d",
+    "pep-primary-g6-s1.json": "ae04ed60bf29570b2ae98fcd26da17e8e5f0510dcc87eb4c7c13b7d4e58618d5",
+    "pep-primary-g6-s2.json": "01d24dc10d6c3d6a48f4e22f4f8dd214a11b13f92b77caf762bd876a568da01e"
+  },
+  "resources": {
+    "pep-primary-g1-s1-prep-new.json": {
+      "publisherOverview": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "textbookReader": "https://www.ai2book.com/diandu/book/45820?p=120771",
+      "checkedPages": [
+        51
+      ],
+      "pageSources": {
+        "51": {
+          "url": "https://www.ai2book.com/diandu/book/45820?p=120771",
+          "scanSha256": "c1a911badc98f77b381efffa517cf26422dd5d3d60932d30b027f594c5552c97"
+        }
+      },
+      "comparison": "https://yy.suyang123.com/xiaoxue/yinianji/rjbp_shangce_listen9.html",
+      "method": "Unit titles and printed glossary individually checked against the matching reader. Headwords, short glosses and lesson pages transcribed from the printed glossary to correct reader text and order.",
+      "printingYear": null
+    },
+    "pep-primary-g1-s1-starting-g1.json": {
+      "publisherDirectory": "https://www.pep.com.cn/products/dzyxn/xx/yy/201706/t20170615_1894319.shtml",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "8a6237013cb04fd402d63c7285bfc63513c1c6537150edf0b17340f187d63bbf",
+      "checkedPages": [
+        58,
+        59
+      ],
+      "pdfPageNumbers": [
+        63,
+        64
+      ],
+      "method": "Unit names checked against the contents and English headwords, short Chinese glosses, lesson page references and core vocabulary checked against both printed glossary pages.",
+      "printingYear": null
+    },
+    "pep-primary-g1-s2-prep-new.json": {
+      "publisherOverview": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "textbookReader": "https://www.ai2book.com/diandu/book/45837?p=122790",
+      "checkedPages": [
+        51
+      ],
+      "pageSources": {
+        "51": {
+          "url": "https://www.ai2book.com/diandu/book/45837?p=122790",
+          "scanSha256": "95eb333c93b7bc758ca94b03dc3e055b490671dcc8e78f3d3e7c2caaa69f0680"
+        }
+      },
+      "comparison": "https://yy.suyang123.com/xiaoxue/yinianji/rjbp_xiace_listen9.html",
+      "method": "Unit titles and printed glossary individually checked against the matching reader. Headwords, short glosses and lesson pages transcribed from the printed glossary to correct reader text and order.",
+      "printingYear": null
+    },
+    "pep-primary-g1-s2-starting-g1.json": {
+      "publisherDirectory": "https://www.pep.com.cn/products/dzyxn/xx/yy/201706/t20170612_1894195.shtml",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "b0b00d5a868d717e334e5a560ad5fed37dc12e4b9c5f65942521825396d88b34",
+      "checkedPages": [
+        58,
+        59
+      ],
+      "pdfPageNumbers": [
+        62,
+        63
+      ],
+      "method": "Unit names checked against the contents and English headwords, short Chinese glosses, lesson page references and core vocabulary checked against both printed glossary pages.",
+      "printingYear": null
+    },
+    "pep-primary-g2-s1-prep-new.json": {
+      "publisherOverview": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "textbookReader": "https://www.ai2book.com/diandu/book/45821?p=120776",
+      "checkedPages": [
+        51
+      ],
+      "pageSources": {
+        "51": {
+          "url": "https://www.ai2book.com/diandu/book/45821?p=120776",
+          "scanSha256": "a870633215789ca059dc1b1e58a253d993e343773de2938ffee88a549b2503a2"
+        }
+      },
+      "comparison": "https://yy.suyang123.com/xiaoxue/ernianji/rjbp_shangce_listen9.html",
+      "method": "Unit titles and printed glossary individually checked against the matching reader. Headwords, short glosses and lesson pages transcribed from the printed glossary to correct reader text and order.",
+      "printingYear": null
+    },
+    "pep-primary-g2-s1-starting-g1.json": {
+      "publisherDirectory": "https://www.pep.com.cn/products/jc/jks/201510/t20151026_1250905.shtml",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "408b749d3b4b182e25bf1a246a6d7601213e02130a6f669ae2e8f1af21fdcfe4",
+      "checkedPages": [
+        57,
+        58
+      ],
+      "pdfPageNumbers": [
+        62,
+        63
+      ],
+      "method": "Unit names checked against the contents and English headwords, short Chinese glosses, lesson page references and core vocabulary checked against both printed glossary pages.",
+      "printingYear": null
+    },
+    "pep-primary-g2-s2-prep-new.json": {
+      "publisherOverview": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "textbookReader": "https://www.ai2book.com/diandu/book/45828?p=121276",
+      "checkedPages": [
+        51
+      ],
+      "pageSources": {
+        "51": {
+          "url": "https://www.ai2book.com/diandu/book/45828?p=121276",
+          "scanSha256": "ccfdcb738b2c8dd27581e560b88f869a0da3a8e74e7f123f40650ba156898633"
+        }
+      },
+      "comparison": "https://yy.suyang123.com/xiaoxue/ernianji/rjbp_xiace_listen9.html",
+      "method": "Unit titles and printed glossary individually checked against the matching reader. Headwords, short glosses and lesson pages transcribed from the printed glossary to correct reader text and order.",
+      "printingYear": null
+    },
+    "pep-primary-g2-s2-starting-g1.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "1d5c94e7579d84e99114875f7e7c87225f065e1716300e4978ef178a8577c3ce",
+      "checkedPages": [
+        58,
+        59
+      ],
+      "pdfPageNumbers": [
+        62,
+        63
+      ],
+      "method": "Unit names checked against the contents and English headwords, short Chinese glosses, lesson page references and core vocabulary checked against both printed glossary pages.",
+      "printingYear": null
+    },
+    "pep-primary-g3-s1-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/3s/",
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "1ff52c56c22d1f5bb612d4f6e426b2edb49d3bb2282113805fa0357556df683b",
+      "checkedPages": [
+        83,
+        84,
+        85
+      ],
+      "pdfPageNumbers": [
+        88,
+        89,
+        90
+      ],
+      "tocPdfPageNumber": 5,
+      "method": "Visually verified table of contents and glossary; normalized PDF extraction and verified unit counts and lesson page references. Partial phrase IPA and unverified asterisk formatting omitted. Only vocabulary data retained.",
+      "printingYear": null,
+      "titleDifference": {
+        "unit": 3,
+        "printed": "Our animal friends",
+        "publisherDirectory": "Amazing animals"
+      }
+    },
+    "pep-primary-g3-s1.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "349949e1df2ad88b9f6a8cbb6d96951f1113770d59ee1d9db4cfaaab1d9b685d",
+      "checkedPages": [
+        70,
+        71
+      ],
+      "pdfPageNumbers": [
+        75,
+        76
+      ],
+      "contentsPdfPageNumber": 5,
+      "method": "Extracted all entries in publisher Words in each unit, checked order against two-column glossary and unit titles against contents. Decoded phonetic font; missing and fragment-only pronunciations left blank.",
+      "printingYear": null
+    },
+    "pep-primary-g3-s2-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/3x/",
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "39a5adbf520ce1992bcdfa1730d9cc41ff575d9e796bb940e35d19315205da72",
+      "checkedPages": [
+        80,
+        81,
+        82
+      ],
+      "pdfPageNumbers": [
+        85,
+        86,
+        87
+      ],
+      "tocPdfPageNumber": 5,
+      "method": "Visually verified table of contents and glossary; normalized PDF extraction and verified unit counts and lesson page references. Partial phrase IPA and unverified asterisk formatting omitted. Only vocabulary data retained.",
+      "printingYear": null,
+      "titleDifferences": [
+        {
+          "unit": 2,
+          "printed": "My words and actions",
+          "publisherDirectory": "Expressing yourself"
+        },
+        {
+          "unit": 3,
+          "printed": "Tools and senses for learning",
+          "publisherDirectory": "Learning better"
+        },
+        {
+          "unit": 5,
+          "printed": "Old things",
+          "publisherDirectory": "Old toys"
+        }
+      ]
+    },
+    "pep-primary-g3-s2.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "866ddd21a9ec5e8787ce315729916a4f8e17e888440ec606d658844209014919",
+      "checkedPages": [
+        70,
+        71
+      ],
+      "pdfPageNumbers": [
+        75,
+        76
+      ],
+      "contentsPdfPageNumber": 5,
+      "method": "Extracted all entries in publisher Words in each unit, checked order against two-column glossary and unit titles against contents. Decoded phonetic font; missing and fragment-only pronunciations left blank.",
+      "printingYear": null
+    },
+    "pep-primary-g4-s1-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/4s/",
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "33689ed0e15e72da7df4ce1a1309dd5d60ce26a59d05f648fcf84160081df235",
+      "checkedPages": [
+        80,
+        81,
+        82
+      ],
+      "pdfPageNumbers": [
+        85,
+        86,
+        87
+      ],
+      "tocPdfPageNumber": 5,
+      "method": "Visually verified table of contents and glossary; normalized PDF extraction and verified unit counts and lesson page references. Partial phrase IPA and unverified asterisk formatting omitted. Only vocabulary data retained.",
+      "printingYear": null
+    },
+    "pep-primary-g4-s1.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptypzj/xypep/4s/",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "8bc38efb62ba2937ddca40ff3661216c1ee9970522323867f26d78cd25eeb301",
+      "checkedPages": [
+        70,
+        71
+      ],
+      "pdfPageNumbers": [
+        75,
+        76
+      ],
+      "contentsPdfPageNumber": 5,
+      "method": "Extracted all entries in publisher Words in each unit, checked order against two-column glossary and unit titles against contents. Decoded phonetic font; missing and fragment-only pronunciations left blank.",
+      "printingYear": null
+    },
+    "pep-primary-g4-s2-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/4x/",
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "43b34ef98365d59c292bef60d5e5d963db8251774c5a8843ff273e74d6504539",
+      "checkedPages": [
+        80,
+        81,
+        82
+      ],
+      "pdfPageNumbers": [
+        85,
+        86,
+        87
+      ],
+      "tocPdfPageNumber": 5,
+      "method": "Visually verified table of contents and glossary; normalized PDF extraction and verified unit counts and lesson page references. Partial phrase IPA and unverified asterisk formatting omitted. Only vocabulary data retained.",
+      "printingYear": null,
+      "supplement": {
+        "name": "Numbers",
+        "printedPage": 82,
+        "entries": 28
+      }
+    },
+    "pep-primary-g4-s2.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptypzj/xypep/4x/",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "4246acec85ea322772dea89720ca82d5483f0e6509bf3b9a3559b7e9bd2976cd",
+      "checkedPages": [
+        70,
+        71
+      ],
+      "pdfPageNumbers": [
+        75,
+        76
+      ],
+      "contentsPdfPageNumber": 5,
+      "method": "Extracted all entries in publisher Words in each unit, checked order against two-column glossary and unit titles against contents. Decoded phonetic font; missing and fragment-only pronunciations left blank.",
+      "printingYear": null
+    },
+    "pep-primary-g5-s1-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/5s/",
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "b47ee47d590565e4d5644cdca3f5f7bebae09289833b54dcd865fb4bcf361c44",
+      "checkedPages": [
+        80,
+        81,
+        82
+      ],
+      "pdfPageNumbers": [
+        85,
+        86,
+        87
+      ],
+      "method": "Text extraction plus visual check of glossary, photo-matched Unit 1. Invisible duplicated finish gloss and stray asterisk glyphs normalized against rendering. Only vocabulary data; no lesson text/images bundled.",
+      "printingYear": null
+    },
+    "pep-primary-g5-s1.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptypzj/xypep/5s/",
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "daa90314ad92db7b37ac01d32caa1c7eca99960a9c17e66e9b086275fc161c17",
+      "checkedPages": [
+        72,
+        73,
+        74
+      ],
+      "pdfPageNumbers": [
+        77,
+        78,
+        79
+      ],
+      "method": "Extracted text and visually checked glossary pages; short glosses and word order only, no lesson content or images.",
+      "printingYear": null,
+      "note": "用户确认第一单元 What's he like?；2024 为用户指定用本标识，未核验具体印次。"
+    },
+    "pep-primary-g5-s2-new.json": {
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/",
+      "textbookReader": "https://www.ai2book.com/diandu/book/45856?p=126000",
+      "checkedPages": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "pageSources": {
+        "81": {
+          "url": "https://www.ai2book.com/diandu/book/45856?p=126000",
+          "scanSha256": "d804af4c602af0b741bb7a6607604aba90581ddba6ac29943ba36cb2f4b0216d"
+        },
+        "82": {
+          "url": "https://www.ai2book.com/diandu/book/45856?p=126283",
+          "scanSha256": "9c21303200e953cd25f4b6f94257e914558a008a4f48730832cdef4b35815c19"
+        },
+        "83": {
+          "url": "https://www.ai2book.com/diandu/book/45856?p=126284",
+          "scanSha256": "a2a9a3955a7999bc1966d9a7a4716ff47fc8f1525c0d6410bf8c9e2e1fc9bcd3"
+        },
+        "84": {
+          "url": "https://www.ai2book.com/diandu/book/45856?p=126286",
+          "scanSha256": "5c35407f512813f803cbf9023fd12726dd65e26c324ec15f4ad66640c5d53e77"
+        }
+      },
+      "method": "Reader data verified against scans of the four printed glossary pages; fixed a displaced headword and a doubled OCR term. Word, lesson page, core and starred flags checked against the glossary images. No images or audio bundled.",
+      "printingYear": null
+    },
+    "pep-primary-g5-s2.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "aecbc56ad3009e0d25cb723bc6a350c5e3544c49b5d80d5ab9f4646814709b5e",
+      "checkedPages": [
+        72,
+        73,
+        74
+      ],
+      "pdfPageNumbers": [
+        77,
+        78,
+        79
+      ],
+      "method": "Extracted the unit glossary, checked unit titles against the contents, and checked headwords, meanings and page references against the glossary layout. Vocabulary data only.",
+      "printingYear": null
+    },
+    "pep-primary-g6-s1-new.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/e657c463345d8bf7f944059cc09e097addab9dc4/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89/%E8%8B%B1%E8%AF%AD%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C%C2%B7%E4%BA%BA%E6%95%99%E7%89%88%20PEP%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89.pdf",
+      "pdfSha256": "cdc0d34792cfa00543cd588ea2c298c14bf9071d91e894b61b4187ed8b51c8d0",
+      "checkedPages": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "pdfPageNumbers": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "method": "Extracted the unit glossary, checked unit titles against the contents, and checked headwords, meanings and page references against the glossary layout. Vocabulary data only.",
+      "printingYear": null,
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/"
+    },
+    "pep-primary-g6-s1-classic.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf",
+      "pdfSha256": "29be7335cd4a25ace23364d84fbf225a3658fcf4735ca93cfa3adf3d337edacd",
+      "checkedPages": [
+        72,
+        73,
+        74
+      ],
+      "pdfPageNumbers": [
+        77,
+        78,
+        79
+      ],
+      "method": "Extracted the unit glossary, checked unit titles against the contents, and checked headwords, meanings and page references against the glossary layout. Vocabulary data only.",
+      "printingYear": null,
+      "publisherDirectory": "https://www.pep.com.cn/zslth/yyptypzj/xypep/6s/"
+    },
+    "pep-primary-g6-s1.json": {
+      "sourceUrl": "https://raw.githubusercontent.com/cyforkk/pep-english-words/5eb4e643c7bebe504317ecb133eaa182252d40bd/public/data/textbooks/pep-primary-g6-s1.json",
+      "method": "Prior training resource with dictionary glosses and practice groups."
+    },
+    "pep-primary-g6-s2.json": {
+      "textbookMirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88PEP%EF%BC%89%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%89%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf",
+      "pdfSha256": "2e6e1f362999619f174cd51498e60a486c3f8222b543b31b99f30c2bc131d041",
+      "checkedPages": [
+        54,
+        55,
+        56
+      ],
+      "pdfPageNumbers": [
+        59,
+        60,
+        61
+      ],
+      "method": "Extracted the unit glossary, checked unit titles against the contents, and checked headwords, meanings and page references against the glossary layout. Vocabulary data only.",
+      "printingYear": null
+    }
+  },
+  "books": [
+    "pep-primary-g1-s1-prep-new.json",
+    "pep-primary-g1-s1-starting-g1.json",
+    "pep-primary-g1-s2-prep-new.json",
+    "pep-primary-g1-s2-starting-g1.json",
+    "pep-primary-g2-s1-prep-new.json",
+    "pep-primary-g2-s1-starting-g1.json",
+    "pep-primary-g2-s2-prep-new.json",
+    "pep-primary-g2-s2-starting-g1.json",
+    "pep-primary-g3-s1-new.json",
+    "pep-primary-g3-s1.json",
+    "pep-primary-g3-s2-new.json",
+    "pep-primary-g3-s2.json",
+    "pep-primary-g4-s1-new.json",
+    "pep-primary-g4-s1.json",
+    "pep-primary-g4-s2-new.json",
+    "pep-primary-g4-s2.json",
+    "pep-primary-g5-s1-new.json",
+    "pep-primary-g5-s1.json",
+    "pep-primary-g5-s2-new.json",
+    "pep-primary-g5-s2.json",
+    "pep-primary-g6-s1-new.json",
+    "pep-primary-g6-s1-classic.json",
+    "pep-primary-g6-s1.json",
+    "pep-primary-g6-s2.json"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "pep-primary-g1-s1-prep-new",
+  "name": "一上 · 预备级",
+  "stage": "primary",
+  "grade": 1,
+  "term": 1,
+  "edition": "人教PEP · 预备级（新版）",
+  "editionFamily": "Hello!",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "pep-prep-glossary-v1",
+  "source": "人教版英语（PEP）预备级附录三《单元词汇表》第 51 页",
+  "notice": "按人教PEP预备级课本单元和词汇表核对。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Hello!",
+      "words": [
+        {
+          "en": "hello",
+          "zh": "你好",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "hi",
+          "zh": "嗨；你好",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "bye",
+          "zh": "再见",
+          "phonetic": "",
+          "sourcePage": 5,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My first class",
+      "words": [
+        {
+          "en": "pencil",
+          "zh": "铅笔",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "book",
+          "zh": "书",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "show",
+          "zh": "展示",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "open",
+          "zh": "打开",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Look, listen and learn",
+      "words": [
+        {
+          "en": "look",
+          "zh": "看",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "listen",
+          "zh": "（注意地）听",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "read",
+          "zh": "读",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "say",
+          "zh": "说",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Ready for school",
+      "words": [
+        {
+          "en": "bottle",
+          "zh": "瓶",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "pencil case",
+          "zh": "笔袋；铅笔盒",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "bag",
+          "zh": "包；袋",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "cap",
+          "zh": "帽子",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 People around me",
+      "words": [
+        {
+          "en": "brother",
+          "zh": "哥；弟",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "dad",
+          "zh": "爸爸",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "mum",
+          "zh": "妈妈",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "sister",
+          "zh": "姐；妹",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "classmate",
+          "zh": "同班同学",
+          "phonetic": "",
+          "sourcePage": 37,
+          "trainable": true
+        },
+        {
+          "en": "teacher",
+          "zh": "教师",
+          "phonetic": "",
+          "sourcePage": 37,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

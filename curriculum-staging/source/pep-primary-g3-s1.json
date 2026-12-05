@@ -1,0 +1,565 @@
+{
+  "id": "pep-primary-g3-s1",
+  "name": "三上 · 经典版",
+  "stage": "primary",
+  "grade": 3,
+  "term": 1,
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "Hello!",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "classic-glossary-v1",
+  "source": "人教PEP经典版课本 Appendix 1（第70–71页）",
+  "notice": "依据课本单元词汇表整理，收录全部词条。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Hello!",
+      "words": [
+        {
+          "en": "ruler",
+          "zh": "尺子",
+          "phonetic": "/ˈruːlə(r)/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "pencil",
+          "zh": "铅笔",
+          "phonetic": "/ˈpensl/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "eraser",
+          "zh": "橡皮",
+          "phonetic": "/ɪˈreɪzə(r)/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "crayon",
+          "zh": "蜡笔",
+          "phonetic": "/ˈkreɪən/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "bag",
+          "zh": "包",
+          "phonetic": "/bæg/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "pen",
+          "zh": "钢笔",
+          "phonetic": "/pen/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "pencil box",
+          "zh": "铅笔盒",
+          "phonetic": "/ˈpensl ˈbɒks/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "book",
+          "zh": "书",
+          "phonetic": "/bʊk/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "no",
+          "zh": "不",
+          "phonetic": "/nəʊ/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "your",
+          "zh": "你（们）的",
+          "phonetic": "/jɔː(r)/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Colours",
+      "words": [
+        {
+          "en": "red",
+          "zh": "红色；红色的",
+          "phonetic": "/red/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "green",
+          "zh": "绿色；绿色的",
+          "phonetic": "/griːn/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色；黄色的",
+          "phonetic": "/ˈjeləʊ/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色；蓝色的",
+          "phonetic": "/bluː/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "black",
+          "zh": "黑色；黑色的",
+          "phonetic": "/blæk/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "brown",
+          "zh": "棕色；棕色的",
+          "phonetic": "/braʊn/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "white",
+          "zh": "白色；白色的",
+          "phonetic": "/waɪt/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "橙色；橙色的",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "OK",
+          "zh": "好；行",
+          "phonetic": "/əʊˈkeɪ/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "mum",
+          "zh": "妈妈（美式英语：mom）",
+          "phonetic": "/mʌm/",
+          "sourcePage": 17,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Look at me!",
+      "words": [
+        {
+          "en": "face",
+          "zh": "脸",
+          "phonetic": "/feɪs/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "ear",
+          "zh": "耳朵",
+          "phonetic": "/ɪə(r)/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "eye",
+          "zh": "眼睛",
+          "phonetic": "/aɪ/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子",
+          "phonetic": "/nəʊz/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴",
+          "phonetic": "/maʊθ/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "arm",
+          "zh": "胳膊",
+          "phonetic": "/ɑːm/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "hand",
+          "zh": "手",
+          "phonetic": "/hænd/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "head",
+          "zh": "头",
+          "phonetic": "/hed/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "body",
+          "zh": "身体",
+          "phonetic": "/ˈbɒdi/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "leg",
+          "zh": "腿",
+          "phonetic": "/leg/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "foot",
+          "zh": "脚",
+          "phonetic": "/fʊt/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "school",
+          "zh": "学校",
+          "phonetic": "/skuːl/",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 We love animals",
+      "words": [
+        {
+          "en": "duck",
+          "zh": "鸭子",
+          "phonetic": "/dʌk/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "pig",
+          "zh": "猪",
+          "phonetic": "/pɪg/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "cat",
+          "zh": "猫",
+          "phonetic": "/kæt/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "bear",
+          "zh": "熊",
+          "phonetic": "/beə(r)/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "dog",
+          "zh": "狗",
+          "phonetic": "/dɒg/",
+          "sourcePage": 39,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "elephant",
+          "zh": "大象",
+          "phonetic": "/ˈelɪfənt/",
+          "sourcePage": 42,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "monkey",
+          "zh": "猴子",
+          "phonetic": "/ˈmʌŋki/",
+          "sourcePage": 42,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "bird",
+          "zh": "鸟",
+          "phonetic": "/bɜːd/",
+          "sourcePage": 42,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "tiger",
+          "zh": "老虎",
+          "phonetic": "/ˈtaɪgə(r)/",
+          "sourcePage": 42,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "panda",
+          "zh": "大熊猫",
+          "phonetic": "/ˈpændə/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "zoo",
+          "zh": "动物园",
+          "phonetic": "/zuː/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "funny",
+          "zh": "滑稽的；好笑的",
+          "phonetic": "/ˈfʌni/",
+          "sourcePage": 41,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Let's eat!",
+      "words": [
+        {
+          "en": "bread",
+          "zh": "面包",
+          "phonetic": "/bred/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "juice",
+          "zh": "果汁",
+          "phonetic": "/dʒuːs/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "egg",
+          "zh": "蛋",
+          "phonetic": "/eg/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "milk",
+          "zh": "牛奶",
+          "phonetic": "/mɪlk/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "water",
+          "zh": "水",
+          "phonetic": "/ˈwɔːtə(r)/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cake",
+          "zh": "蛋糕",
+          "phonetic": "/keɪk/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fish",
+          "zh": "鱼肉；鱼",
+          "phonetic": "/fɪʃ/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "rice",
+          "zh": "米饭",
+          "phonetic": "/raɪs/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Happy birthday!",
+      "words": [
+        {
+          "en": "one",
+          "zh": "一",
+          "phonetic": "/wʌn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "phonetic": "/tuː/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "phonetic": "/θriː/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "phonetic": "/fɔː(r)/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "phonetic": "/faɪv/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "phonetic": "/sɪks/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "phonetic": "/ˈsevn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "phonetic": "/eɪt/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "phonetic": "/naɪn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "phonetic": "/ten/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "brother",
+          "zh": "兄；弟",
+          "phonetic": "/ˈbrʌðə(r)/",
+          "sourcePage": 61,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "plate",
+          "zh": "盘子",
+          "phonetic": "/pleɪt/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

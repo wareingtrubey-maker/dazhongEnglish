@@ -1,0 +1,1205 @@
+{
+  "id": "pep-primary-g6-s1-new",
+  "name": "六上 · 新版",
+  "grade": 6,
+  "term": 1,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 新版",
+  "editionFamily": "Amazing places",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "amazing-places-glossary-v1",
+  "source": "课本 Appendix 2 pp.81–84",
+  "notice": "按课本单元词汇表收录。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Amazing places",
+      "words": [
+        {
+          "en": "was",
+          "zh": "（be 的第一和第三人称单数过去式）",
+          "phonetic": "/wəz/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "climb",
+          "zh": "攀登；爬",
+          "phonetic": "/klaɪm/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "kilometre",
+          "zh": "（=km）千米；公里",
+          "phonetic": "/kɪˈlɒmɪtə(r)/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "gingerbread house",
+          "zh": "姜饼屋",
+          "phonetic": "/ˈdʒɪndʒəbred/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "send",
+          "zh": "邮寄；发送",
+          "phonetic": "/send/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "go",
+          "zh": "（过去式went /went/）去；走",
+          "phonetic": "/ɡəʊ/",
+          "sourcePage": 6,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "thousand",
+          "zh": "一千",
+          "phonetic": "/ˈθaʊznd/",
+          "sourcePage": 6,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "clay",
+          "zh": "黏土；陶土",
+          "phonetic": "/kleɪ/",
+          "sourcePage": 6,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "see",
+          "zh": "（过去式saw /sɔː/）看见",
+          "phonetic": "/siː/",
+          "sourcePage": 6,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "village",
+          "zh": "村庄；村镇",
+          "phonetic": "/ˈvɪlɪdʒ/",
+          "sourcePage": 7,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "eat",
+          "zh": "（过去式ate /eɪt/）吃",
+          "phonetic": "/iːt/",
+          "sourcePage": 7,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "dry",
+          "zh": "干的",
+          "phonetic": "/draɪ/",
+          "sourcePage": 7,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "take",
+          "zh": "（过去式took /tʊk/）做（某个动作；和名词连用代替某个动词）",
+          "phonetic": "/teɪk/",
+          "sourcePage": 7,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "view",
+          "zh": "景色",
+          "phonetic": "/vjuː/",
+          "sourcePage": 7,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "inspiring",
+          "zh": "鼓舞人心的",
+          "phonetic": "/ɪnˈspaɪərɪŋ/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "bamboo",
+          "zh": "竹；竹子",
+          "phonetic": "/ˌbæmˈbuː/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "pumpkin",
+          "zh": "南瓜",
+          "phonetic": "/ˈpʌmpkɪn/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "restaurant",
+          "zh": "餐馆；餐厅",
+          "phonetic": "/ˈrestrɒnt/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "airport",
+          "zh": "机场",
+          "phonetic": "/ˈeəpɔːt/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "New Zealand",
+          "zh": "新西兰",
+          "phonetic": "/ˌnjuː ˈziːlənd/",
+          "sourcePage": 4,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "Hong Kong-Zhuhai-Macao Bridge",
+          "zh": "港珠澳大桥",
+          "phonetic": "/ˌhɒŋˈkɒŋ məˈkaʊ brɪdʒ/",
+          "sourcePage": 5,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "Paris",
+          "zh": "巴黎",
+          "phonetic": "/ˈpærɪs/",
+          "sourcePage": 5,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "Eiffel Tower",
+          "zh": "埃菲尔铁塔",
+          "phonetic": "/ˈaɪfəl/",
+          "sourcePage": 5,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "Terracotta Warriors",
+          "zh": "兵马俑",
+          "phonetic": "/ˌterəˈkɒtə ˈwɒriəz/",
+          "sourcePage": 6,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "Jinggangshan Revolution Museum",
+          "zh": "井冈山革命博物馆",
+          "phonetic": "/ˌrevəˈluːʃn/",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "the Red Army",
+          "zh": "红军",
+          "phonetic": "",
+          "sourcePage": 8,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Getting together",
+      "words": [
+        {
+          "en": "paste",
+          "zh": "粘贴",
+          "phonetic": "/peɪst/",
+          "sourcePage": 16,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "dress",
+          "zh": "穿衣服",
+          "phonetic": "/dres/",
+          "sourcePage": 17,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "gala",
+          "zh": "演出；庆典",
+          "phonetic": "/ˈɡɑːlə/",
+          "sourcePage": 17,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "count down",
+          "zh": "倒计时",
+          "phonetic": "/kaʊnt daʊn/",
+          "sourcePage": 17,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "marathon",
+          "zh": "马拉松赛跑",
+          "phonetic": "/ˈmærəθən/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "as",
+          "zh": "作为",
+          "phonetic": "/əz/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "race",
+          "zh": "赛跑；速度竞赛",
+          "phonetic": "/reɪs/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "run",
+          "zh": "（过去式ran /ræn/）跑；奔跑",
+          "phonetic": "/rʌn/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "cheer",
+          "zh": "欢呼；加油",
+          "phonetic": "/tʃɪə(r)/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "book fair",
+          "zh": "书市",
+          "phonetic": "/feə(r)/",
+          "sourcePage": 18,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "writer",
+          "zh": "作家；作者",
+          "phonetic": "/ˈraɪtə(r)/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "read",
+          "zh": "（过去式read /red/）阅读",
+          "phonetic": "/riːd/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "make",
+          "zh": "（过去式made /meɪd/）做；使出现",
+          "phonetic": "/meɪk/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "sing",
+          "zh": "（过去式sang /sæŋ/）唱（歌）；演唱",
+          "phonetic": "/sɪŋ/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "wear",
+          "zh": "（过去式wore /wɔː(r)/）穿；戴",
+          "phonetic": "/weə(r)/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "yesterday",
+          "zh": "昨天",
+          "phonetic": "/ˈjestədeɪ/",
+          "sourcePage": 19,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "notice",
+          "zh": "通知",
+          "phonetic": "/ˈnəʊtɪs/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "wake",
+          "zh": "（过去式woke /wəʊk/）醒；醒来",
+          "phonetic": "/weɪk/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "later",
+          "zh": "随后；后来",
+          "phonetic": "/ˈleɪtə(r)/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "judge",
+          "zh": "裁判",
+          "phonetic": "/dʒʌdʒ/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "begin",
+          "zh": "（过去式began /bɪˈɡæn/）开始",
+          "phonetic": "/bɪˈɡɪn/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "win",
+          "zh": "（过去式won /wʌn/）获胜",
+          "phonetic": "/wɪn/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "winner",
+          "zh": "获胜的人（或队）；成功者",
+          "phonetic": "/ˈwɪnə(r)/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "ever",
+          "zh": "（进行比较时用于加强语气）以往任何时候",
+          "phonetic": "/ˈevə(r)/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "exciting",
+          "zh": "令人激动的",
+          "phonetic": "/ɪkˈsaɪtɪŋ/",
+          "sourcePage": 20,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Healthy life",
+      "words": [
+        {
+          "en": "cold",
+          "zh": "感冒",
+          "phonetic": "/kəʊld/",
+          "sourcePage": 28,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "ill",
+          "zh": "不舒服；生病的",
+          "phonetic": "/ɪl/",
+          "sourcePage": 28,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "head",
+          "zh": "头；头部",
+          "phonetic": "/hed/",
+          "sourcePage": 28,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "runny nose",
+          "zh": "流鼻涕",
+          "phonetic": "/ˈrʌni/",
+          "sourcePage": 28,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "soon",
+          "zh": "很快；马上",
+          "phonetic": "/suːn/",
+          "sourcePage": 28,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "fever",
+          "zh": "发烧；发热",
+          "phonetic": "/ˈfiːvə(r)/",
+          "sourcePage": 29,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "cough",
+          "zh": "咳嗽",
+          "phonetic": "/kɒf/",
+          "sourcePage": 29,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "discuss",
+          "zh": "讨论；商量",
+          "phonetic": "/dɪˈskʌs/",
+          "sourcePage": 30,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "diet",
+          "zh": "日常饮食",
+          "phonetic": "/ˈdaɪət/",
+          "sourcePage": 31,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "stay up",
+          "zh": "熬夜",
+          "phonetic": "",
+          "sourcePage": 31,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "cry",
+          "zh": "哭；哭泣",
+          "phonetic": "/kraɪ/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "another",
+          "zh": "另一；不同的（人或事物）",
+          "phonetic": "/əˈnʌðə(r)/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "call",
+          "zh": "（给……）打电话",
+          "phonetic": "/kɔːl/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "email",
+          "zh": "电子邮件",
+          "phonetic": "/ˈiːmeɪl/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "unhappy",
+          "zh": "不快乐的；难过的",
+          "phonetic": "/ʌnˈhæpi/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "glass",
+          "zh": "一杯（的量）；玻璃",
+          "phonetic": "/ɡlɑːs/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "may",
+          "zh": "也许；可能",
+          "phonetic": "/meɪ/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "add",
+          "zh": "补充说；增加",
+          "phonetic": "/æd/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "video",
+          "zh": "视频；录像",
+          "phonetic": "/ˈvɪdiəʊ/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "better",
+          "zh": "舒畅些的；（病势）好转的",
+          "phonetic": "/ˈbetə(r)/",
+          "sourcePage": 32,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Managing money well",
+      "words": [
+        {
+          "en": "money",
+          "zh": "钱",
+          "phonetic": "/ˈmʌni/",
+          "sourcePage": 40,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "pocket money",
+          "zh": "零花钱",
+          "phonetic": "/ˈpɒkɪt/",
+          "sourcePage": 40,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "schoolbag",
+          "zh": "书包",
+          "phonetic": "/ˈskuːlbæɡ/",
+          "sourcePage": 40,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "goods",
+          "zh": "商品",
+          "phonetic": "/ɡʊdz/",
+          "sourcePage": 41,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "drink",
+          "zh": "饮料",
+          "phonetic": "/drɪŋk/",
+          "sourcePage": 41,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "service",
+          "zh": "服务",
+          "phonetic": "/ˈsɜːvɪs/",
+          "sourcePage": 41,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "haircut",
+          "zh": "理发；发型",
+          "phonetic": "/ˈheəkʌt/",
+          "sourcePage": 41,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "microscope",
+          "zh": "显微镜",
+          "phonetic": "/ˈmaɪkrəskəʊp/",
+          "sourcePage": 42,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "lucky",
+          "zh": "幸运的",
+          "phonetic": "/ˈlʌki/",
+          "sourcePage": 42,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "half",
+          "zh": "一半",
+          "phonetic": "/hɑːf/",
+          "sourcePage": 42,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "save up",
+          "zh": "攒钱",
+          "phonetic": "",
+          "sourcePage": 43,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "sale",
+          "zh": "特价销售；出售",
+          "phonetic": "/seɪl/",
+          "sourcePage": 43,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "ticket",
+          "zh": "票",
+          "phonetic": "/ˈtɪkɪt/",
+          "sourcePage": 43,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "manage",
+          "zh": "管理",
+          "phonetic": "/ˈmænɪdʒ/",
+          "sourcePage": 44,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "sell",
+          "zh": "出售；售卖",
+          "phonetic": "/sel/",
+          "sourcePage": 44,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "jar",
+          "zh": "罐子",
+          "phonetic": "/dʒɑː(r)/",
+          "sourcePage": 44,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "for example",
+          "zh": "例如",
+          "phonetic": "/ɪɡˈzɑːmpl/",
+          "sourcePage": 44,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Exploring space",
+      "words": [
+        {
+          "en": "planet",
+          "zh": "行星",
+          "phonetic": "/ˈplænɪt/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "earth",
+          "zh": "(also Earth) 地球",
+          "phonetic": "/ɜːθ/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "sky",
+          "zh": "天；天空",
+          "phonetic": "/skaɪ/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "daytime",
+          "zh": "白天",
+          "phonetic": "/ˈdeɪtaɪm/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "cloud",
+          "zh": "云",
+          "phonetic": "/klaʊd/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "moon",
+          "zh": "(also the Moon) 月球；月亮；卫星",
+          "phonetic": "/muːn/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "star",
+          "zh": "恒星；星",
+          "phonetic": "/stɑː(r)/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "space",
+          "zh": "太空；空间",
+          "phonetic": "/speɪs/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "outer space",
+          "zh": "外太空",
+          "phonetic": "/ˈaʊtə(r)/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "space station",
+          "zh": "空间站",
+          "phonetic": "",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "ocean",
+          "zh": "大海；海洋",
+          "phonetic": "/ˈəʊʃn/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "marble",
+          "zh": "（玻璃）弹子",
+          "phonetic": "/ˈmɑːbl/",
+          "sourcePage": 52,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "satellite",
+          "zh": "人造卫星",
+          "phonetic": "/ˈsætəlaɪt/",
+          "sourcePage": 53,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "soil",
+          "zh": "土壤",
+          "phonetic": "/sɔɪl/",
+          "sourcePage": 54,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "alien",
+          "zh": "外星生物",
+          "phonetic": "/ˈeɪliən/",
+          "sourcePage": 54,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "sunrise",
+          "zh": "日出",
+          "phonetic": "/ˈsʌnraɪz/",
+          "sourcePage": 54,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "rover",
+          "zh": "探测器",
+          "phonetic": "/ˈrəʊvə(r)/",
+          "sourcePage": 54,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "into",
+          "zh": "朝；进入",
+          "phonetic": "/ˈɪntə/",
+          "sourcePage": 55,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "telescope",
+          "zh": "望远镜",
+          "phonetic": "/ˈtelɪskəʊp/",
+          "sourcePage": 55,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "astronaut",
+          "zh": "航天员；宇航员",
+          "phonetic": "/ˈæstrənɔːt/",
+          "sourcePage": 55,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "spaceship",
+          "zh": "宇宙飞船",
+          "phonetic": "/ˈspeɪsʃɪp/",
+          "sourcePage": 55,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "month",
+          "zh": "月；月份",
+          "phonetic": "/mʌnθ/",
+          "sourcePage": 55,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "taikonaut",
+          "zh": "中国航天员",
+          "phonetic": "/ˈtaɪkənɔːt/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "cloth",
+          "zh": "（一块）布；织物",
+          "phonetic": "/klɒθ/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "toothpaste",
+          "zh": "牙膏",
+          "phonetic": "/ˈtuːθpeɪst/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "question",
+          "zh": "问题",
+          "phonetic": "/ˈkwestʃən/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "sunset",
+          "zh": "日落",
+          "phonetic": "/ˈsʌnset/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "time",
+          "zh": "次；回",
+          "phonetic": "/taɪm/",
+          "sourcePage": 56,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "Mars",
+          "zh": "火星",
+          "phonetic": "/mɑːz/",
+          "sourcePage": 54,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Energy, nature and us",
+      "words": [
+        {
+          "en": "power",
+          "zh": "能；能量",
+          "phonetic": "/ˈpaʊə(r)/",
+          "sourcePage": 64,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "electricity",
+          "zh": "电",
+          "phonetic": "/ɪˌlekˈtrɪsəti/",
+          "sourcePage": 64,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "solar",
+          "zh": "太阳的",
+          "phonetic": "/ˈsəʊlə(r)/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "type",
+          "zh": "类型；种类",
+          "phonetic": "/taɪp/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "energy",
+          "zh": "能源",
+          "phonetic": "/ˈenədʒi/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "light",
+          "zh": "照亮",
+          "phonetic": "/laɪt/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "heat",
+          "zh": "加热；（使）变暖；热量",
+          "phonetic": "/hiːt/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "cool",
+          "zh": "（使）变凉，冷却",
+          "phonetic": "/kuː l/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "run",
+          "zh": "（使）运转",
+          "phonetic": "/rʌn/",
+          "sourcePage": 65,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "resource",
+          "zh": "资源",
+          "phonetic": "/rɪˈsɔːs/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "run out",
+          "zh": "用完",
+          "phonetic": "",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "change",
+          "zh": "（使）不同；改变",
+          "phonetic": "/tʃeɪndʒ/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "quick",
+          "zh": "迅速的；快的",
+          "phonetic": "/kwɪk/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "shower",
+          "zh": "淋浴",
+          "phonetic": "/ˈʃaʊə(r)/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "unplug",
+          "zh": "拔掉……的电源插头",
+          "phonetic": "/ˌʌnˈplʌɡ/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "difference",
+          "zh": "差别；不同（之处）",
+          "phonetic": "/ˈdɪfrəns/",
+          "sourcePage": 66,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "reduce",
+          "zh": "减少",
+          "phonetic": "/rɪˈdjuːs/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "air conditioner",
+          "zh": "空调机",
+          "phonetic": "/ˈeə kənˌdɪʃənə(r)/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "drive",
+          "zh": "驾驶；开车",
+          "phonetic": "/draɪv/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "reuse",
+          "zh": "再次使用；重复使用",
+          "phonetic": "/ˌriːˈjuːz/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "own",
+          "zh": "自己的",
+          "phonetic": "/əʊn/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "market",
+          "zh": "集市；市场",
+          "phonetic": "/ˈmɑːkɪt/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "bottle",
+          "zh": "瓶子",
+          "phonetic": "/ˈbɒtl/",
+          "sourcePage": 67,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "top",
+          "zh": "（位置、级别或程度）最高的",
+          "phonetic": "/tɒp/",
+          "sourcePage": 68,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "useful",
+          "zh": "有用的；有益的",
+          "phonetic": "/ˈjuːsfl/",
+          "sourcePage": 68,
+          "trainable": true,
+          "starred": false
+        },
+        {
+          "en": "dirty",
+          "zh": "脏的",
+          "phonetic": "/ˈdɜːti/",
+          "sourcePage": 68,
+          "trainable": true,
+          "starred": true
+        },
+        {
+          "en": "side",
+          "zh": "一面；一边",
+          "phonetic": "/saɪd/",
+          "sourcePage": 68,
+          "trainable": true,
+          "starred": false
+        }
+      ]
+    }
+  ]
+}

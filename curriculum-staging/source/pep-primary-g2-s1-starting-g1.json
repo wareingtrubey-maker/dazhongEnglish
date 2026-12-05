@@ -1,0 +1,485 @@
+{
+  "id": "pep-primary-g2-s1-starting-g1",
+  "name": "二上 · 新起点",
+  "stage": "primary",
+  "grade": 2,
+  "term": 1,
+  "edition": "人教版英语（一年级起点）· 新起点",
+  "editionFamily": "My Family",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "starting-g1-glossary-v1",
+  "source": "人教版英语（一年级起点）附录二《单元词汇表》第 57–58 页",
+  "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 My Family",
+      "words": [
+        {
+          "en": "father",
+          "zh": "父亲；爸爸",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "mother",
+          "zh": "母亲；妈妈",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "brother",
+          "zh": "兄；弟",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sister",
+          "zh": "姐；妹",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandmother",
+          "zh": "（外）祖母",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandfather",
+          "zh": "（外）祖父",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "who",
+          "zh": "谁",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "he",
+          "zh": "他",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "she",
+          "zh": "她",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Boys and Girls",
+      "words": [
+        {
+          "en": "classmate",
+          "zh": "同班同学",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "friend",
+          "zh": "朋友",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "woman",
+          "zh": "女人",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "girl",
+          "zh": "女孩",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "man",
+          "zh": "男人",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "boy",
+          "zh": "男孩",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "look",
+          "zh": "看；瞧",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "his",
+          "zh": "他的",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "name",
+          "zh": "名字",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "her",
+          "zh": "她的",
+          "phonetic": "",
+          "sourcePage": 13,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "or",
+          "zh": "还是",
+          "phonetic": "",
+          "sourcePage": 14,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 My Friends",
+      "words": [
+        {
+          "en": "big",
+          "zh": "大的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tall",
+          "zh": "高的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pretty",
+          "zh": "漂亮的，可爱的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "thin",
+          "zh": "瘦的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "short",
+          "zh": "矮的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "handsome",
+          "zh": "漂亮的，英俊的",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "new",
+          "zh": "新的",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "does",
+          "zh": "（助动词）",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 In the Community",
+      "words": [
+        {
+          "en": "bookshop",
+          "zh": "书店",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "zoo",
+          "zh": "动物园",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "school",
+          "zh": "学校",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "supermarket",
+          "zh": "超市",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "park",
+          "zh": "公园",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hospital",
+          "zh": "医院",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go",
+          "zh": "去",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "to",
+          "zh": "向，朝",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 In the Park",
+      "words": [
+        {
+          "en": "grass",
+          "zh": "草",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tree",
+          "zh": "树",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "flower",
+          "zh": "花；花朵",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "boat",
+          "zh": "小船",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "lake",
+          "zh": "湖",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hill",
+          "zh": "小山",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Happy Holidays",
+      "words": [
+        {
+          "en": "Christmas",
+          "zh": "圣诞节",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Father Christmas",
+          "zh": "圣诞老人",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Christmas tree",
+          "zh": "圣诞树",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "card",
+          "zh": "贺卡；明信片",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "present",
+          "zh": "礼物",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "New Year",
+          "zh": "新年",
+          "phonetic": "",
+          "sourcePage": 47,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "merry",
+          "zh": "高兴的；愉快的",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "too",
+          "zh": "也；又",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "here",
+          "zh": "这儿",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "for",
+          "zh": "（表示接受某事物或从某事物中获益的人）",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "thank",
+          "zh": "谢谢",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "happy",
+          "zh": "快乐的；幸福的",
+          "phonetic": "",
+          "sourcePage": 47,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

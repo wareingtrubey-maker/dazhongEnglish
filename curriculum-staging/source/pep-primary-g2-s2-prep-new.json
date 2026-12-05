@@ -1,0 +1,194 @@
+{
+  "id": "pep-primary-g2-s2-prep-new",
+  "name": "二下 · 预备级",
+  "stage": "primary",
+  "grade": 2,
+  "term": 2,
+  "edition": "人教PEP · 预备级（新版）",
+  "editionFamily": "Put on my coat!",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "pep-prep-glossary-v1",
+  "source": "人教版英语（PEP）预备级附录三《单元词汇表》第 51 页",
+  "notice": "按人教PEP预备级课本单元和词汇表核对。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Put on my coat!",
+      "words": [
+        {
+          "en": "coat",
+          "zh": "外套",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "T-shirt",
+          "zh": "T恤",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Play safely",
+      "words": [
+        {
+          "en": "push",
+          "zh": "推",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "climb",
+          "zh": "爬",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "jump",
+          "zh": "跳",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "shout",
+          "zh": "喊",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 I can do it!",
+      "words": [
+        {
+          "en": "bounce a ball",
+          "zh": "拍球",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "jump rope",
+          "zh": "跳绳",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "do sit-ups",
+          "zh": "做仰卧起坐",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Let's design a park!",
+      "words": [
+        {
+          "en": "flower",
+          "zh": "花（朵）",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "tree",
+          "zh": "树",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "lake",
+          "zh": "湖",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "house",
+          "zh": "房屋",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "hill",
+          "zh": "小山",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Let's play together!",
+      "words": [
+        {
+          "en": "pass",
+          "zh": "传递；给",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "use",
+          "zh": "用；使用",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "head",
+          "zh": "头",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "arm",
+          "zh": "手臂",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "leg",
+          "zh": "腿",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

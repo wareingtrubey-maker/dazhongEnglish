@@ -1,0 +1,678 @@
+{
+  "id": "pep-primary-g6-s2",
+  "name": "六下 · 经典版",
+  "grade": 6,
+  "term": 2,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "How tall are you?",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "how-tall-are-you-glossary-v1",
+  "source": "课本 Appendix 2 pp.54–56",
+  "notice": "按课本单元词汇表收录。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 How tall are you?",
+      "words": [
+        {
+          "en": "younger",
+          "zh": "（young 的比较级）更年轻的",
+          "phonetic": "/ˈjʌŋgə(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "older",
+          "zh": "（old 的比较级）更年长的",
+          "phonetic": "/ˈəʊldə(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "taller",
+          "zh": "（tall 的比较级）更高的",
+          "phonetic": "/ˈtɔːlə(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "shorter",
+          "zh": "（short 的比较级）更矮的；更短的",
+          "phonetic": "/ˈʃɔːtə(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "longer",
+          "zh": "（long 的比较级）更长的",
+          "phonetic": "/ˈlɒŋgə(r)/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "thinner",
+          "zh": "（thin 的比较级）更瘦的",
+          "phonetic": "/ˈθɪnə(r)/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "heavier",
+          "zh": "（heavy /ˈhevi/ 的比较级）更重的",
+          "phonetic": "/ˈheviə(r)/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "bigger",
+          "zh": "（big 的比较级）更大的",
+          "phonetic": "/ˈbɪgə(r)/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "smaller",
+          "zh": "（small 的比较级）更小的",
+          "phonetic": "/ˈsmɔːlə(r)/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "stronger",
+          "zh": "（strong 的比较级）更强壮的",
+          "phonetic": "/ˈstrɒŋgə(r)/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "dinosaur",
+          "zh": "恐龙",
+          "phonetic": "/ˈdaɪnəsɔː(r)/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "hall",
+          "zh": "大厅",
+          "phonetic": "/hɔːl/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "metre",
+          "zh": "米（美式英语： meter /ˈmiːtə(r)/）",
+          "phonetic": "/ˈmiːtə(r)/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "than",
+          "zh": "比",
+          "phonetic": "/ðən; ðæn/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "both",
+          "zh": "两个都",
+          "phonetic": "/bəʊθ/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "kilogram",
+          "zh": "千克；公斤",
+          "phonetic": "/ˈkɪləgræm/",
+          "sourcePage": 6,
+          "trainable": true
+        },
+        {
+          "en": "countryside",
+          "zh": "乡村",
+          "phonetic": "/ˈkʌntrisaɪd/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "lower",
+          "zh": "（low /ləʊ/ 的比较级）更低地",
+          "phonetic": "/ˈləʊə(r)/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "shadow",
+          "zh": "阴影；影子",
+          "phonetic": "/ˈʃædəʊ/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "smarter",
+          "zh": "（smart /smɑːt/ 的比较级）更聪明的",
+          "phonetic": "/ˈsmɑːtə(r)/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "become",
+          "zh": "开始变得；变成",
+          "phonetic": "/bɪˈkʌm/",
+          "sourcePage": 8,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Last weekend",
+      "words": [
+        {
+          "en": "cleaned",
+          "zh": "（clean 的过去式）打扫",
+          "phonetic": "/kliːnd/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "stayed",
+          "zh": "（stay 的过去式）停留；待",
+          "phonetic": "/steɪd/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "washed",
+          "zh": "（wash 的过去式）洗",
+          "phonetic": "/wɒʃt/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "watched",
+          "zh": "（watch 的过去式）看",
+          "phonetic": "/wɒtʃt/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "had",
+          "zh": "（have 的过去式）患病；得病",
+          "phonetic": "/hæd/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "had a cold",
+          "zh": "感冒",
+          "phonetic": "",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "slept",
+          "zh": "（sleep 的过去式）睡觉",
+          "phonetic": "/slept/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "read",
+          "zh": "（read /riːd/ 的过去式）读",
+          "phonetic": "/red/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "saw",
+          "zh": "（see 的过去式）看见",
+          "phonetic": "/sɔː/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "last",
+          "zh": "最近的；上一个的",
+          "phonetic": "/lɑːst/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "yesterday",
+          "zh": "昨天",
+          "phonetic": "/ˈjestədeɪ/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "before",
+          "zh": "在⋯⋯之前",
+          "phonetic": "/bɪˈfɔː(r)/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "drank",
+          "zh": "（drink 的过去式）喝",
+          "phonetic": "/dræŋk/",
+          "sourcePage": 14,
+          "trainable": true
+        },
+        {
+          "en": "show",
+          "zh": "演出",
+          "phonetic": "/ʃəʊ/",
+          "sourcePage": 14,
+          "trainable": true
+        },
+        {
+          "en": "magazine",
+          "zh": "杂志",
+          "phonetic": "/ˌmægəˈziːn/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "better",
+          "zh": "（well 的比较级）更好的",
+          "phonetic": "/ˈbetə(r)/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "faster",
+          "zh": "（fast 的比较级）更快的",
+          "phonetic": "/ˈfɑːstə(r)/",
+          "sourcePage": 16,
+          "trainable": true
+        },
+        {
+          "en": "hotel",
+          "zh": "旅馆",
+          "phonetic": "/həʊˈtel/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "fixed",
+          "zh": "（fix /fɪks/ 的过去式）修理",
+          "phonetic": "/fɪkst/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "broken",
+          "zh": "破损的",
+          "phonetic": "/ˈbrəʊkən/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "lamp",
+          "zh": "台灯",
+          "phonetic": "/læmp/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "loud",
+          "zh": "喧闹的；大声的",
+          "phonetic": "/laʊd/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "enjoy",
+          "zh": "享受⋯⋯乐趣；喜爱",
+          "phonetic": "/ɪnˈdʒɔɪ/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "stay",
+          "zh": "暂住；逗留",
+          "phonetic": "/steɪ/",
+          "sourcePage": 18,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Where did you go?",
+      "words": [
+        {
+          "en": "went",
+          "zh": "（go 的过去式）去",
+          "phonetic": "/went/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "camp",
+          "zh": "野营",
+          "phonetic": "/kæmp/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "went camping",
+          "zh": "（尤指在假日）野营",
+          "phonetic": "",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "fish",
+          "zh": "钓鱼；捕鱼",
+          "phonetic": "/fɪʃ/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "went fishing",
+          "zh": "去钓鱼",
+          "phonetic": "",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "rode",
+          "zh": "（ride /raɪd/ 的过去式）骑（马；自行车）",
+          "phonetic": "/rəʊd/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "hurt",
+          "zh": "（hurt 的过去式）（使）受伤",
+          "phonetic": "/hɜːt/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "ate",
+          "zh": "（eat 的过去式）吃",
+          "phonetic": "/eɪt/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "took",
+          "zh": "（take 的过去式）拍照",
+          "phonetic": "/tʊk/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "took pictures",
+          "zh": "照相",
+          "phonetic": "",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "bought",
+          "zh": "（buy 的过去式）买",
+          "phonetic": "/bɔːt/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "gift",
+          "zh": "礼物",
+          "phonetic": "/gɪft/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "fell",
+          "zh": "（fall的过去式）摔倒",
+          "phonetic": "/fel/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "off",
+          "zh": "从（某处）落下",
+          "phonetic": "/ɒf/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "Labour Day",
+          "zh": "劳动节",
+          "phonetic": "/ˈleɪbə(r) ˌdeɪ/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "mule",
+          "zh": "骡子",
+          "phonetic": "/mjuːl/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "Turpan",
+          "zh": "吐鲁番",
+          "phonetic": "/ˈtʊəˈpɑːn/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "could",
+          "zh": "（can 的过去式）能",
+          "phonetic": "/kəd; kʊd/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "till",
+          "zh": "直到",
+          "phonetic": "/tɪl/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "beach",
+          "zh": "海滩；沙滩",
+          "phonetic": "/biːtʃ/",
+          "sourcePage": 26,
+          "trainable": true
+        },
+        {
+          "en": "basket",
+          "zh": "篮；筐",
+          "phonetic": "/ˈbɑːskɪt/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "part",
+          "zh": "角色",
+          "phonetic": "/pɑːt/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "licked",
+          "zh": "（lick /lɪk/ 的过去式）舔",
+          "phonetic": "/lɪkt/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "laughed",
+          "zh": "（laugh /lɑːf/ 的过去式）笑",
+          "phonetic": "/lɑːft/",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Then and now",
+      "words": [
+        {
+          "en": "dining hall",
+          "zh": "饭厅",
+          "phonetic": "/ˈdaɪnɪŋ ˌhɔːl/",
+          "sourcePage": 35,
+          "trainable": true
+        },
+        {
+          "en": "grass",
+          "zh": "草坪",
+          "phonetic": "/grɑːs/",
+          "sourcePage": 35,
+          "trainable": true
+        },
+        {
+          "en": "gym",
+          "zh": "体育馆",
+          "phonetic": "/dʒɪm/",
+          "sourcePage": 35,
+          "trainable": true
+        },
+        {
+          "en": "ago",
+          "zh": "以前",
+          "phonetic": "/əˈgəʊ/",
+          "sourcePage": 35,
+          "trainable": true
+        },
+        {
+          "en": "cycling",
+          "zh": "骑自行车运动（或活动）",
+          "phonetic": "/ˈsaɪklɪŋ/",
+          "sourcePage": 37,
+          "trainable": true
+        },
+        {
+          "en": "go cycling",
+          "zh": "去骑自行车",
+          "phonetic": "",
+          "sourcePage": 37,
+          "trainable": true
+        },
+        {
+          "en": "ice-skate",
+          "zh": "滑冰",
+          "phonetic": "/ˈaɪsskeɪt/",
+          "sourcePage": 37,
+          "trainable": true
+        },
+        {
+          "en": "badminton",
+          "zh": "羽毛球运动",
+          "phonetic": "/ˈbædmɪntən/",
+          "sourcePage": 37,
+          "trainable": true
+        },
+        {
+          "en": "star",
+          "zh": "星",
+          "phonetic": "/stɑː(r)/",
+          "sourcePage": 34,
+          "trainable": true
+        },
+        {
+          "en": "easy",
+          "zh": "容易的",
+          "phonetic": "/ˈiːzi/",
+          "sourcePage": 34,
+          "trainable": true
+        },
+        {
+          "en": "look up",
+          "zh": "（在词典中或通过电脑）查阅",
+          "phonetic": "",
+          "sourcePage": 34,
+          "trainable": true
+        },
+        {
+          "en": "Internet",
+          "zh": "互联网",
+          "phonetic": "/ˈɪntənet/",
+          "sourcePage": 34,
+          "trainable": true
+        },
+        {
+          "en": "different",
+          "zh": "不同的",
+          "phonetic": "/ˈdɪfrənt/",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "active",
+          "zh": "积极的；活跃的",
+          "phonetic": "/ˈæktɪv/",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "race",
+          "zh": "赛跑",
+          "phonetic": "/reɪs/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "nothing",
+          "zh": "没有什么",
+          "phonetic": "/ˈnʌθɪŋ/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "thought",
+          "zh": "（think 的过去式）想",
+          "phonetic": "/θɔːt/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "felt",
+          "zh": "（feel 的过去式）感觉",
+          "phonetic": "/felt/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "cheetah",
+          "zh": "猎豹",
+          "phonetic": "/ˈtʃiːtə/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "trip",
+          "zh": "绊倒",
+          "phonetic": "/trɪp/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "woke",
+          "zh": "（wake 的过去式）醒",
+          "phonetic": "/wəʊk/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "dream",
+          "zh": "梦",
+          "phonetic": "/driːm/",
+          "sourcePage": 38,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

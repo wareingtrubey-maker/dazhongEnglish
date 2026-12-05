@@ -1,0 +1,969 @@
+{
+  "id": "pep-primary-g5-s1",
+  "name": "五上 · 经典版",
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "requestedEdition": "2024版",
+  "editionFamily": "What's he like?",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "whats-he-like-glossary-v1",
+  "source": "人教社旧版配套目录 + 课本 Appendix 2 pp.72–74",
+  "notice": "What’s he like? 体系；单元、词序和释义已核对课本。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 What's he like?",
+      "words": [
+        {
+          "en": "old",
+          "zh": "老的；年纪大的",
+          "phonetic": "/əʊld/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "young",
+          "zh": "年轻的；岁数不大的",
+          "phonetic": "/jʌŋ/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "funny",
+          "zh": "滑稽的；可笑的",
+          "phonetic": "/ˈfʌni/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "kind",
+          "zh": "体贴的；慈祥的；宽容的",
+          "phonetic": "/kaɪnd/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "strict",
+          "zh": "要求严格的；严厉的",
+          "phonetic": "/strɪkt/",
+          "sourcePage": 5,
+          "trainable": true
+        },
+        {
+          "en": "polite",
+          "zh": "有礼貌的；客气的",
+          "phonetic": "/pəˈlaɪt/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "hard-working",
+          "zh": "工作努力的；辛勤的",
+          "phonetic": "/ˌhɑːdˈwɜːkɪŋ/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "helpful",
+          "zh": "有用的；愿意帮忙的",
+          "phonetic": "/ˈhelpfl/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "clever",
+          "zh": "聪明的；聪颖的",
+          "phonetic": "/ˈklevə(r)/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "shy",
+          "zh": "羞怯的；腼腆的；怕生的",
+          "phonetic": "/ʃaɪ/",
+          "sourcePage": 8,
+          "trainable": true
+        },
+        {
+          "en": "know",
+          "zh": "知道；了解",
+          "phonetic": "/nəʊ/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "our",
+          "zh": "我们的",
+          "phonetic": "/ˈaʊə/",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "Ms",
+          "zh": "（用于女子的姓氏或姓名前，不指明婚否）女士",
+          "phonetic": "/mɪz/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "will",
+          "zh": "（谈及将来）将要",
+          "phonetic": "/wɪl/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "sometimes",
+          "zh": "有时；间或",
+          "phonetic": "/ˈsʌmtaɪmz/",
+          "sourcePage": 7,
+          "trainable": true
+        },
+        {
+          "en": "robot",
+          "zh": "机器人",
+          "phonetic": "/ˈrəʊbɒt/",
+          "sourcePage": 9,
+          "trainable": true
+        },
+        {
+          "en": "him",
+          "zh": "（用作宾语或表语）他",
+          "phonetic": "/hɪm/",
+          "sourcePage": 9,
+          "trainable": true
+        },
+        {
+          "en": "speak",
+          "zh": "会说；会讲（某种语言）；用（某种语言）说话",
+          "phonetic": "/spiːk/",
+          "sourcePage": 9,
+          "trainable": true
+        },
+        {
+          "en": "finish",
+          "zh": "完成；做好",
+          "phonetic": "/ˈfɪnɪʃ/",
+          "sourcePage": 9,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My week",
+      "words": [
+        {
+          "en": "Monday",
+          "zh": "星期一",
+          "phonetic": "/ˈmʌndeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Tuesday",
+          "zh": "星期二",
+          "phonetic": "/ˈtjuːzdeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Wednesday",
+          "zh": "星期三",
+          "phonetic": "/ˈwenzdeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Thursday",
+          "zh": "星期四",
+          "phonetic": "/ˈθɜːzdeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Friday",
+          "zh": "星期五",
+          "phonetic": "/ˈfraɪdeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Saturday",
+          "zh": "星期六",
+          "phonetic": "/ˈsætədeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "Sunday",
+          "zh": "星期日",
+          "phonetic": "/ˈsʌndeɪ/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "weekend",
+          "zh": "周末",
+          "phonetic": "/ˌwiːkˈend/",
+          "sourcePage": 15,
+          "trainable": true
+        },
+        {
+          "en": "wash",
+          "zh": "洗",
+          "phonetic": "/wɒʃ/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "wash my clothes",
+          "zh": "洗我的衣服",
+          "phonetic": "",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "watch",
+          "zh": "看",
+          "phonetic": "/wɒtʃ/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "watch TV",
+          "zh": "看电视",
+          "phonetic": "",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "do",
+          "zh": "做；干",
+          "phonetic": "/də；duː/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "do homework",
+          "zh": "做作业",
+          "phonetic": "",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "read",
+          "zh": "看；读",
+          "phonetic": "/riːd/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "read books",
+          "zh": "看书",
+          "phonetic": "",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "play",
+          "zh": "踢；玩；参加（体育运动）",
+          "phonetic": "/pleɪ/",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "play football",
+          "zh": "踢足球",
+          "phonetic": "",
+          "sourcePage": 18,
+          "trainable": true
+        },
+        {
+          "en": "cooking",
+          "zh": "烹饪；烹调",
+          "phonetic": "/ˈkʊkɪŋ/",
+          "sourcePage": 14,
+          "trainable": true
+        },
+        {
+          "en": "often",
+          "zh": "时常；常常",
+          "phonetic": "/ˈɒfn/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "park",
+          "zh": "公园",
+          "phonetic": "/pɑːk/",
+          "sourcePage": 17,
+          "trainable": true
+        },
+        {
+          "en": "tired",
+          "zh": "疲倦的",
+          "phonetic": "/ˈtaɪəd/",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "sport",
+          "zh": "体育运动",
+          "phonetic": "/spɔːt/",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "play sports",
+          "zh": "做体育运动",
+          "phonetic": "",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "should",
+          "zh": "（常用于纠正别人）应该，应当",
+          "phonetic": "/ʃəd;ʃʊd/",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "every",
+          "zh": "每一个，每个",
+          "phonetic": "/ˈevri/",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "day",
+          "zh": "一天；一日",
+          "phonetic": "/deɪ/",
+          "sourcePage": 19,
+          "trainable": true
+        },
+        {
+          "en": "schedule",
+          "zh": "工作计划；日程安排",
+          "phonetic": "/ˈʃedjuːl/",
+          "sourcePage": 19,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 What would you like?",
+      "words": [
+        {
+          "en": "sandwich",
+          "zh": "三明治",
+          "phonetic": "/ˈsænwɪtʃ/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "salad",
+          "zh": "蔬菜沙拉；混合沙拉",
+          "phonetic": "/ˈsæləd/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "hamburger",
+          "zh": "汉堡包",
+          "phonetic": "/ˈhæmbɜːgə/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "ice cream",
+          "zh": "冰激凌",
+          "phonetic": "/ˌaɪsˈkriːm/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "tea",
+          "zh": "茶；茶水",
+          "phonetic": "/tiː/",
+          "sourcePage": 25,
+          "trainable": true
+        },
+        {
+          "en": "fresh",
+          "zh": "新鲜的；刚摘的",
+          "phonetic": "/freʃ/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "healthy",
+          "zh": "健康的",
+          "phonetic": "/ˈhelθi/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "delicious",
+          "zh": "美味的；可口的",
+          "phonetic": "/dɪˈlɪʃəs/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "hot",
+          "zh": "辣的；辛辣的",
+          "phonetic": "/hɒt/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "sweet",
+          "zh": "含糖的；甜的",
+          "phonetic": "/swiːt/",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "drink",
+          "zh": "喝；饮",
+          "phonetic": "/drɪŋk/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "thirsty",
+          "zh": "渴的；口渴的",
+          "phonetic": "/ˈθɜːsti/",
+          "sourcePage": 24,
+          "trainable": true
+        },
+        {
+          "en": "favourite",
+          "zh": "特别喜爱的",
+          "phonetic": "/ˈfeɪvərɪt/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "food",
+          "zh": "食物",
+          "phonetic": "/fuːd/",
+          "sourcePage": 27,
+          "trainable": true
+        },
+        {
+          "en": "Dear",
+          "zh": "（用于信函抬头的名字或头衔前）亲爱的",
+          "phonetic": "/dɪə/",
+          "sourcePage": 29,
+          "trainable": true
+        },
+        {
+          "en": "onion",
+          "zh": "洋葱；葱头",
+          "phonetic": "/ˈʌnjən/",
+          "sourcePage": 29,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 What can you do?",
+      "words": [
+        {
+          "en": "sing",
+          "zh": "唱；唱歌",
+          "phonetic": "/sɪŋ/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "song",
+          "zh": "歌曲",
+          "phonetic": "/sɒŋ/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "sing English songs",
+          "zh": "唱英文歌曲",
+          "phonetic": "",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "play the pipa",
+          "zh": "弹琵琶",
+          "phonetic": "",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "kung fu",
+          "zh": "功夫；武术",
+          "phonetic": "/ˌkʌŋˈfuː/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "do kung fu",
+          "zh": "练武术",
+          "phonetic": "",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "dance",
+          "zh": "跳舞",
+          "phonetic": "/dɑːns/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "draw",
+          "zh": "画",
+          "phonetic": "/drɔː/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "cartoon",
+          "zh": "漫画",
+          "phonetic": "/kɑːˈtuːn/",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "draw cartoons",
+          "zh": "画漫画",
+          "phonetic": "",
+          "sourcePage": 39,
+          "trainable": true
+        },
+        {
+          "en": "cook",
+          "zh": "烹调；烹饪",
+          "phonetic": "/kʊk/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "swim",
+          "zh": "游泳",
+          "phonetic": "/swɪm/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "play basketball",
+          "zh": "打篮球",
+          "phonetic": "",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "ping-pong",
+          "zh": "乒乓球",
+          "phonetic": "/ˈpɪŋpɒŋ/",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "play ping-pong",
+          "zh": "打乒乓球",
+          "phonetic": "",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "speak English",
+          "zh": "说英语",
+          "phonetic": "",
+          "sourcePage": 42,
+          "trainable": true
+        },
+        {
+          "en": "we'll",
+          "zh": "we will（缩写形式）",
+          "phonetic": "",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "party",
+          "zh": "聚会；派对",
+          "phonetic": "/ˈpɑːti/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "next",
+          "zh": "下一个的；紧接着的；接下来的",
+          "phonetic": "/nekst/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "wonderful",
+          "zh": "极好的；了不起的",
+          "phonetic": "/ˈwʌndəfl/",
+          "sourcePage": 38,
+          "trainable": true
+        },
+        {
+          "en": "learn",
+          "zh": "学；学习；学会",
+          "phonetic": "/lɜːn/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "any",
+          "zh": "任何的；任一的",
+          "phonetic": "/ˈeni/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "problem",
+          "zh": "问题",
+          "phonetic": "/ˈprɒbləm/",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "no problem",
+          "zh": "没问题",
+          "phonetic": "",
+          "sourcePage": 41,
+          "trainable": true
+        },
+        {
+          "en": "want",
+          "zh": "要；想要",
+          "phonetic": "/wɒnt/",
+          "sourcePage": 43,
+          "trainable": true
+        },
+        {
+          "en": "send",
+          "zh": "邮寄；发送",
+          "phonetic": "/send/",
+          "sourcePage": 43,
+          "trainable": true
+        },
+        {
+          "en": "email",
+          "zh": "电子邮件",
+          "phonetic": "/ˈiːmeɪl/",
+          "sourcePage": 43,
+          "trainable": true
+        },
+        {
+          "en": "at",
+          "zh": "（后面接邮件地址）",
+          "phonetic": "/ət;æt/",
+          "sourcePage": 43,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 There is a big bed",
+      "words": [
+        {
+          "en": "clock",
+          "zh": "时钟；钟",
+          "phonetic": "/klɒk/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "plant",
+          "zh": "植物",
+          "phonetic": "/plɑːnt/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "bottle",
+          "zh": "瓶子",
+          "phonetic": "/ˈbɒtl/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "water bottle",
+          "zh": "水瓶",
+          "phonetic": "",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "bike",
+          "zh": "自行车；脚踏车",
+          "phonetic": "/baɪk/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "photo",
+          "zh": "照片；相片",
+          "phonetic": "/ˈfəʊtəʊ/",
+          "sourcePage": 49,
+          "trainable": true
+        },
+        {
+          "en": "front",
+          "zh": "正面",
+          "phonetic": "/frʌnt/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "in front of",
+          "zh": "在⋯⋯前面",
+          "phonetic": "",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "between",
+          "zh": "在⋯⋯中间",
+          "phonetic": "/bɪˈtwiːn/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "above",
+          "zh": "在（或向）⋯⋯上面",
+          "phonetic": "/əˈbʌv/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "beside",
+          "zh": "在旁边（附近）",
+          "phonetic": "/bɪˈsaɪd/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "behind",
+          "zh": "在（或向）⋯⋯后面",
+          "phonetic": "/bɪˈhaɪnd/",
+          "sourcePage": 52,
+          "trainable": true
+        },
+        {
+          "en": "there",
+          "zh": "（表示存在或发生）",
+          "phonetic": "/ðeə/",
+          "sourcePage": 48,
+          "trainable": true
+        },
+        {
+          "en": "grandparent",
+          "zh": "祖父；祖母；外祖父；外祖母",
+          "phonetic": "/ˈgrænpeərənt/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "their",
+          "zh": "他们的；她们的；它们的",
+          "phonetic": "/ðeə/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "house",
+          "zh": "房屋；房子；住宅",
+          "phonetic": "/haʊs/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "lot",
+          "zh": "大量；许多",
+          "phonetic": "/lɒt/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "lots of",
+          "zh": "大量；许多",
+          "phonetic": "",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "flower",
+          "zh": "花；花朵",
+          "phonetic": "/ˈflaʊə/",
+          "sourcePage": 51,
+          "trainable": true
+        },
+        {
+          "en": "move",
+          "zh": "搬家",
+          "phonetic": "/muːv/",
+          "sourcePage": 53,
+          "trainable": true
+        },
+        {
+          "en": "dirty",
+          "zh": "肮脏的",
+          "phonetic": "/ˈdɜːti/",
+          "sourcePage": 53,
+          "trainable": true
+        },
+        {
+          "en": "everywhere",
+          "zh": "处处；到处",
+          "phonetic": "/ˈevriweə(r)/",
+          "sourcePage": 53,
+          "trainable": true
+        },
+        {
+          "en": "mouse",
+          "zh": "老鼠",
+          "phonetic": "/maʊs/",
+          "sourcePage": 53,
+          "trainable": true
+        },
+        {
+          "en": "live",
+          "zh": "住；居住",
+          "phonetic": "/lɪv/",
+          "sourcePage": 53,
+          "trainable": true
+        },
+        {
+          "en": "nature",
+          "zh": "自然界；大自然",
+          "phonetic": "/ˈneɪtʃə(r)/",
+          "sourcePage": 53,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 In a nature park",
+      "words": [
+        {
+          "en": "forest",
+          "zh": "森林；林区",
+          "phonetic": "/ˈfɒrɪst/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "river",
+          "zh": "河；江",
+          "phonetic": "/ˈrɪvə/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "lake",
+          "zh": "湖；湖泊",
+          "phonetic": "/leɪk/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "mountain",
+          "zh": "高山；山岳",
+          "phonetic": "/ˈmaʊntən/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "hill",
+          "zh": "山丘；小山",
+          "phonetic": "/hɪl/",
+          "sourcePage": 59,
+          "trainable": true
+        },
+        {
+          "en": "tree",
+          "zh": "树；树木；乔木",
+          "phonetic": "/triː/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "bridge",
+          "zh": "桥",
+          "phonetic": "/brɪdʒ/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "building",
+          "zh": "建筑物；房子；楼房",
+          "phonetic": "/ˈbɪldɪŋ/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "village",
+          "zh": "村庄；村镇",
+          "phonetic": "/ˈvɪlɪdʒ/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "house",
+          "zh": "房屋；房子；住宅",
+          "phonetic": "/haʊs/",
+          "sourcePage": 62,
+          "trainable": true
+        },
+        {
+          "en": "boating",
+          "zh": "划船",
+          "phonetic": "/ˈbəʊtɪŋ/",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "go boating",
+          "zh": "去划船",
+          "phonetic": "",
+          "sourcePage": 58,
+          "trainable": true
+        },
+        {
+          "en": "aren't",
+          "zh": "are not（缩写形式）",
+          "phonetic": "",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔；野兔",
+          "phonetic": "/ˈræbɪt/",
+          "sourcePage": 61,
+          "trainable": true
+        },
+        {
+          "en": "high",
+          "zh": "高的",
+          "phonetic": "/haɪ/",
+          "sourcePage": 63,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

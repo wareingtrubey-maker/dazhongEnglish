@@ -1,0 +1,225 @@
+{
+  "revision": "5eb4e643c7bebe504317ecb133eaa182252d40bd",
+  "volumes": 24,
+  "entries": 2174,
+  "groups": 139,
+  "books": [
+    {
+      "id": "pep-primary-g1-s1-prep-new",
+      "edition": "人教PEP · 预备级（新版）",
+      "resourceVersion": "pep-prep-glossary-v1",
+      "grouping": "unit",
+      "count": 21,
+      "uniqueCount": 21,
+      "notice": "按人教PEP预备级课本单元和词汇表核对。"
+    },
+    {
+      "id": "pep-primary-g1-s1-starting-g1",
+      "edition": "人教版英语（一年级起点）· 新起点",
+      "resourceVersion": "starting-g1-glossary-v1",
+      "grouping": "unit",
+      "count": 52,
+      "uniqueCount": 52,
+      "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g1-s2-prep-new",
+      "edition": "人教PEP · 预备级（新版）",
+      "resourceVersion": "pep-prep-glossary-v1",
+      "grouping": "unit",
+      "count": 25,
+      "uniqueCount": 25,
+      "notice": "按人教PEP预备级课本单元和词汇表核对。"
+    },
+    {
+      "id": "pep-primary-g1-s2-starting-g1",
+      "edition": "人教版英语（一年级起点）· 新起点",
+      "resourceVersion": "starting-g1-glossary-v1",
+      "grouping": "unit",
+      "count": 45,
+      "uniqueCount": 45,
+      "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g2-s1-prep-new",
+      "edition": "人教PEP · 预备级（新版）",
+      "resourceVersion": "pep-prep-glossary-v1",
+      "grouping": "unit",
+      "count": 32,
+      "uniqueCount": 32,
+      "notice": "按人教PEP预备级课本单元和词汇表核对。"
+    },
+    {
+      "id": "pep-primary-g2-s1-starting-g1",
+      "edition": "人教版英语（一年级起点）· 新起点",
+      "resourceVersion": "starting-g1-glossary-v1",
+      "grouping": "unit",
+      "count": 54,
+      "uniqueCount": 54,
+      "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g2-s2-prep-new",
+      "edition": "人教PEP · 预备级（新版）",
+      "resourceVersion": "pep-prep-glossary-v1",
+      "grouping": "unit",
+      "count": 21,
+      "uniqueCount": 21,
+      "notice": "按人教PEP预备级课本单元和词汇表核对。"
+    },
+    {
+      "id": "pep-primary-g2-s2-starting-g1",
+      "edition": "人教版英语（一年级起点）· 新起点",
+      "resourceVersion": "starting-g1-glossary-v1",
+      "grouping": "unit",
+      "count": 55,
+      "uniqueCount": 55,
+      "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g3-s1-new",
+      "edition": "人教PEP（三年级起点）· 新版扫描本",
+      "resourceVersion": "making-friends-glossary-v1",
+      "grouping": "unit",
+      "count": 108,
+      "uniqueCount": 107,
+      "notice": "单元词表采用已核对的扫描版本；该版 Unit 3 题名与人教社配套目录不同。"
+    },
+    {
+      "id": "pep-primary-g3-s1",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "classic-glossary-v1",
+      "grouping": "unit",
+      "count": 64,
+      "uniqueCount": 64,
+      "notice": "依据课本单元词汇表整理，收录全部词条。"
+    },
+    {
+      "id": "pep-primary-g3-s2-new",
+      "edition": "人教PEP（三年级起点）· 新版扫描本",
+      "resourceVersion": "meeting-new-people-glossary-v1",
+      "grouping": "unit",
+      "count": 115,
+      "uniqueCount": 115,
+      "notice": "单元词表采用已核对的扫描版本；部分单元题名与人教社配套目录不同。"
+    },
+    {
+      "id": "pep-primary-g3-s2",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "classic-glossary-v1",
+      "grouping": "unit",
+      "count": 71,
+      "uniqueCount": 71,
+      "notice": "依据课本单元词汇表整理，收录全部词条。"
+    },
+    {
+      "id": "pep-primary-g4-s1-new",
+      "edition": "人教PEP（三年级起点）· 新版",
+      "resourceVersion": "helping-at-home-glossary-v1",
+      "grouping": "unit",
+      "count": 110,
+      "uniqueCount": 109,
+      "notice": "单元与释义依据课本词表整理；具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g4-s1",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "classic-glossary-v1",
+      "grouping": "unit",
+      "count": 84,
+      "uniqueCount": 84,
+      "notice": "依据课本单元词汇表整理，收录全部词条。"
+    },
+    {
+      "id": "pep-primary-g4-s2-new",
+      "edition": "人教PEP（三年级起点）· 新版",
+      "resourceVersion": "class-rules-glossary-v1",
+      "grouping": "unit",
+      "count": 139,
+      "uniqueCount": 139,
+      "notice": "单元与释义依据课本词表整理；具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g4-s2",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "classic-glossary-v1",
+      "grouping": "unit",
+      "count": 104,
+      "uniqueCount": 104,
+      "notice": "依据课本单元词汇表整理，收录全部词条。"
+    },
+    {
+      "id": "pep-primary-g5-s1-new",
+      "edition": "人教PEP（三年级起点）· 新版（照片同款）",
+      "resourceVersion": "different-friends-glossary-v1",
+      "grouping": "unit",
+      "count": 119,
+      "uniqueCount": 119,
+      "notice": "单元和词表已核对课本及照片；具体印次未核验。"
+    },
+    {
+      "id": "pep-primary-g5-s1",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "whats-he-like-glossary-v1",
+      "grouping": "unit",
+      "count": 131,
+      "uniqueCount": 130,
+      "notice": "What’s he like? 体系；单元、词序和释义已核对课本。"
+    },
+    {
+      "id": "pep-primary-g5-s2-new",
+      "edition": "人教PEP（三年级起点）· 新版",
+      "resourceVersion": "following-the-rules-glossary-v1",
+      "grouping": "unit",
+      "count": 141,
+      "uniqueCount": 141,
+      "notice": "按人教PEP新版课本单元及词汇表核对。第一单元为 Following the rules。"
+    },
+    {
+      "id": "pep-primary-g5-s2",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "my-day-glossary-v1",
+      "grouping": "unit",
+      "count": 154,
+      "uniqueCount": 152,
+      "notice": "按课本单元词汇表收录。"
+    },
+    {
+      "id": "pep-primary-g6-s1-new",
+      "edition": "人教PEP（三年级起点）· 新版",
+      "resourceVersion": "amazing-places-glossary-v1",
+      "grouping": "unit",
+      "count": 144,
+      "uniqueCount": 143,
+      "notice": "按课本单元词汇表收录。"
+    },
+    {
+      "id": "pep-primary-g6-s1-classic",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "how-can-i-get-there-glossary-v1",
+      "grouping": "unit",
+      "count": 147,
+      "uniqueCount": 146,
+      "notice": "按课本单元词汇表收录。"
+    },
+    {
+      "id": "pep-primary-g6-s1",
+      "edition": "PEP",
+      "resourceVersion": null,
+      "grouping": "training",
+      "count": 147,
+      "uniqueCount": 146,
+      "notice": "原六上训练分组，保留已有计划和练习记录。按课本学习可选择六上经典版或新版。"
+    },
+    {
+      "id": "pep-primary-g6-s2",
+      "edition": "人教PEP（三年级起点）· 经典版",
+      "resourceVersion": "how-tall-are-you-glossary-v1",
+      "grouping": "unit",
+      "count": 91,
+      "uniqueCount": 91,
+      "notice": "按课本单元词汇表收录。"
+    }
+  ],
+  "notice": "教材核对状态按册记录；未核对内容保留在 review-meaning.json。"
+}

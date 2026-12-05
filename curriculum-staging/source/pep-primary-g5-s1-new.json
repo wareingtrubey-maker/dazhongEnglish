@@ -1,0 +1,1124 @@
+{
+  "id": "pep-primary-g5-s1-new",
+  "name": "五上 · 新版",
+  "grade": 5,
+  "term": 1,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 新版（照片同款）",
+  "editionFamily": "Different friends",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "different-friends-glossary-v1",
+  "source": "人教社新版配套目录 + 课本 Appendix 2 pp.80–82；Unit 1 对照用户课本照片",
+  "notice": "单元和词表已核对课本及照片；具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Different friends",
+      "words": [
+        {
+          "en": "team",
+          "zh": "（游戏或运动的）队；（一起工作的）组，班",
+          "phonetic": "/tiːm/",
+          "sourcePage": 4,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "player",
+          "zh": "运动员；参赛选手",
+          "phonetic": "/ˈpleɪə(r)/",
+          "sourcePage": 4,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "him",
+          "zh": "他",
+          "phonetic": "/hɪm/",
+          "sourcePage": 4,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "lovely",
+          "zh": "美丽的；优美的",
+          "phonetic": "/ˈlʌvli/",
+          "sourcePage": 5,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "clever",
+          "zh": "聪明的；聪颖的",
+          "phonetic": "/ˈklevə(r)/",
+          "sourcePage": 5,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "young",
+          "zh": "幼小的；年轻的",
+          "phonetic": "/jʌŋ/",
+          "sourcePage": 5,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "hard-working",
+          "zh": "工作努力的；辛勤的",
+          "phonetic": "/ˌhɑːd ˈwɜːkɪŋ/",
+          "sourcePage": 5,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "science",
+          "zh": "科学；自然科学",
+          "phonetic": "/ˈsaɪəns/",
+          "sourcePage": 7,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "robot",
+          "zh": "机器人",
+          "phonetic": "/ˈrəʊbɒt/",
+          "sourcePage": 7,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "jump",
+          "zh": "跳；跃",
+          "phonetic": "/dʒʌmp/",
+          "sourcePage": 8,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "rope",
+          "zh": "绳；粗绳",
+          "phonetic": "/rəʊp/",
+          "sourcePage": 8,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "piano",
+          "zh": "钢琴",
+          "phonetic": "/piˈænəʊ/",
+          "sourcePage": 8,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "chess",
+          "zh": "国际象棋",
+          "phonetic": "/tʃes/",
+          "sourcePage": 8,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "front",
+          "zh": "前部",
+          "phonetic": "/frʌnt/",
+          "sourcePage": 9,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "easy",
+          "zh": "容易的；轻易的",
+          "phonetic": "/ˈiːzi/",
+          "sourcePage": 9,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "star",
+          "zh": "歌唱（或表演）明星",
+          "phonetic": "/stɑː/",
+          "sourcePage": 9,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "wonderful",
+          "zh": "令人赞叹的；精彩的；绝妙的",
+          "phonetic": "/ˈwʌndəfl/",
+          "sourcePage": 9,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "Australia",
+          "zh": "澳大利亚",
+          "phonetic": "/ɒˈstreɪliə/",
+          "sourcePage": 4,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My feelings",
+      "words": [
+        {
+          "en": "sad",
+          "zh": "悲哀的；难过的",
+          "phonetic": "/sæd/",
+          "sourcePage": 16,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "matter",
+          "zh": "事情；问题",
+          "phonetic": "/ˈmætə(r)/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "project",
+          "zh": "项目；方案",
+          "phonetic": "/ˈprɒdʒekt/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "centre",
+          "zh": "中心",
+          "phonetic": "/ˈsentə(r)/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "agree",
+          "zh": "同意；赞成",
+          "phonetic": "/əˈɡriː/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "finish",
+          "zh": "完成；做好",
+          "phonetic": "/ˈfɪnɪʃ/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "worried",
+          "zh": "担心的；担忧的",
+          "phonetic": "/ˈwʌrid/",
+          "sourcePage": 16,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "both",
+          "zh": "两者",
+          "phonetic": "/bəʊθ/",
+          "sourcePage": 16,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "excited",
+          "zh": "激动的；兴奋的",
+          "phonetic": "/ɪkˈsaɪtɪd/",
+          "sourcePage": 17,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "wrong",
+          "zh": "错误的",
+          "phonetic": "/rɒŋ/",
+          "sourcePage": 17,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "angry",
+          "zh": "愤怒的；生气的",
+          "phonetic": "/ˈæŋɡri/",
+          "sourcePage": 17,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "afraid",
+          "zh": "担心；害怕",
+          "phonetic": "/əˈfreɪd/",
+          "sourcePage": 19,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "parent",
+          "zh": "父亲；母亲",
+          "phonetic": "/ˈpeərənt/",
+          "sourcePage": 20,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "ask",
+          "zh": "问；询问",
+          "phonetic": "/ɑːsk/",
+          "sourcePage": 20,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "laugh",
+          "zh": "笑",
+          "phonetic": "/lɑːf/",
+          "sourcePage": 21,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "move",
+          "zh": "搬家；移动",
+          "phonetic": "/muːv/",
+          "sourcePage": 21,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "yours",
+          "zh": "您的（用于书信结尾的签名前）",
+          "phonetic": "/jɔːz/",
+          "sourcePage": 21,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Work and play",
+      "words": [
+        {
+          "en": "Wednesday",
+          "zh": "星期三",
+          "phonetic": "/ˈwenzdeɪ/",
+          "sourcePage": 28,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "subject",
+          "zh": "科目；学科",
+          "phonetic": "/ˈsʌbdʒɪkt/",
+          "sourcePage": 28,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "Tuesday",
+          "zh": "星期二",
+          "phonetic": "/ˈtjuːzdeɪ/",
+          "sourcePage": 28,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "Friday",
+          "zh": "星期五",
+          "phonetic": "/ˈfraɪdeɪ/",
+          "sourcePage": 28,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "because",
+          "zh": "因为",
+          "phonetic": "/bɪˈkɒz/",
+          "sourcePage": 28,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "Monday",
+          "zh": "星期一",
+          "phonetic": "/ˈmʌndeɪ/",
+          "sourcePage": 29,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "Thursday",
+          "zh": "星期四",
+          "phonetic": "/ˈθɜːzdeɪ/",
+          "sourcePage": 29,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "start",
+          "zh": "开始",
+          "phonetic": "/stɑːt/",
+          "sourcePage": 29,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "usually",
+          "zh": "通常地；经常地",
+          "phonetic": "/ˈjuːʒuəli/",
+          "sourcePage": 31,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "weekend",
+          "zh": "周末",
+          "phonetic": "/ˌwiːkˈend/",
+          "sourcePage": 31,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "sometimes",
+          "zh": "有时；间或",
+          "phonetic": "/ˈsʌmtaɪmz/",
+          "sourcePage": 31,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "Saturday",
+          "zh": "星期六",
+          "phonetic": "/ˈsætədeɪ/",
+          "sourcePage": 31,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "Sunday",
+          "zh": "星期日",
+          "phonetic": "/ˈsʌndeɪ/",
+          "sourcePage": 31,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "lesson",
+          "zh": "课；一节课",
+          "phonetic": "/ˈlesn/",
+          "sourcePage": 31,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "evening",
+          "zh": "晚上；傍晚",
+          "phonetic": "/ˈiːvnɪŋ/",
+          "sourcePage": 32,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "answer",
+          "zh": "答复；回答",
+          "phonetic": "/ˈɑːnsə/",
+          "sourcePage": 33,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "ping-pong",
+          "zh": "乒乓球",
+          "phonetic": "/ˈpɪŋˌpɒŋ/",
+          "sourcePage": 33,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "night",
+          "zh": "夜；夜晚",
+          "phonetic": "/naɪt/",
+          "sourcePage": 33,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "visit",
+          "zh": "看望；拜访；参观",
+          "phonetic": "/ˈvɪzɪt/",
+          "sourcePage": 33,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "grandparent",
+          "zh": "祖父；祖母；外祖父；外祖母",
+          "phonetic": "/ˈɡrænpeərənt/",
+          "sourcePage": 33,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Healthy habits",
+      "words": [
+        {
+          "en": "stay",
+          "zh": "待；保持；继续是",
+          "phonetic": "/steɪ/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "should",
+          "zh": "（提出或征询建议）该，可以",
+          "phonetic": "/ʃʊd/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "flu",
+          "zh": "流行性感冒；流感",
+          "phonetic": "/fluː/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "else",
+          "zh": "其他的；别的",
+          "phonetic": "/els/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "exercise",
+          "zh": "锻炼；训练；操练",
+          "phonetic": "/ˈeksəsaɪz/",
+          "sourcePage": 40,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "enough",
+          "zh": "足够的；充足的；充分的",
+          "phonetic": "/ɪˈnʌf/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "if",
+          "zh": "如果；假若；倘若",
+          "phonetic": "/ɪf/",
+          "sourcePage": 40,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "habit",
+          "zh": "习惯",
+          "phonetic": "/ˈhæbɪt/",
+          "sourcePage": 41,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "house",
+          "zh": "房子",
+          "phonetic": "/haʊs/",
+          "sourcePage": 43,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "show",
+          "zh": "（电视或广播）节目",
+          "phonetic": "/ʃəʊ/",
+          "sourcePage": 43,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "phone",
+          "zh": "电话；电话机",
+          "phonetic": "/fəʊn/",
+          "sourcePage": 43,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "then",
+          "zh": "那么；因此；既然如此",
+          "phonetic": "/ðen/",
+          "sourcePage": 43,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "rest",
+          "zh": "休息；放松",
+          "phonetic": "/rest/",
+          "sourcePage": 43,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "take care of",
+          "zh": "爱护；照顾",
+          "phonetic": "",
+          "sourcePage": 44,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "check",
+          "zh": "查看；查明",
+          "phonetic": "/tʃek/",
+          "sourcePage": 44,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "less",
+          "zh": "（与不可数名词连用）较少的，更少的",
+          "phonetic": "/les/",
+          "sourcePage": 44,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "brush",
+          "zh": "（用刷子）刷净，刷亮，刷平顺",
+          "phonetic": "/brʌʃ/",
+          "sourcePage": 44,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "tooth",
+          "zh": "（复数teeth/tiːθ/）牙；齿",
+          "phonetic": "/tuːθ/",
+          "sourcePage": 44,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "twice",
+          "zh": "两次；两遍",
+          "phonetic": "/twaɪs/",
+          "sourcePage": 44,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "hour",
+          "zh": "小时",
+          "phonetic": "/ˈaʊə(r)/",
+          "sourcePage": 45,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "free",
+          "zh": "没有安排活动的；空闲的",
+          "phonetic": "/friː/",
+          "sourcePage": 45,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Food we eat",
+      "words": [
+        {
+          "en": "hungry",
+          "zh": "感到饿的",
+          "phonetic": "/ˈhʌŋɡri/",
+          "sourcePage": 52,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "beef",
+          "zh": "牛肉",
+          "phonetic": "/biːf/",
+          "sourcePage": 52,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "ice cream",
+          "zh": "（一份）冰激凌",
+          "phonetic": "/ˌaɪs ˈkriːm/",
+          "sourcePage": 52,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "little",
+          "zh": "少许；一点",
+          "phonetic": "/ˈlɪtl/",
+          "sourcePage": 52,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "dumpling",
+          "zh": "饺子；汤圆",
+          "phonetic": "/ˈdʌmplɪŋ/",
+          "sourcePage": 53,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "tea",
+          "zh": "茶叶；茶；茶水",
+          "phonetic": "/tiː/",
+          "sourcePage": 53,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "hamburger",
+          "zh": "汉堡包；汉堡牛肉饼",
+          "phonetic": "/ˈhæmbɜːɡə(r)/",
+          "sourcePage": 53,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "Mrs",
+          "zh": "（用于女子的姓氏或姓名前）太太，夫人",
+          "phonetic": "/ˈmɪsɪz/",
+          "sourcePage": 55,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "coconut",
+          "zh": "椰子",
+          "phonetic": "/ˈkəʊkənʌt/",
+          "sourcePage": 55,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "interesting",
+          "zh": "有趣的；有吸引力的",
+          "phonetic": "/ˈɪntrəstɪŋ/",
+          "sourcePage": 55,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "seed",
+          "zh": "种子；籽",
+          "phonetic": "/siːd/",
+          "sourcePage": 56,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "pull",
+          "zh": "拔出；抽出",
+          "phonetic": "/pʊl/",
+          "sourcePage": 56,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "stem",
+          "zh": "（花草的）茎；（花或叶的）梗，柄",
+          "phonetic": "/stem/",
+          "sourcePage": 56,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "root",
+          "zh": "根；根茎",
+          "phonetic": "/ruːt/",
+          "sourcePage": 56,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "lotus",
+          "zh": "莲属植物",
+          "phonetic": "/ˈləʊtəs/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "lake",
+          "zh": "湖；湖泊",
+          "phonetic": "/leɪk/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "world",
+          "zh": "世界；地球；天下",
+          "phonetic": "/wɜːld/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "round",
+          "zh": "圆形的；环形的；球形的",
+          "phonetic": "/raʊnd/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "different",
+          "zh": "不同的；有区别的；有差异的",
+          "phonetic": "/ˈdɪfrənt/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "way",
+          "zh": "方法；手段；途径；方式",
+          "phonetic": "/weɪ/",
+          "sourcePage": 57,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Nature and us",
+      "words": [
+        {
+          "en": "river",
+          "zh": "河；江",
+          "phonetic": "/ˈrɪvə(r)/",
+          "sourcePage": 64,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "nature",
+          "zh": "自然界；大自然",
+          "phonetic": "/ˈneɪtʃə(r)/",
+          "sourcePage": 64,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "waterfall",
+          "zh": "瀑布",
+          "phonetic": "/ˈwɔːtəfɔːl/",
+          "sourcePage": 64,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "forest",
+          "zh": "森林；林区",
+          "phonetic": "/ˈfɒrɪst/",
+          "sourcePage": 64,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "famous",
+          "zh": "著名的；出名的",
+          "phonetic": "/ˈfeɪməs/",
+          "sourcePage": 64,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "mountain",
+          "zh": "高山；山岳",
+          "phonetic": "/ˈmaʊntən/",
+          "sourcePage": 64,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "wind",
+          "zh": "风；气流",
+          "phonetic": "/wɪnd/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "trip",
+          "zh": "（尤指短程往返的）旅行，旅游，出行",
+          "phonetic": "/trɪp/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "dangerous",
+          "zh": "有危险的；不安全的",
+          "phonetic": "/ˈdeɪndʒərəs/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "heavy",
+          "zh": "程度大的；严重的",
+          "phonetic": "/ˈhevi/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "hotel",
+          "zh": "旅馆；旅社",
+          "phonetic": "/həʊˈtel/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "close",
+          "zh": "关；关闭；闭上",
+          "phonetic": "/kləʊz/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "umbrella",
+          "zh": "伞；雨伞",
+          "phonetic": "/ʌmˈbrelə/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "raincoat",
+          "zh": "雨衣",
+          "phonetic": "/ˈreɪnkəʊt/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "worry",
+          "zh": "担心；担忧；发愁",
+          "phonetic": "/ˈwʌri/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "fine",
+          "zh": "晴朗的",
+          "phonetic": "/faɪn/",
+          "sourcePage": 67,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "fog",
+          "zh": "雾",
+          "phonetic": "/fɒɡ/",
+          "sourcePage": 68,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "flood",
+          "zh": "洪水；水灾",
+          "phonetic": "/flʌd/",
+          "sourcePage": 68,
+          "core": true,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "fire",
+          "zh": "火；火灾",
+          "phonetic": "/ˈfaɪə(r)/",
+          "sourcePage": 68,
+          "core": true,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "know",
+          "zh": "知道；了解",
+          "phonetic": "/nəʊ/",
+          "sourcePage": 69,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        },
+        {
+          "en": "before",
+          "zh": "在……之前",
+          "phonetic": "/bɪˈfɔː(r)/",
+          "sourcePage": 69,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "go hiking",
+          "zh": "徒步旅行",
+          "phonetic": "/ˈhaɪkɪŋ/",
+          "sourcePage": 69,
+          "core": false,
+          "starred": false,
+          "trainable": true
+        },
+        {
+          "en": "bring",
+          "zh": "带……到某处；带来；取来",
+          "phonetic": "/brɪŋ/",
+          "sourcePage": 69,
+          "core": false,
+          "starred": true,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

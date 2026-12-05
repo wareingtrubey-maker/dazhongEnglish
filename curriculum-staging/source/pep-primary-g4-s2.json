@@ -1,0 +1,885 @@
+{
+  "id": "pep-primary-g4-s2",
+  "name": "四下 · 经典版",
+  "stage": "primary",
+  "grade": 4,
+  "term": 2,
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "My school",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "classic-glossary-v1",
+  "source": "人教PEP经典版课本 Appendix 1（第70–71页）",
+  "notice": "依据课本单元词汇表整理，收录全部词条。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 My school",
+      "words": [
+        {
+          "en": "first floor",
+          "zh": "一楼",
+          "phonetic": "",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "second floor",
+          "zh": "二楼",
+          "phonetic": "",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "teachers' office",
+          "zh": "教师办公室",
+          "phonetic": "",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "library",
+          "zh": "图书馆",
+          "phonetic": "/ˈlaɪbrəri/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "playground",
+          "zh": "操场",
+          "phonetic": "/ˈpleɪgraʊnd/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "computer room",
+          "zh": "计算机房",
+          "phonetic": "",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "art room",
+          "zh": "美术教室",
+          "phonetic": "",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "music room",
+          "zh": "音乐教室",
+          "phonetic": "",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "next to",
+          "zh": "紧邻；在⋯⋯近旁",
+          "phonetic": "/ˈnekst tu; ˈnekst tə/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "homework",
+          "zh": "作业",
+          "phonetic": "/ˈhəʊmwɜːk/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "class",
+          "zh": "班；班级",
+          "phonetic": "/klɑːs/",
+          "sourcePage": 7,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "forty",
+          "zh": "四十",
+          "phonetic": "/ˈfɔːti/",
+          "sourcePage": 7,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "way",
+          "zh": "方向",
+          "phonetic": "/weɪ/",
+          "sourcePage": 7,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 What time is it?",
+      "words": [
+        {
+          "en": "breakfast",
+          "zh": "早餐；早饭",
+          "phonetic": "/ˈbrekfəst/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "English class",
+          "zh": "英语课",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "lunch",
+          "zh": "午餐；午饭",
+          "phonetic": "/lʌntʃ/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "music class",
+          "zh": "音乐课",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "PE class",
+          "zh": "体育课",
+          "phonetic": "",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "dinner",
+          "zh": "（中午或晚上吃的）正餐",
+          "phonetic": "/ˈdɪnə(r)/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "get up",
+          "zh": "起床",
+          "phonetic": "/ˈget ʌp/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "go to school",
+          "zh": "去上学",
+          "phonetic": "",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "go home",
+          "zh": "回家",
+          "phonetic": "",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "go to bed",
+          "zh": "上床睡觉",
+          "phonetic": "",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "over",
+          "zh": "结束",
+          "phonetic": "/ˈəʊvə(r)/",
+          "sourcePage": 14,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "now",
+          "zh": "现在；目前",
+          "phonetic": "/naʊ/",
+          "sourcePage": 14,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "o'clock",
+          "zh": "（表示整点）⋯⋯点钟",
+          "phonetic": "/əˈklɒk/",
+          "sourcePage": 14,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "kid",
+          "zh": "小孩",
+          "phonetic": "/kɪd/",
+          "sourcePage": 14,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "thirty",
+          "zh": "三十",
+          "phonetic": "/ˈθɜːti/",
+          "sourcePage": 17,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "hurry up",
+          "zh": "快点",
+          "phonetic": "",
+          "sourcePage": 17,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "come on",
+          "zh": "快；加油",
+          "phonetic": "",
+          "sourcePage": 19,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "just a minute",
+          "zh": "稍等一会儿",
+          "phonetic": "",
+          "sourcePage": 19,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Weather",
+      "words": [
+        {
+          "en": "cold",
+          "zh": "寒冷的；冷的",
+          "phonetic": "/kəʊld/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "cool",
+          "zh": "凉的；凉爽的",
+          "phonetic": "/kuːl/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "warm",
+          "zh": "温暖的；暖和的",
+          "phonetic": "/wɔːm/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "hot",
+          "zh": "热的；烫的",
+          "phonetic": "/hɒt/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "sunny",
+          "zh": "阳光充足的",
+          "phonetic": "/ˈsʌni/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "windy",
+          "zh": "多风的；风大的",
+          "phonetic": "/ˈwɪndi/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "cloudy",
+          "zh": "阴天的；多云的",
+          "phonetic": "/ˈklaʊdi/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "snowy",
+          "zh": "下雪（多）的",
+          "phonetic": "/ˈsnəʊi/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "rainy",
+          "zh": "阴雨的；多雨的",
+          "phonetic": "/ˈreɪni/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "outside",
+          "zh": "在户外",
+          "phonetic": "/ˌaʊtˈsaɪd/",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "be careful",
+          "zh": "小心",
+          "phonetic": "",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "weather",
+          "zh": "天气",
+          "phonetic": "/ˈweðə(r)/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "New York",
+          "zh": "纽约",
+          "phonetic": "",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "how about ...",
+          "zh": "⋯⋯怎么样？⋯⋯情况如何？",
+          "phonetic": "",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "degree",
+          "zh": "度；度数",
+          "phonetic": "/dɪˈgriː/",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "world",
+          "zh": "世界",
+          "phonetic": "/wɜːld/",
+          "sourcePage": 28,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "London",
+          "zh": "伦敦",
+          "phonetic": "/ˈlʌndən/",
+          "sourcePage": 28,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "Moscow",
+          "zh": "莫斯科",
+          "phonetic": "/ˈmɒskəʊ/",
+          "sourcePage": 28,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "Singapore",
+          "zh": "新加坡（市）",
+          "phonetic": "/ˌsɪŋəˈpɔː(r)/",
+          "sourcePage": 28,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "Sydney",
+          "zh": "悉尼",
+          "phonetic": "/ˈsɪdni/",
+          "sourcePage": 28,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fly",
+          "zh": "放（风筝等）",
+          "phonetic": "/flaɪ/",
+          "sourcePage": 29,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "love",
+          "zh": "（写信结尾的热情问候语）爱你的",
+          "phonetic": "/lʌv/",
+          "sourcePage": 29,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 At the farm",
+      "words": [
+        {
+          "en": "tomato",
+          "zh": "西红柿",
+          "phonetic": "/təˈmɑːtəʊ/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "potato",
+          "zh": "马铃薯；土豆",
+          "phonetic": "/pəˈteɪtəʊ/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "green beans",
+          "zh": "豆角；四季豆",
+          "phonetic": "",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "carrot",
+          "zh": "胡萝卜",
+          "phonetic": "/ˈkærət/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "horse",
+          "zh": "马",
+          "phonetic": "/hɔːs/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cow",
+          "zh": "母牛；奶牛",
+          "phonetic": "/kaʊ/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sheep",
+          "zh": "羊；绵羊",
+          "phonetic": "/ʃiːp/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "hen",
+          "zh": "母鸡",
+          "phonetic": "/hen/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "these",
+          "zh": "（this的复数形式）这些",
+          "phonetic": "/ðiːz/",
+          "sourcePage": 38,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "yum",
+          "zh": "（表示味道或气味非常好）",
+          "phonetic": "/jʌm/",
+          "sourcePage": 38,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "animal",
+          "zh": "兽；动物",
+          "phonetic": "/ˈænɪml/",
+          "sourcePage": 41,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "those",
+          "zh": "（that的复数形式）那些",
+          "phonetic": "/ðəʊz/",
+          "sourcePage": 41,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "garden",
+          "zh": "花园；菜园",
+          "phonetic": "/ˈgɑːdn/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "farm",
+          "zh": "农场",
+          "phonetic": "/fɑːm/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "goat",
+          "zh": "山羊",
+          "phonetic": "/gəʊt/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "eat",
+          "zh": "吃",
+          "phonetic": "/iːt/",
+          "sourcePage": 43,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 My clothes",
+      "words": [
+        {
+          "en": "clothes",
+          "zh": "衣服；服装",
+          "phonetic": "/kləʊðz/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "pants",
+          "zh": "裤子",
+          "phonetic": "/pænts/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "hat",
+          "zh": "（常指带檐的）帽子",
+          "phonetic": "/hæt/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙",
+          "phonetic": "/dres/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "skirt",
+          "zh": "女裙",
+          "phonetic": "/skɜːt/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "coat",
+          "zh": "外衣；大衣",
+          "phonetic": "/kəʊt/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣",
+          "phonetic": "/ˈswetə(r)/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sock",
+          "zh": "短袜",
+          "phonetic": "/sɒk/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "shorts",
+          "zh": "短裤",
+          "phonetic": "/ʃɔːts/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "jacket",
+          "zh": "夹克衫",
+          "phonetic": "/ˈdʒækɪt/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "shirt",
+          "zh": "（尤指男士）衬衫",
+          "phonetic": "/ʃɜːt/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "yours",
+          "zh": "你的；你们的",
+          "phonetic": "/jɔːz/",
+          "sourcePage": 48,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "whose",
+          "zh": "谁的",
+          "phonetic": "/huːz/",
+          "sourcePage": 51,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "mine",
+          "zh": "我的",
+          "phonetic": "/maɪn/",
+          "sourcePage": 51,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "pack",
+          "zh": "收拾（行李）",
+          "phonetic": "/pæk/",
+          "sourcePage": 53,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "wait",
+          "zh": "等待",
+          "phonetic": "/weɪt/",
+          "sourcePage": 53,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Shopping",
+      "words": [
+        {
+          "en": "glove",
+          "zh": "（分手指的）手套",
+          "phonetic": "/glʌv/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "scarf",
+          "zh": "围巾；披巾",
+          "phonetic": "/skɑːf/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "umbrella",
+          "zh": "伞；雨伞",
+          "phonetic": "/ʌmˈbrelə/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sunglasses",
+          "zh": "太阳镜",
+          "phonetic": "/ˈsʌnglɑːsɪz/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "pretty",
+          "zh": "美观的；精致的",
+          "phonetic": "/ˈprɪti/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "expensive",
+          "zh": "昂贵的；花钱多的",
+          "phonetic": "/ɪkˈspensɪv/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cheap",
+          "zh": "花钱少的；便宜的",
+          "phonetic": "/tʃiːp/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "nice",
+          "zh": "好的",
+          "phonetic": "/naɪs/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "try on",
+          "zh": "试穿",
+          "phonetic": "",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "size",
+          "zh": "尺码；号",
+          "phonetic": "/saɪz/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "of course",
+          "zh": "当然",
+          "phonetic": "/əv ˈkɔːs/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "too",
+          "zh": "太；过于",
+          "phonetic": "/tuː/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "just",
+          "zh": "正好；恰好",
+          "phonetic": "/dʒʌst/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "how much",
+          "zh": "多少钱",
+          "phonetic": "",
+          "sourcePage": 61,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "eighty",
+          "zh": "八十",
+          "phonetic": "/ˈeɪti/",
+          "sourcePage": 61,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "dollar",
+          "zh": "元（美国、加拿大等国的货币单位）",
+          "phonetic": "/ˈdɒlə(r)/",
+          "sourcePage": 61,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sale",
+          "zh": "特价销售；大减价",
+          "phonetic": "/seɪl/",
+          "sourcePage": 63,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "more",
+          "zh": "更多的",
+          "phonetic": "/mɔː(r)/",
+          "sourcePage": 63,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "us",
+          "zh": "我们",
+          "phonetic": "/əs; ʌs/",
+          "sourcePage": 63,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "id": "pep-primary-g3-s2",
+  "name": "三下 · 经典版",
+  "stage": "primary",
+  "grade": 3,
+  "term": 2,
+  "edition": "人教PEP（三年级起点）· 经典版",
+  "editionFamily": "Welcome back to school!",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "classic-glossary-v1",
+  "source": "人教PEP经典版课本 Appendix 1（第70–71页）",
+  "notice": "依据课本单元词汇表整理，收录全部词条。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Welcome back to school!",
+      "words": [
+        {
+          "en": "UK",
+          "zh": "英国",
+          "phonetic": "",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "Canada",
+          "zh": "加拿大",
+          "phonetic": "/ˈkænədə/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "USA",
+          "zh": "美国",
+          "phonetic": "",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "China",
+          "zh": "中国",
+          "phonetic": "/ˈtʃaɪnə/",
+          "sourcePage": 5,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "she",
+          "zh": "她",
+          "phonetic": "/ʃiː/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "student",
+          "zh": "学生",
+          "phonetic": "/ˈstjuːdnt/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "pupil",
+          "zh": "学生；（尤指）小学生",
+          "phonetic": "/ˈpjuːpl/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "he",
+          "zh": "他",
+          "phonetic": "/hiː/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "teacher",
+          "zh": "教师",
+          "phonetic": "/ˈtiːtʃə(r)/",
+          "sourcePage": 8,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "boy",
+          "zh": "男孩",
+          "phonetic": "/bɔɪ/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "and",
+          "zh": "和；与",
+          "phonetic": "/ənd/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "girl",
+          "zh": "女孩",
+          "phonetic": "/gɜːl/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "new",
+          "zh": "新的",
+          "phonetic": "/njuː/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "friend",
+          "zh": "朋友",
+          "phonetic": "/frend/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "today",
+          "zh": "今天",
+          "phonetic": "/təˈdeɪ/",
+          "sourcePage": 4,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My family",
+      "words": [
+        {
+          "en": "father",
+          "zh": "父亲；爸爸",
+          "phonetic": "/ˈfɑːðə(r)/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "dad",
+          "zh": "（口语）爸爸；爹爹",
+          "phonetic": "/dæd/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "man",
+          "zh": "男人",
+          "phonetic": "/mæn/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "woman",
+          "zh": "女人",
+          "phonetic": "/ˈwʊmən/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "mother",
+          "zh": "母亲；妈妈",
+          "phonetic": "/ˈmʌðə(r)/",
+          "sourcePage": 15,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "sister",
+          "zh": "姐；妹",
+          "phonetic": "/ˈsɪstə(r)/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "brother",
+          "zh": "兄；弟",
+          "phonetic": "/ˈbrʌðə(r)/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "grandmother",
+          "zh": "（外）祖母",
+          "phonetic": "/ˈgrænmʌðə(r)/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "grandma",
+          "zh": "（口语）（外）祖母",
+          "phonetic": "/ˈgrænmɑː/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "grandfather",
+          "zh": "（外）祖父",
+          "phonetic": "/ˈgrænfɑːðə(r)/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "grandpa",
+          "zh": "（口语）（外）祖父",
+          "phonetic": "/ˈgrænpɑː/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "family",
+          "zh": "家；家庭",
+          "phonetic": "/ˈfæməli/",
+          "sourcePage": 18,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 At the zoo",
+      "words": [
+        {
+          "en": "thin",
+          "zh": "瘦的",
+          "phonetic": "/θɪn/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "fat",
+          "zh": "胖的；肥的",
+          "phonetic": "/fæt/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "tall",
+          "zh": "高的",
+          "phonetic": "/tɔːl/",
+          "sourcePage": 25,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "short",
+          "zh": "矮的；短的",
+          "phonetic": "/ʃɔːt/",
+          "sourcePage": 25,
+          "sourcePages": [
+            25,
+            28
+          ],
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "long",
+          "zh": "长的",
+          "phonetic": "/lɒŋ/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "small",
+          "zh": "小的",
+          "phonetic": "/smɔːl/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "big",
+          "zh": "大的",
+          "phonetic": "/bɪg/",
+          "sourcePage": 28,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "giraffe",
+          "zh": "长颈鹿",
+          "phonetic": "/dʒəˈrɑːf/",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "so",
+          "zh": "这么；那么",
+          "phonetic": "/səʊ/",
+          "sourcePage": 24,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "children",
+          "zh": "（child的复数）儿童",
+          "phonetic": "/ˈtʃɪldrən/",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        },
+        {
+          "en": "tail",
+          "zh": "尾巴",
+          "phonetic": "/teɪl/",
+          "sourcePage": 27,
+          "glossaryPage": 70,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Where is my car?",
+      "words": [
+        {
+          "en": "on",
+          "zh": "在⋯⋯上",
+          "phonetic": "/ɒn/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "in",
+          "zh": "在⋯⋯里",
+          "phonetic": "/ɪn/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "under",
+          "zh": "在⋯⋯下面",
+          "phonetic": "/ˈʌndə(r)/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "chair",
+          "zh": "椅子",
+          "phonetic": "/tʃeə(r)/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "desk",
+          "zh": "书桌",
+          "phonetic": "/desk/",
+          "sourcePage": 39,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "cap",
+          "zh": "帽子",
+          "phonetic": "/kæp/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "ball",
+          "zh": "球",
+          "phonetic": "/bɔːl/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "car",
+          "zh": "小汽车",
+          "phonetic": "/kɑː(r)/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "boat",
+          "zh": "小船",
+          "phonetic": "/bəʊt/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "map",
+          "zh": "地图",
+          "phonetic": "/mæp/",
+          "sourcePage": 42,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "toy",
+          "zh": "玩具",
+          "phonetic": "/tɔɪ/",
+          "sourcePage": 41,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "box",
+          "zh": "盒；箱",
+          "phonetic": "/bɒks/",
+          "sourcePage": 41,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Do you like pears?",
+      "words": [
+        {
+          "en": "pear",
+          "zh": "梨",
+          "phonetic": "/peə(r)/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "apple",
+          "zh": "苹果",
+          "phonetic": "/ˈæpl/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "橙子",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉",
+          "phonetic": "/bəˈnɑːnə/",
+          "sourcePage": 49,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "watermelon",
+          "zh": "西瓜",
+          "phonetic": "/ˈwɔːtəmelən/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "strawberry",
+          "zh": "草莓",
+          "phonetic": "/ˈstrɔːbəri/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "grape",
+          "zh": "葡萄",
+          "phonetic": "/greɪp/",
+          "sourcePage": 52,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "buy",
+          "zh": "买",
+          "phonetic": "/baɪ/",
+          "sourcePage": 48,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fruit",
+          "zh": "水果",
+          "phonetic": "/fruːt/",
+          "sourcePage": 48,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 How many?",
+      "words": [
+        {
+          "en": "eleven",
+          "zh": "十一",
+          "phonetic": "/ɪˈlevn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "twelve",
+          "zh": "十二",
+          "phonetic": "/twelv/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "thirteen",
+          "zh": "十三",
+          "phonetic": "/ˌθɜːˈtiːn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fourteen",
+          "zh": "十四",
+          "phonetic": "/ˌfɔːˈtiːn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "fifteen",
+          "zh": "十五",
+          "phonetic": "/ˌfɪfˈtiːn/",
+          "sourcePage": 59,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "sixteen",
+          "zh": "十六",
+          "phonetic": "/ˌsɪksˈtiːn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "seventeen",
+          "zh": "十七",
+          "phonetic": "/ˌsevnˈtiːn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "eighteen",
+          "zh": "十八",
+          "phonetic": "/ˌeɪˈtiːn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "nineteen",
+          "zh": "十九",
+          "phonetic": "/ˌnaɪnˈtiːn/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "twenty",
+          "zh": "二十",
+          "phonetic": "/ˈtwenti/",
+          "sourcePage": 62,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "kite",
+          "zh": "风筝",
+          "phonetic": "/kaɪt/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        },
+        {
+          "en": "beautiful",
+          "zh": "美丽的",
+          "phonetic": "/ˈbjuːtɪfl/",
+          "sourcePage": 58,
+          "glossaryPage": 71,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

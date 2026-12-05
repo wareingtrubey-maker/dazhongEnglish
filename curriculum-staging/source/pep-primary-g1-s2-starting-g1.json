@@ -1,0 +1,413 @@
+{
+  "id": "pep-primary-g1-s2-starting-g1",
+  "name": "一下 · 新起点",
+  "stage": "primary",
+  "grade": 1,
+  "term": 2,
+  "edition": "人教版英语（一年级起点）· 新起点",
+  "editionFamily": "Classroom",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "starting-g1-glossary-v1",
+  "source": "人教版英语（一年级起点）附录二《单元词汇表》第 58–59 页",
+  "notice": "按人教版一年级起点课本的单元词汇表整理。具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Classroom",
+      "words": [
+        {
+          "en": "chair",
+          "zh": "椅子",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "desk",
+          "zh": "书桌，写字台",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "blackboard",
+          "zh": "黑板",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "on",
+          "zh": "在……上",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "under",
+          "zh": "在……下面；在……下方",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "in",
+          "zh": "在……里面",
+          "phonetic": "",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "where",
+          "zh": "在哪里",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "the",
+          "zh": "放在名词前，特指人、事或物",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Room",
+      "words": [
+        {
+          "en": "light",
+          "zh": "灯",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bed",
+          "zh": "床",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "door",
+          "zh": "门；出入口",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "box",
+          "zh": "箱子；盒子",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "near",
+          "zh": "靠近，接近",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "behind",
+          "zh": "在……背后",
+          "phonetic": "",
+          "sourcePage": 12,
+          "core": true,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Toys",
+      "words": [
+        {
+          "en": "plane",
+          "zh": "飞机",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ball",
+          "zh": "球",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "doll",
+          "zh": "玩偶，玩具娃娃",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "train",
+          "zh": "列车，火车",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "car",
+          "zh": "小汽车，轿车",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bear",
+          "zh": "玩具熊；熊",
+          "phonetic": "",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "can",
+          "zh": "可以；能够",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sure",
+          "zh": "当然",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sorry",
+          "zh": "对不起，抱歉",
+          "phonetic": "",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Food",
+      "words": [
+        {
+          "en": "rice",
+          "zh": "米饭；米",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "noodles",
+          "zh": "面条",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "vegetable",
+          "zh": "蔬菜",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fish",
+          "zh": "鱼肉；鱼",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "chicken",
+          "zh": "鸡肉；鸡",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "egg",
+          "zh": "鸡蛋",
+          "phonetic": "",
+          "sourcePage": 30,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hungry",
+          "zh": "饥饿的",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "want",
+          "zh": "要；想要",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "and",
+          "zh": "和",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 Drink",
+      "words": [
+        {
+          "en": "juice",
+          "zh": "果汁；蔬菜汁",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tea",
+          "zh": "茶；茶叶",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "milk",
+          "zh": "奶；牛奶",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "water",
+          "zh": "水",
+          "phonetic": "",
+          "sourcePage": 38,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "thirsty",
+          "zh": "口渴的",
+          "phonetic": "",
+          "sourcePage": 39,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "thanks",
+          "zh": "感谢",
+          "phonetic": "",
+          "sourcePage": 39,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Clothes",
+      "words": [
+        {
+          "en": "shirt",
+          "zh": "衬衫",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "T-shirt",
+          "zh": "T恤衫；短袖圆领汗衫",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙；套裙",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "socks",
+          "zh": "短袜",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "shorts",
+          "zh": "短裤",
+          "phonetic": "",
+          "sourcePage": 46,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "your",
+          "zh": "你的；你们的",
+          "phonetic": "",
+          "sourcePage": 47,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

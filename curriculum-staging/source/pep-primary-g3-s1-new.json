@@ -1,0 +1,917 @@
+{
+  "id": "pep-primary-g3-s1-new",
+  "name": "三上 · 新版",
+  "grade": 3,
+  "term": 1,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 新版扫描本",
+  "editionFamily": "Making friends",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "making-friends-glossary-v1",
+  "source": "课本目录及 Appendix 3 《单元词汇表》pp.83–85",
+  "notice": "单元词表采用已核对的扫描版本；该版 Unit 3 题名与人教社配套目录不同。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Making friends",
+      "words": [
+        {
+          "en": "name",
+          "zh": "名字",
+          "phonetic": "/neɪm/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "nice",
+          "zh": "令人愉快的；友好的",
+          "phonetic": "/naɪs/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "ear",
+          "zh": "耳朵",
+          "phonetic": "/ɪə(r)/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hand",
+          "zh": "手",
+          "phonetic": "/hænd/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eye",
+          "zh": "眼睛",
+          "phonetic": "/aɪ/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴",
+          "phonetic": "/maʊθ/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "arm",
+          "zh": "胳膊",
+          "phonetic": "/ɑːm/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "can",
+          "zh": "可以",
+          "phonetic": "/kən, kæn/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "share",
+          "zh": "分享",
+          "phonetic": "/ʃeə(r)/",
+          "sourcePage": 7,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "smile",
+          "zh": "微笑；笑",
+          "phonetic": "/smaɪl/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "listen",
+          "zh": "听；倾听",
+          "phonetic": "/ˈlɪsn/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "help",
+          "zh": "帮助",
+          "phonetic": "/help/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "say",
+          "zh": "说；讲",
+          "phonetic": "/seɪ/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "friend",
+          "zh": "朋友",
+          "phonetic": "/frend/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "good",
+          "zh": "好的",
+          "phonetic": "/ɡʊd/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Different families",
+      "words": [
+        {
+          "en": "mum",
+          "zh": "（口语）妈妈",
+          "phonetic": "/mʌm/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "dad",
+          "zh": "（口语）爸爸；爹爹",
+          "phonetic": "/dæd/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandma",
+          "zh": "奶奶；姥姥",
+          "phonetic": "/ˈɡrænmɑː/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandpa",
+          "zh": "爷爷；姥爷",
+          "phonetic": "/ˈɡrænpɑː/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandfather",
+          "zh": "（外）祖父；爷爷；姥爷；外公",
+          "phonetic": "/ˈɡrænfɑːðə(r)/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grandmother",
+          "zh": "（外）祖母；奶奶；姥姥；外婆",
+          "phonetic": "/ˈɡrænmʌðə(r)/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "mother",
+          "zh": "母亲；妈妈",
+          "phonetic": "/ˈmʌðə(r)/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "father",
+          "zh": "父亲；爸爸",
+          "phonetic": "/ˈfɑːðə(r)/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "me",
+          "zh": "我",
+          "phonetic": "/miː/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sister",
+          "zh": "姐；妹",
+          "phonetic": "/ˈsɪstə(r)/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "family",
+          "zh": "家；家庭",
+          "phonetic": "/ˈfæməli/",
+          "sourcePage": 17,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "have",
+          "zh": "有",
+          "phonetic": "/hæv/",
+          "sourcePage": 19,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "big",
+          "zh": "大的",
+          "phonetic": "/bɪɡ/",
+          "sourcePage": 19,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cousin",
+          "zh": "堂（表）兄弟；堂（表）姐妹",
+          "phonetic": "/ˈkʌzn/",
+          "sourcePage": 19,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "brother",
+          "zh": "哥；弟",
+          "phonetic": "/ˈbrʌðə(r)/",
+          "sourcePage": 19,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "baby",
+          "zh": "婴儿",
+          "phonetic": "/ˈbeɪbi/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "uncle",
+          "zh": "伯父；叔父；舅父；姑父；姨父",
+          "phonetic": "/ˈʌŋkl/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "aunt",
+          "zh": "伯母；婶母；舅母；姑母；姨母",
+          "phonetic": "/ɑːnt/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "small",
+          "zh": "小的",
+          "phonetic": "/smɔːl/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Our animal friends",
+      "words": [
+        {
+          "en": "like",
+          "zh": "喜欢",
+          "phonetic": "/laɪk/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "dog",
+          "zh": "狗",
+          "phonetic": "/dɒɡ/",
+          "sourcePage": 28,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "pet",
+          "zh": "宠物",
+          "phonetic": "/pet/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cat",
+          "zh": "猫",
+          "phonetic": "/kæt/",
+          "sourcePage": 28,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fish",
+          "zh": "鱼；鱼肉",
+          "phonetic": "/fɪʃ/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bird",
+          "zh": "鸟",
+          "phonetic": "/bɜːd/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔",
+          "phonetic": "/ˈræbɪt/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "go",
+          "zh": "去；走",
+          "phonetic": "/ɡəʊ/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "zoo",
+          "zh": "动物园",
+          "phonetic": "/zuː/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fox",
+          "zh": "狐狸",
+          "phonetic": "/fɒks/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "Miss",
+          "zh": "（学生对女教师的称呼）老师；女士",
+          "phonetic": "/mɪs/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "panda",
+          "zh": "大熊猫",
+          "phonetic": "/ˈpændə/",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "red panda",
+          "zh": "小熊猫",
+          "phonetic": "",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cute",
+          "zh": "可爱的",
+          "phonetic": "/kjuːt/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "monkey",
+          "zh": "猴子",
+          "phonetic": "/ˈmʌŋki/",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tiger",
+          "zh": "老虎",
+          "phonetic": "/ˈtaɪɡə(r)/",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "elephant",
+          "zh": "大象",
+          "phonetic": "/ˈelɪfənt/",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "lion",
+          "zh": "狮；狮子",
+          "phonetic": "/ˈlaɪən/",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "animal",
+          "zh": "动物",
+          "phonetic": "/ˈænɪml/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "giraffe",
+          "zh": "长颈鹿",
+          "phonetic": "/dʒəˈrɑːf/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "tall",
+          "zh": "高的",
+          "phonetic": "/tɔːl/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fast",
+          "zh": "快的",
+          "phonetic": "/fɑːst/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Plants around us",
+      "words": [
+        {
+          "en": "apple",
+          "zh": "苹果",
+          "phonetic": "/ˈæpl/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉",
+          "phonetic": "/bəˈnɑːnə/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "farm",
+          "zh": "农场",
+          "phonetic": "/fɑːm/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "air",
+          "zh": "空气",
+          "phonetic": "/eə(r)/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "橙子；柑橘",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grape",
+          "zh": "葡萄",
+          "phonetic": "/ɡreɪp/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "school",
+          "zh": "学校",
+          "phonetic": "/skuːl/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "garden",
+          "zh": "花园",
+          "phonetic": "/ˈɡɑːdn/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "need",
+          "zh": "需要",
+          "phonetic": "/niːd/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "water",
+          "zh": "给……浇水；水",
+          "phonetic": "/ˈwɔːtə(r)/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "flower",
+          "zh": "花；花朵",
+          "phonetic": "/ˈflaʊə(r)/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "grass",
+          "zh": "草；草地",
+          "phonetic": "/ɡrɑːs/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "plant",
+          "zh": "种植；植物",
+          "phonetic": "/plɑːnt/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "new",
+          "zh": "新的",
+          "phonetic": "/njuː/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "tree",
+          "zh": "树",
+          "phonetic": "/triː/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sun",
+          "zh": "阳光；太阳",
+          "phonetic": "/sʌn/",
+          "sourcePage": 44,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "give",
+          "zh": "给",
+          "phonetic": "/ɡɪv/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "us",
+          "zh": "我们",
+          "phonetic": "/ʌs/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "them",
+          "zh": "它们；他们；她们",
+          "phonetic": "/ðəm, ðem/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 The colourful world",
+      "words": [
+        {
+          "en": "colour",
+          "zh": "颜色",
+          "phonetic": "/ˈkʌlə(r)/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "orange",
+          "zh": "橙红色；橙红色的",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "green",
+          "zh": "绿色；绿色的",
+          "phonetic": "/ɡriːn/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "red",
+          "zh": "红色；红色的",
+          "phonetic": "/red/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色；蓝色的",
+          "phonetic": "/bluː/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "make",
+          "zh": "使出现；做",
+          "phonetic": "/meɪk/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "purple",
+          "zh": "紫色；紫色的",
+          "phonetic": "/ˈpɜːpl/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "brown",
+          "zh": "棕色；棕色的",
+          "phonetic": "/braʊn/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bear",
+          "zh": "熊",
+          "phonetic": "/beə(r)/",
+          "sourcePage": 53,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色；黄色的",
+          "phonetic": "/ˈjeləʊ/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "duck",
+          "zh": "鸭",
+          "phonetic": "/dʌk/",
+          "sourcePage": 53,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sea",
+          "zh": "海；海洋",
+          "phonetic": "/siː/",
+          "sourcePage": 53,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "some",
+          "zh": "一些",
+          "phonetic": "/səm, sʌm/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "pink",
+          "zh": "粉色；粉色的",
+          "phonetic": "/pɪŋk/",
+          "sourcePage": 55,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "draw",
+          "zh": "画",
+          "phonetic": "/drɔː/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "white",
+          "zh": "白色；白色的",
+          "phonetic": "/waɪt/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "black",
+          "zh": "黑色；黑色的",
+          "phonetic": "/blæk/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Useful numbers",
+      "words": [
+        {
+          "en": "old",
+          "zh": "（多少）岁；年纪；旧的",
+          "phonetic": "/əʊld/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "five",
+          "zh": "五",
+          "phonetic": "/faɪv/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "year",
+          "zh": "年纪；年",
+          "phonetic": "/jɪə(r)/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "one",
+          "zh": "一",
+          "phonetic": "/wʌn/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "two",
+          "zh": "二",
+          "phonetic": "/tuː/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "three",
+          "zh": "三",
+          "phonetic": "/θriː/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "four",
+          "zh": "四",
+          "phonetic": "/fɔː(r)/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "ten",
+          "zh": "十",
+          "phonetic": "/ten/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "six",
+          "zh": "六",
+          "phonetic": "/sɪks/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "seven",
+          "zh": "七",
+          "phonetic": "/ˈsevn/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "eight",
+          "zh": "八",
+          "phonetic": "/eɪt/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "nine",
+          "zh": "九",
+          "phonetic": "/naɪn/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "o'clock",
+          "zh": "（表示整点）……点钟",
+          "phonetic": "/əˈklɒk/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cut",
+          "zh": "切块",
+          "phonetic": "/kʌt/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "eat",
+          "zh": "吃",
+          "phonetic": "/iːt/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cake",
+          "zh": "蛋糕",
+          "phonetic": "/keɪk/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

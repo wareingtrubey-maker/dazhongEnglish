@@ -1,0 +1,222 @@
+{
+  "id": "pep-primary-g1-s2-prep-new",
+  "name": "一下 · 预备级",
+  "stage": "primary",
+  "grade": 1,
+  "term": 2,
+  "edition": "人教PEP · 预备级（新版）",
+  "editionFamily": "Nice boys and girls",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "pep-prep-glossary-v1",
+  "source": "人教版英语（PEP）预备级附录三《单元词汇表》第 51 页",
+  "notice": "按人教PEP预备级课本单元和词汇表核对。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Nice boys and girls",
+      "words": [
+        {
+          "en": "thank",
+          "zh": "谢谢",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "Mr",
+          "zh": "（用于男子的姓氏或姓名前）先生",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "sorry",
+          "zh": "歉疚；过意不去",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        },
+        {
+          "en": "Miss",
+          "zh": "（用于未婚女子的姓氏或姓名前）女士，小姐",
+          "phonetic": "",
+          "sourcePage": 4,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 Wash, brush, clean!",
+      "words": [
+        {
+          "en": "wash",
+          "zh": "洗；清洗",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "hand",
+          "zh": "手",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "face",
+          "zh": "脸；面部",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "brush",
+          "zh": "（用刷子）刷净，刷亮",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        },
+        {
+          "en": "tooth",
+          "zh": "牙齿（复数 teeth）",
+          "phonetic": "",
+          "sourcePage": 12,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Eat well",
+      "words": [
+        {
+          "en": "noodle",
+          "zh": "面条（复数 noodles）",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "tomato",
+          "zh": "西红柿",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "rice",
+          "zh": "米饭；大米",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "carrot",
+          "zh": "胡萝卜",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "apple",
+          "zh": "苹果",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉",
+          "phonetic": "",
+          "sourcePage": 20,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 My pet",
+      "words": [
+        {
+          "en": "dog",
+          "zh": "狗",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "bird",
+          "zh": "鸟",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "fish",
+          "zh": "鱼",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        },
+        {
+          "en": "cat",
+          "zh": "猫",
+          "phonetic": "",
+          "sourcePage": 28,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 We are special!",
+      "words": [
+        {
+          "en": "big",
+          "zh": "大的",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "swim",
+          "zh": "游泳",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "fly",
+          "zh": "飞；飞翔",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "small",
+          "zh": "小的",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        },
+        {
+          "en": "run",
+          "zh": "跑；奔跑",
+          "phonetic": "",
+          "sourcePage": 36,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

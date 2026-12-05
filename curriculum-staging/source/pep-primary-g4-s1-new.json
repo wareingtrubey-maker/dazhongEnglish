@@ -1,0 +1,933 @@
+{
+  "id": "pep-primary-g4-s1-new",
+  "name": "四上 · 新版",
+  "grade": 4,
+  "term": 1,
+  "stage": "primary",
+  "edition": "人教PEP（三年级起点）· 新版",
+  "editionFamily": "Helping at home",
+  "printingYear": null,
+  "grouping": "unit",
+  "meaningStatus": "textbook-checked",
+  "resourceVersion": "helping-at-home-glossary-v1",
+  "source": "课本目录及 Appendix 2 《单元词汇表》pp.80–82",
+  "notice": "单元与释义依据课本词表整理；具体印次未核验。",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1 Helping at home",
+      "words": [
+        {
+          "en": "PE",
+          "zh": "体育（课）",
+          "phonetic": "/ˌpiː ˈiː/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "job",
+          "zh": "工作；职业",
+          "phonetic": "/dʒɒb/",
+          "sourcePage": 4,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "doctor",
+          "zh": "医生",
+          "phonetic": "/ˈdɒktə(r)/",
+          "sourcePage": 4,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "farmer",
+          "zh": "农场主；农民",
+          "phonetic": "/ˈfɑːmə(r)/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "nurse",
+          "zh": "护士",
+          "phonetic": "/nɜːs/",
+          "sourcePage": 5,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "office worker",
+          "zh": "公司职员",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "factory worker",
+          "zh": "工厂工人",
+          "phonetic": "",
+          "sourcePage": 5,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "busy",
+          "zh": "忙碌的",
+          "phonetic": "/ˈbɪzi/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "tired",
+          "zh": "疲倦的",
+          "phonetic": "/ˈtaɪəd/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "chore",
+          "zh": "家庭杂务",
+          "phonetic": "/tʃɔː(r)/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cook",
+          "zh": "烹饪；煮",
+          "phonetic": "/kʊk/",
+          "sourcePage": 7,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "clean",
+          "zh": "打扫；干净的",
+          "phonetic": "/kliːn/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "room",
+          "zh": "房间",
+          "phonetic": "/ruːm/",
+          "sourcePage": 7,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "look after",
+          "zh": "照顾",
+          "phonetic": "",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sweep",
+          "zh": "扫",
+          "phonetic": "/swiːp/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "floor",
+          "zh": "地板；地面",
+          "phonetic": "/flɔː(r)/",
+          "sourcePage": 8,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "together",
+          "zh": "在一起；共同",
+          "phonetic": "/təˈɡeðə(r)/",
+          "sourcePage": 8,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "people",
+          "zh": "人；人们",
+          "phonetic": "/ˈpiːpl/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "child",
+          "zh": "（复数children/ˈtʃɪldrən/）儿童；小孩",
+          "phonetic": "/tʃaɪld/",
+          "sourcePage": 9,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Unit 2 My friends",
+      "words": [
+        {
+          "en": "his",
+          "zh": "他的",
+          "phonetic": "/hɪz/",
+          "sourcePage": 16,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "strong",
+          "zh": "强壮的",
+          "phonetic": "/strɒŋ/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hair",
+          "zh": "头发",
+          "phonetic": "/heə(r)/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "kind",
+          "zh": "友好的",
+          "phonetic": "/kaɪnd/",
+          "sourcePage": 16,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "quiet",
+          "zh": "文静的",
+          "phonetic": "/ˈkwaɪət/",
+          "sourcePage": 17,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "best",
+          "zh": "最好的",
+          "phonetic": "/best/",
+          "sourcePage": 19,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "read",
+          "zh": "阅读",
+          "phonetic": "/riːd/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "Chinese",
+          "zh": "中文；中国人；中国的",
+          "phonetic": "/ˌtʃaɪˈniːz/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "play",
+          "zh": "玩耍",
+          "phonetic": "/pleɪ/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "game",
+          "zh": "游戏",
+          "phonetic": "/ɡeɪm/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "football",
+          "zh": "足球运动",
+          "phonetic": "/ˈfʊtbɔːl/",
+          "sourcePage": 20,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "basketball",
+          "zh": "篮球运动",
+          "phonetic": "/ˈbɑːskɪtbɔːl/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "always",
+          "zh": "总是",
+          "phonetic": "/ˈɔːlweɪz/",
+          "sourcePage": 21,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Unit 3 Places we live in",
+      "words": [
+        {
+          "en": "afternoon",
+          "zh": "下午",
+          "phonetic": "/ˌɑːftəˈnuːn/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "there",
+          "zh": "（表示存在或发生）；在那里",
+          "phonetic": "/ðeə(r)/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "playground",
+          "zh": "游乐场；操场",
+          "phonetic": "/ˈpleɪɡraʊnd/",
+          "sourcePage": 28,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "park",
+          "zh": "公园",
+          "phonetic": "/pɑːk/",
+          "sourcePage": 28,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "over",
+          "zh": "在……的远端（或对面）",
+          "phonetic": "/ˈəʊvə(r)/",
+          "sourcePage": 28,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "hospital",
+          "zh": "医院",
+          "phonetic": "/ˈhɒspɪtl/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "shop",
+          "zh": "商店",
+          "phonetic": "/ʃɒp/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "toilet",
+          "zh": "厕所；卫生间",
+          "phonetic": "/ˈtɔɪlət/",
+          "sourcePage": 29,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bus stop",
+          "zh": "公共汽车站",
+          "phonetic": "",
+          "sourcePage": 29,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "library",
+          "zh": "图书馆",
+          "phonetic": "/ˈlaɪbrəri/",
+          "sourcePage": 31,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sport",
+          "zh": "体育运动",
+          "phonetic": "/spɔːt/",
+          "sourcePage": 31,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "walk",
+          "zh": "散步；行走",
+          "phonetic": "/wɔːk/",
+          "sourcePage": 32,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "community",
+          "zh": "社区",
+          "phonetic": "/kəˈmjuːnəti/",
+          "sourcePage": 32,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "favourite",
+          "zh": "最喜欢的",
+          "phonetic": "/ˈfeɪvərɪt/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "place",
+          "zh": "地方；场所",
+          "phonetic": "/pleɪs/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "photo",
+          "zh": "照片",
+          "phonetic": "/ˈfəʊtəʊ/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "story",
+          "zh": "故事",
+          "phonetic": "/ˈstɔːri/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "buy",
+          "zh": "购买",
+          "phonetic": "/baɪ/",
+          "sourcePage": 33,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4 Helping in the community",
+      "words": [
+        {
+          "en": "firefighter",
+          "zh": "消防队员",
+          "phonetic": "/ˈfaɪəfaɪtə(r)/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "why",
+          "zh": "为什么",
+          "phonetic": "/waɪ/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "driver",
+          "zh": "司机",
+          "phonetic": "/ˈdraɪvə(r)/",
+          "sourcePage": 40,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "important",
+          "zh": "重要的",
+          "phonetic": "/ɪmˈpɔːtnt/",
+          "sourcePage": 40,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cleaner",
+          "zh": "清洁工",
+          "phonetic": "/ˈkliːnə(r)/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cook",
+          "zh": "厨师",
+          "phonetic": "/kʊk/",
+          "sourcePage": 41,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "delivery worker",
+          "zh": "快递员",
+          "phonetic": "",
+          "sourcePage": 41,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "police officer",
+          "zh": "警察；警员",
+          "phonetic": "",
+          "sourcePage": 41,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "a lot of",
+          "zh": "大量；许多",
+          "phonetic": "",
+          "sourcePage": 41,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "now",
+          "zh": "现在",
+          "phonetic": "/naʊ/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "make the bed",
+          "zh": "铺床",
+          "phonetic": "",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "old",
+          "zh": "过去的；年纪大的；老的",
+          "phonetic": "/əʊld/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tell",
+          "zh": "讲述；告诉",
+          "phonetic": "/tel/",
+          "sourcePage": 43,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "everyone",
+          "zh": "每人",
+          "phonetic": "/ˈevriwʌn/",
+          "sourcePage": 43,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "Ms",
+          "zh": "（用于女子的姓氏或姓名前，不指明婚否）女士",
+          "phonetic": "/mɪz/",
+          "sourcePage": 45,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Unit 5 The weather and us",
+      "words": [
+        {
+          "en": "speak",
+          "zh": "说话；发言",
+          "phonetic": "/spiːk/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "weather",
+          "zh": "天气",
+          "phonetic": "/ˈweðə(r)/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sunny",
+          "zh": "阳光充足的",
+          "phonetic": "/ˈsʌni/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "hot",
+          "zh": "热的",
+          "phonetic": "/hɒt/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "bad",
+          "zh": "令人不快的；坏的",
+          "phonetic": "/bæd/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "cold",
+          "zh": "冷的",
+          "phonetic": "/kəʊld/",
+          "sourcePage": 52,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "windy",
+          "zh": "多风的",
+          "phonetic": "/ˈwɪndi/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cloudy",
+          "zh": "多云的",
+          "phonetic": "/ˈklaʊdi/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "rainy",
+          "zh": "阴雨的",
+          "phonetic": "/ˈreɪni/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "snowy",
+          "zh": "多雪的",
+          "phonetic": "/ˈsnəʊi/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "cool",
+          "zh": "凉爽的",
+          "phonetic": "/kuːl/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "warm",
+          "zh": "温暖的",
+          "phonetic": "/wɔːm/",
+          "sourcePage": 53,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "tomorrow",
+          "zh": "在明天",
+          "phonetic": "/təˈmɒrəʊ/",
+          "sourcePage": 53,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "rain",
+          "zh": "下雨；雨",
+          "phonetic": "/reɪn/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "closed",
+          "zh": "关闭的",
+          "phonetic": "/kləʊzd/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "film",
+          "zh": "电影",
+          "phonetic": "/fɪlm/",
+          "sourcePage": 55,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "idea",
+          "zh": "想法；主意",
+          "phonetic": "/aɪˈdɪə/",
+          "sourcePage": 55,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fly",
+          "zh": "操纵（飞行器等）；飞",
+          "phonetic": "/flaɪ/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "kite",
+          "zh": "风筝",
+          "phonetic": "/kaɪt/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "snowman",
+          "zh": "雪人",
+          "phonetic": "/ˈsnəʊmæn/",
+          "sourcePage": 56,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "fun",
+          "zh": "享乐；乐趣",
+          "phonetic": "/fʌn/",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "their",
+          "zh": "他们的；她们的；它们的",
+          "phonetic": "/ðeə(r)/",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "swim",
+          "zh": "游泳",
+          "phonetic": "/swɪm/",
+          "sourcePage": 57,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "Sydney",
+          "zh": "悉尼",
+          "phonetic": "/ˈsɪdni/",
+          "sourcePage": 52,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Unit 6 Changing for the seasons",
+      "words": [
+        {
+          "en": "whose",
+          "zh": "谁的",
+          "phonetic": "/huːz/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣",
+          "phonetic": "/ˈswetə(r)/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "sock",
+          "zh": "短袜",
+          "phonetic": "/sɒk/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "mine",
+          "zh": "我的",
+          "phonetic": "/maɪn/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "wear",
+          "zh": "穿；戴",
+          "phonetic": "/weə(r)/",
+          "sourcePage": 64,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "shirt",
+          "zh": "衬衫",
+          "phonetic": "/ʃɜːt/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "coat",
+          "zh": "大衣；外套",
+          "phonetic": "/kəʊt/",
+          "sourcePage": 64,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙",
+          "phonetic": "/dres/",
+          "sourcePage": 65,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "which",
+          "zh": "哪一个；哪一些",
+          "phonetic": "/wɪtʃ/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "season",
+          "zh": "季节",
+          "phonetic": "/ˈsiːzn/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "winter",
+          "zh": "冬天",
+          "phonetic": "/ˈwɪntə(r)/",
+          "sourcePage": 67,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "snow",
+          "zh": "下雪；雪",
+          "phonetic": "/snəʊ/",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "get together",
+          "zh": "聚会",
+          "phonetic": "",
+          "sourcePage": 67,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "spring",
+          "zh": "春天",
+          "phonetic": "/sprɪŋ/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "summer",
+          "zh": "夏天",
+          "phonetic": "/ˈsʌmə(r)/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "autumn",
+          "zh": "秋天",
+          "phonetic": "/ˈɔːtəm/",
+          "sourcePage": 68,
+          "core": true,
+          "trainable": true
+        },
+        {
+          "en": "T-shirt T",
+          "zh": "恤衫",
+          "phonetic": "",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "fall",
+          "zh": "落下",
+          "phonetic": "/fɔːl/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "leaf",
+          "zh": "（复数leaves /liːvz/）叶",
+          "phonetic": "/liːf/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "glove",
+          "zh": "手套",
+          "phonetic": "/ɡlʌv/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        },
+        {
+          "en": "then",
+          "zh": "然后；那时",
+          "phonetic": "/ðen/",
+          "sourcePage": 69,
+          "core": false,
+          "trainable": true
+        }
+      ]
+    }
+  ]
+}

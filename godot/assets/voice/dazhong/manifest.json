@@ -1,0 +1,907 @@
+{
+  "name": "大中老师 · 游戏指挥官试音",
+  "model": "Qwen3-TTS-12Hz-0.6B-Base-8bit",
+  "method": "本地合成，参考大中老师此前制作的中文口播干声。单词读音使用独立语音。 行动报到台词使用 Windows 简体中文语音。",
+  "clips": [
+    {
+      "id": "dazhong_welcome",
+      "title": "行动报到",
+      "caption": "孩子们，欢迎归队！准备好了，我们就开始今天的单词训练。",
+      "events": [
+        "welcome"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/welcome.mp3",
+      "duration": 6.531,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.24,
+          "visible": 2
+        },
+        {
+          "at": 0.481,
+          "visible": 3
+        },
+        {
+          "at": 0.721,
+          "visible": 4
+        },
+        {
+          "at": 0.962,
+          "visible": 5
+        },
+        {
+          "at": 1.202,
+          "visible": 6
+        },
+        {
+          "at": 1.443,
+          "visible": 7
+        },
+        {
+          "at": 1.683,
+          "visible": 8
+        },
+        {
+          "at": 1.923,
+          "visible": 9
+        },
+        {
+          "at": 2.164,
+          "visible": 10
+        },
+        {
+          "at": 2.404,
+          "visible": 11
+        },
+        {
+          "at": 2.645,
+          "visible": 12
+        },
+        {
+          "at": 2.885,
+          "visible": 13
+        },
+        {
+          "at": 3.125,
+          "visible": 14
+        },
+        {
+          "at": 3.366,
+          "visible": 15
+        },
+        {
+          "at": 3.606,
+          "visible": 16
+        },
+        {
+          "at": 3.847,
+          "visible": 17
+        },
+        {
+          "at": 4.087,
+          "visible": 18
+        },
+        {
+          "at": 4.328,
+          "visible": 19
+        },
+        {
+          "at": 4.568,
+          "visible": 20
+        },
+        {
+          "at": 4.808,
+          "visible": 21
+        },
+        {
+          "at": 5.049,
+          "visible": 22
+        },
+        {
+          "at": 5.289,
+          "visible": 23
+        },
+        {
+          "at": 5.53,
+          "visible": 24
+        },
+        {
+          "at": 5.77,
+          "visible": 25
+        },
+        {
+          "at": 6.011,
+          "visible": 26
+        },
+        {
+          "at": 6.251,
+          "visible": 27
+        }
+      ],
+      "source": "Windows 简体中文语音 Microsoft Huihui Desktop"
+    },
+    {
+      "id": "dazhong_plan",
+      "title": "选择课本",
+      "caption": "先选课本和单元，再定今天要练几个词。",
+      "events": [],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/plan.mp3",
+      "duration": 4.24,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.227,
+          "visible": 2
+        },
+        {
+          "at": 0.454,
+          "visible": 3
+        },
+        {
+          "at": 0.682,
+          "visible": 4
+        },
+        {
+          "at": 0.909,
+          "visible": 5
+        },
+        {
+          "at": 1.136,
+          "visible": 6
+        },
+        {
+          "at": 1.363,
+          "visible": 7
+        },
+        {
+          "at": 1.591,
+          "visible": 8
+        },
+        {
+          "at": 1.818,
+          "visible": 9
+        },
+        {
+          "at": 2.045,
+          "visible": 10
+        },
+        {
+          "at": 2.272,
+          "visible": 11
+        },
+        {
+          "at": 2.499,
+          "visible": 12
+        },
+        {
+          "at": 2.727,
+          "visible": 13
+        },
+        {
+          "at": 2.954,
+          "visible": 14
+        },
+        {
+          "at": 3.181,
+          "visible": 15
+        },
+        {
+          "at": 3.408,
+          "visible": 16
+        },
+        {
+          "at": 3.636,
+          "visible": 17
+        },
+        {
+          "at": 3.863,
+          "visible": 18
+        }
+      ]
+    },
+    {
+      "id": "dazhong_recognize",
+      "title": "第一阶段",
+      "caption": "第一阶段，先看英文，选出正确的中文意思。",
+      "events": [
+        "recognition_stage"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/recognize.mp3",
+      "duration": 4.96,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.24,
+          "visible": 2
+        },
+        {
+          "at": 0.481,
+          "visible": 3
+        },
+        {
+          "at": 0.722,
+          "visible": 4
+        },
+        {
+          "at": 0.962,
+          "visible": 5
+        },
+        {
+          "at": 1.202,
+          "visible": 6
+        },
+        {
+          "at": 1.443,
+          "visible": 7
+        },
+        {
+          "at": 1.683,
+          "visible": 8
+        },
+        {
+          "at": 1.924,
+          "visible": 9
+        },
+        {
+          "at": 2.164,
+          "visible": 10
+        },
+        {
+          "at": 2.405,
+          "visible": 11
+        },
+        {
+          "at": 2.645,
+          "visible": 12
+        },
+        {
+          "at": 2.886,
+          "visible": 13
+        },
+        {
+          "at": 3.126,
+          "visible": 14
+        },
+        {
+          "at": 3.367,
+          "visible": 15
+        },
+        {
+          "at": 3.607,
+          "visible": 16
+        },
+        {
+          "at": 3.848,
+          "visible": 17
+        },
+        {
+          "at": 4.088,
+          "visible": 18
+        },
+        {
+          "at": 4.329,
+          "visible": 19
+        },
+        {
+          "at": 4.569,
+          "visible": 20
+        }
+      ]
+    },
+    {
+      "id": "dazhong_spell",
+      "title": "第二阶段",
+      "caption": "现在进入第二阶段。看中文，用键盘拼出英文。",
+      "events": [
+        "spelling_stage"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/spell.mp3",
+      "duration": 4.24,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.195,
+          "visible": 2
+        },
+        {
+          "at": 0.39,
+          "visible": 3
+        },
+        {
+          "at": 0.584,
+          "visible": 4
+        },
+        {
+          "at": 0.779,
+          "visible": 5
+        },
+        {
+          "at": 0.974,
+          "visible": 6
+        },
+        {
+          "at": 1.169,
+          "visible": 7
+        },
+        {
+          "at": 1.363,
+          "visible": 8
+        },
+        {
+          "at": 1.558,
+          "visible": 9
+        },
+        {
+          "at": 1.753,
+          "visible": 10
+        },
+        {
+          "at": 1.948,
+          "visible": 11
+        },
+        {
+          "at": 2.142,
+          "visible": 12
+        },
+        {
+          "at": 2.337,
+          "visible": 13
+        },
+        {
+          "at": 2.532,
+          "visible": 14
+        },
+        {
+          "at": 2.727,
+          "visible": 15
+        },
+        {
+          "at": 2.921,
+          "visible": 16
+        },
+        {
+          "at": 3.116,
+          "visible": 17
+        },
+        {
+          "at": 3.311,
+          "visible": 18
+        },
+        {
+          "at": 3.506,
+          "visible": 19
+        },
+        {
+          "at": 3.7,
+          "visible": 20
+        },
+        {
+          "at": 3.895,
+          "visible": 21
+        }
+      ]
+    },
+    {
+      "id": "dazhong_start",
+      "title": "训练开始",
+      "caption": "准备好。先看清题目，再作答。",
+      "events": [
+        "start",
+        "return"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/start.mp3",
+      "duration": 3.44,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.235,
+          "visible": 2
+        },
+        {
+          "at": 0.47,
+          "visible": 3
+        },
+        {
+          "at": 0.705,
+          "visible": 4
+        },
+        {
+          "at": 0.94,
+          "visible": 5
+        },
+        {
+          "at": 1.175,
+          "visible": 6
+        },
+        {
+          "at": 1.41,
+          "visible": 7
+        },
+        {
+          "at": 1.645,
+          "visible": 8
+        },
+        {
+          "at": 1.88,
+          "visible": 9
+        },
+        {
+          "at": 2.115,
+          "visible": 10
+        },
+        {
+          "at": 2.35,
+          "visible": 11
+        },
+        {
+          "at": 2.585,
+          "visible": 12
+        },
+        {
+          "at": 2.82,
+          "visible": 13
+        },
+        {
+          "at": 3.055,
+          "visible": 14
+        }
+      ]
+    },
+    {
+      "id": "dazhong_miss",
+      "title": "再试一次",
+      "caption": "再想一想。答错的词，等会儿再练一遍。",
+      "events": [
+        "miss"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/miss.mp3",
+      "duration": 3.6,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.192,
+          "visible": 2
+        },
+        {
+          "at": 0.383,
+          "visible": 3
+        },
+        {
+          "at": 0.575,
+          "visible": 4
+        },
+        {
+          "at": 0.767,
+          "visible": 5
+        },
+        {
+          "at": 0.958,
+          "visible": 6
+        },
+        {
+          "at": 1.15,
+          "visible": 7
+        },
+        {
+          "at": 1.342,
+          "visible": 8
+        },
+        {
+          "at": 1.533,
+          "visible": 9
+        },
+        {
+          "at": 1.725,
+          "visible": 10
+        },
+        {
+          "at": 1.917,
+          "visible": 11
+        },
+        {
+          "at": 2.108,
+          "visible": 12
+        },
+        {
+          "at": 2.3,
+          "visible": 13
+        },
+        {
+          "at": 2.492,
+          "visible": 14
+        },
+        {
+          "at": 2.683,
+          "visible": 15
+        },
+        {
+          "at": 2.875,
+          "visible": 16
+        },
+        {
+          "at": 3.067,
+          "visible": 17
+        },
+        {
+          "at": 3.258,
+          "visible": 18
+        }
+      ]
+    },
+    {
+      "id": "dazhong_hint",
+      "title": "使用提示",
+      "caption": "看一眼提示，下次试试自己拼出来。",
+      "events": [
+        "hint"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/hint.mp3",
+      "duration": 3.36,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.201,
+          "visible": 2
+        },
+        {
+          "at": 0.401,
+          "visible": 3
+        },
+        {
+          "at": 0.602,
+          "visible": 4
+        },
+        {
+          "at": 0.802,
+          "visible": 5
+        },
+        {
+          "at": 1.003,
+          "visible": 6
+        },
+        {
+          "at": 1.204,
+          "visible": 7
+        },
+        {
+          "at": 1.404,
+          "visible": 8
+        },
+        {
+          "at": 1.605,
+          "visible": 9
+        },
+        {
+          "at": 1.806,
+          "visible": 10
+        },
+        {
+          "at": 2.006,
+          "visible": 11
+        },
+        {
+          "at": 2.207,
+          "visible": 12
+        },
+        {
+          "at": 2.407,
+          "visible": 13
+        },
+        {
+          "at": 2.608,
+          "visible": 14
+        },
+        {
+          "at": 2.809,
+          "visible": 15
+        },
+        {
+          "at": 3.009,
+          "visible": 16
+        }
+      ]
+    },
+    {
+      "id": "dazhong_combo",
+      "title": "连续答对",
+      "caption": "连续答对了，保持这个节奏！",
+      "events": [
+        "combo"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/combo.mp3",
+      "duration": 2.8,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.204,
+          "visible": 2
+        },
+        {
+          "at": 0.408,
+          "visible": 3
+        },
+        {
+          "at": 0.612,
+          "visible": 4
+        },
+        {
+          "at": 0.815,
+          "visible": 5
+        },
+        {
+          "at": 1.019,
+          "visible": 6
+        },
+        {
+          "at": 1.223,
+          "visible": 7
+        },
+        {
+          "at": 1.427,
+          "visible": 8
+        },
+        {
+          "at": 1.631,
+          "visible": 9
+        },
+        {
+          "at": 1.835,
+          "visible": 10
+        },
+        {
+          "at": 2.038,
+          "visible": 11
+        },
+        {
+          "at": 2.242,
+          "visible": 12
+        },
+        {
+          "at": 2.446,
+          "visible": 13
+        }
+      ]
+    },
+    {
+      "id": "dazhong_victory",
+      "title": "完成训练",
+      "caption": "本轮完成！回顾一下错词，下次再试着自己拼。",
+      "events": [
+        "victory"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/victory.mp3",
+      "duration": 4.48,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.206,
+          "visible": 2
+        },
+        {
+          "at": 0.412,
+          "visible": 3
+        },
+        {
+          "at": 0.619,
+          "visible": 4
+        },
+        {
+          "at": 0.825,
+          "visible": 5
+        },
+        {
+          "at": 1.031,
+          "visible": 6
+        },
+        {
+          "at": 1.237,
+          "visible": 7
+        },
+        {
+          "at": 1.443,
+          "visible": 8
+        },
+        {
+          "at": 1.65,
+          "visible": 9
+        },
+        {
+          "at": 1.856,
+          "visible": 10
+        },
+        {
+          "at": 2.062,
+          "visible": 11
+        },
+        {
+          "at": 2.268,
+          "visible": 12
+        },
+        {
+          "at": 2.474,
+          "visible": 13
+        },
+        {
+          "at": 2.68,
+          "visible": 14
+        },
+        {
+          "at": 2.887,
+          "visible": 15
+        },
+        {
+          "at": 3.093,
+          "visible": 16
+        },
+        {
+          "at": 3.299,
+          "visible": 17
+        },
+        {
+          "at": 3.505,
+          "visible": 18
+        },
+        {
+          "at": 3.711,
+          "visible": 19
+        },
+        {
+          "at": 3.918,
+          "visible": 20
+        },
+        {
+          "at": 4.124,
+          "visible": 21
+        }
+      ]
+    },
+    {
+      "id": "dazhong_defeat",
+      "title": "回顾错词",
+      "caption": "辛苦了。回头看看卡住的词，再练一轮。",
+      "events": [
+        "defeat"
+      ],
+      "speaker": "大中老师",
+      "group": "大中老师",
+      "audio_kind": "local_voice_synthesis",
+      "file": "dazhong/defeat.mp3",
+      "duration": 3.6,
+      "cues": [
+        {
+          "at": 0,
+          "visible": 1
+        },
+        {
+          "at": 0.192,
+          "visible": 2
+        },
+        {
+          "at": 0.383,
+          "visible": 3
+        },
+        {
+          "at": 0.575,
+          "visible": 4
+        },
+        {
+          "at": 0.767,
+          "visible": 5
+        },
+        {
+          "at": 0.958,
+          "visible": 6
+        },
+        {
+          "at": 1.15,
+          "visible": 7
+        },
+        {
+          "at": 1.342,
+          "visible": 8
+        },
+        {
+          "at": 1.533,
+          "visible": 9
+        },
+        {
+          "at": 1.725,
+          "visible": 10
+        },
+        {
+          "at": 1.917,
+          "visible": 11
+        },
+        {
+          "at": 2.108,
+          "visible": 12
+        },
+        {
+          "at": 2.3,
+          "visible": 13
+        },
+        {
+          "at": 2.492,
+          "visible": 14
+        },
+        {
+          "at": 2.683,
+          "visible": 15
+        },
+        {
+          "at": 2.875,
+          "visible": 16
+        },
+        {
+          "at": 3.067,
+          "visible": 17
+        },
+        {
+          "at": 3.258,
+          "visible": 18
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "home": "dazhong_welcome",
+    "plan_select": "dazhong_plan",
+    "daily_new": "dazhong_plan",
+    "daily_custom": "dazhong_plan"
+  }
+}
