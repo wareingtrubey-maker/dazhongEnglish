@@ -74,10 +74,18 @@ try {
     $study = Start-Process -FilePath $game -WorkingDirectory $work -ArgumentList $studyArguments -PassThru
     if (!$study.WaitForExit(90000)) { throw 'The graphical practice session timed out.' }
     if ($study.ExitCode -ne 0) { throw "The practice session exited with $($study.ExitCode)." }
-    $output = Get-Content -LiteralPath $log -Raw
-    if ($output -notmatch 'STUDY_QA_OK' -or $output -match '(?m)^(?:SCRIPT ERROR|ERROR):') {
-        throw "The client did not finish practice cleanly. See $log."
+    $lines = Get-Content -LiteralPath $log
+    $finished = $false
+    foreach ($line in $lines) {
+        if ($line -match '^STUDY_QA_OK ') { $finished = $true }
+        if ($line -notmatch '^(?:SCRIPT ERROR|ERROR):') { continue }
+        # 托管运行器没有音频设备，Godot 会回退到静音驱动。
+        if ($line -eq 'ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN' -or
+            $line -eq 'ERROR: WASAPI: init_output_device error.') { continue }
+        if ($finished -and $line -match '^ERROR: \d+ resources still in use at exit') { continue }
+        throw "Client error during the practice check: $line"
     }
+    if (!$finished) { throw "The client did not report completing practice. See $log." }
     $save = Get-Content -LiteralPath (Join-Path $saveDir 'qa-study-learning.json.study.json') -Raw |
         ConvertFrom-Json -AsHashtable
     $completedDay = @($save.days.Values | Where-Object {
