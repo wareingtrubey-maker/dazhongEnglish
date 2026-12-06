@@ -1,0 +1,53 @@
+name: Windows Release QA
+
+on:
+  push:
+    branches: [codex/windows-release-qa]
+
+permissions:
+  contents: read
+
+jobs:
+  test-release:
+    runs-on: windows-2025
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify the published ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $work = Join-Path $env:RUNNER_TEMP 'Dazhong English 客户端'
+          New-Item -ItemType Directory -Path $work | Out-Null
+          $asset = 'DazhongEnglish-Windows-x64.zip'
+          gh release download windows-v1.0.0 --repo $env:GITHUB_REPOSITORY --pattern $asset --dir $work
+          if ($LASTEXITCODE -ne 0) { throw 'Could not download the published ZIP.' }
+          $zip = Join-Path $work $asset
+          $hash = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash
+          if ($hash -ne 'ef9150aec70d2765bc130a9c52398f748968a7a8308eb69d4eb95bc78a60f7ea') {
+            throw "Published ZIP hash mismatch: $hash"
+          }
+          Expand-Archive -LiteralPath $zip -DestinationPath $work
+          "RELEASE_TEST_DIR=$work" >> $env:GITHUB_ENV
+          "EVIDENCE_DIR=$env:RUNNER_TEMP/windows-release-evidence" >> $env:GITHUB_ENV
+      - name: Exercise textbook practice with the bundled Node and wordbooks
+        run: |
+          $runtime = Join-Path $env:RELEASE_TEST_DIR 'DazhongEnglish-Windows-x64/runtime'
+          $tests = Join-Path $env:RELEASE_TEST_DIR 'tests'
+          New-Item -ItemType Directory -Path "$tests/tools" | Out-Null
+          New-Item -ItemType Junction -Path "$tests/godot" -Target $runtime | Out-Null
+          Copy-Item tools/progressive-study.test.mjs "$tests/tools/"
+          & "$runtime/node.exe" --test "$tests/tools/progressive-study.test.mjs"
+          if ($LASTEXITCODE -ne 0) { throw 'The packaged textbook practice failed.' }
+      - name: Open the extracted app and complete a practice session
+        if: ${{ !cancelled() && env.RELEASE_TEST_DIR != '' }}
+        run: ./tools/test-windows-release.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-release-evidence
+          path: ${{ env.EVIDENCE_DIR }}
+          if-no-files-found: ignore
