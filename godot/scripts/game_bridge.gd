@@ -24,11 +24,22 @@ func _ready() -> void:
 	port = randi_range(22000, 48000)
 	token = str(Time.get_ticks_usec()) + "-" + str(randi())
 	var executable = OS.get_environment("WORD_GAME_NODE")
-	if executable.is_empty():
-		executable = "C:/Program Files/nodejs/node.exe" if OS.get_name() == "Windows" else "node"
-	if OS.get_name() == "Windows" and not FileAccess.file_exists(executable):
-		executable = "node"
 	var base = ProjectSettings.globalize_path("res://bridge/server.mjs")
+	var bundled = OS.has_feature("bundled_node")
+	if bundled:
+		# Node 需要从磁盘读取脚本和词库，路径以客户端所在目录为准。
+		var runtime = OS.get_executable_path().get_base_dir().path_join("runtime")
+		base = runtime.path_join("bridge/server.mjs")
+		if executable.is_empty():
+			executable = runtime.path_join("node.exe")
+		if not FileAccess.file_exists(base):
+			failed.emit("客户端文件不完整，请完整解压下载包后重试。")
+			return
+	else:
+		if executable.is_empty():
+			executable = "C:/Program Files/nodejs/node.exe" if OS.get_name() == "Windows" else "node"
+		if OS.get_name() == "Windows" and not FileAccess.file_exists(executable):
+			executable = "node"
 	var save_path = ProjectSettings.globalize_path("user://learning.json")
 	if OS.get_cmdline_user_args().has("--curriculum-qa"):
 		save_path=ProjectSettings.globalize_path("user://qa-curriculum-learning.json")
@@ -51,6 +62,9 @@ func _ready() -> void:
 		save_path = ProjectSettings.globalize_path("user://qa-preview-learning.json")
 	pid = OS.create_process(executable, PackedStringArray([base, str(port), token, save_path, str(OS.get_process_id())]), false)
 	if pid < 0:
+		if bundled:
+			failed.emit("无法启动包内的玩法服务，请检查 runtime 目录并完整解压下载包。")
+			return
 		failed.emit("未找到 Node.js 22.18+。安装后重开，或设置 WORD_GAME_NODE。")
 	request("state")
 

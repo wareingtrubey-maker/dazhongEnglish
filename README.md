@@ -18,9 +18,23 @@
 
 教材目录、核对页码和版本来源见 [词库来源记录](curriculum-staging/source/provenance.json)。用 `node tools/build-curriculum.mjs` 重建词库，`node --test tools/curriculum.test.mjs tools/progressive-study.test.mjs` 验证集成，`node tools/build-preview.mjs` 重建网页。
 
+## Windows 客户端
+
+Windows 10 / 11（64 位）可从 [Releases](https://github.com/wareingtrubey-maker/dazhongEnglish/releases) 下载客户端 ZIP。完整解压后双击 `DazhongEnglish.exe`，可离线练习。
+
 ## 学习进度
 
 桌面版沿用原本的本机存档。网页进度保存在当前站点和浏览器，可从顶部「备份」导出 JSON。
+
+## 构建 Windows 下载包
+
+在 macOS 或 Linux 安装 Godot 4.5.1 与同版本导出模板，准备 Node.js、`zip` 和 `unzip`。从 [Node.js 官方下载目录](https://nodejs.org/dist/v22.23.5/) 下载 `node-v22.23.5-win-x64.zip`，再运行：
+
+```sh
+GODOT_BIN=/path/to/Godot node tools/build-windows.mjs /path/to/node-v22.23.5-win-x64.zip
+```
+
+下载包生成在 `dist/DazhongEnglish-Windows-x64.zip`。包内包含玩法运行时、词库和第三方许可。
 
 ## 版权与素材
 
